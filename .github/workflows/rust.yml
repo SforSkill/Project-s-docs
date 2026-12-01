@@ -68,9 +68,6 @@ permissions:
 env:
   CARGO_TERM_COLOR: always
   CARGO_INCREMENTAL: 0
-  # Pas de télémétrie ni de rapport de progression inutile dans les logs.
-  CARGO_NET_RETRY: 10
-  RUSTUP_MAX_RETRIES: 10
   BEVY_APT: libasound2-dev libudev-dev libwayland-dev libxkbcommon-dev
 
 jobs:
@@ -166,7 +163,7 @@ jobs:
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
-          $v = New-VHD -Path C:/ps-devdrive.vhdx -SizeBytes 50GB -Dynamic | Mount-VHD -Passthru | Initialize-Disk -Passthru | New-Partition -AssignDriveLetter -UseMaximumSize | Format-Volume -DevDrive -FileSystemLabel target -Confirm:$false -Force
+          $v = New-VHD -Path C:/ps-devdrive.vhdx -SizeBytes 50GB -Dynamic | Mount-VHD -Passthru | Initialize-Disk -Passthru | New-Partition -AssignDriveLetter -UseMaximumSize | Format-Volume -DevDrive -NewFileSystemLabel ps-target -Confirm:$false -Force
           New-Item -ItemType Junction -Path target -Target "$($v.DriveLetter):\" | Out-Null
           Get-Item target | Format-List FullName, LinkType, Target
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
@@ -176,7 +173,7 @@ jobs:
       - name: target/ toujours sur le Dev Drive (Windows)
         if: runner.os == 'Windows'
         shell: pwsh
-        run: if ((Get-Item target).LinkType -ne 'Junction') { Write-Output '::warning::target/ n''est plus une jonction vers le Dev Drive' } else { Get-Volume -FileSystemLabel target | Format-List DriveLetter, FileSystemType, SizeRemaining }
+        run: if ((Get-Item target).LinkType -ne 'Junction') { Write-Output '::warning::target/ n''est plus une jonction vers le Dev Drive' } else { Get-Volume -FileSystemLabel ps-target | Format-List DriveLetter, FileSystemType, SizeRemaining }
       - name: Compilation des tests
         shell: bash
         run: |
@@ -238,6 +235,11 @@ jobs:
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         id: cache
         with:
+          # Même cache que le build Linux des workflows de release (mêmes unités :
+          # profil release, features par défaut) : la release repart des
+          # dépendances compilées ici sur main. Les variables CARGO*/RUST* du
+          # job doivent rester identiques des deux côtés (clé de cache).
+          shared-key: release-check
           save-if: true # MESURE TEMPORAIRE
       - name: Vérification du binaire release
         run: |
