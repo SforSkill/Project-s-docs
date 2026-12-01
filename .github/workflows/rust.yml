@@ -82,7 +82,7 @@ jobs:
       - run: cargo fmt --all -- --check
       - name: Bibliothèques système (Bevy)
         if: inputs.bevy
-        run: sudo apt-get install -y --no-install-recommends $BEVY_APT || { sudo apt-get update && sudo apt-get install -y --no-install-recommends $BEVY_APT; }
+        run: sudo apt-get update -q && sudo apt-get install -y --no-install-recommends $BEVY_APT
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           save-if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
@@ -158,11 +158,25 @@ jobs:
           fi
       - name: Bibliothèques système (Bevy)
         if: inputs.bevy && runner.os == 'Linux'
-        run: sudo apt-get install -y --no-install-recommends $BEVY_APT || { sudo apt-get update && sudo apt-get install -y --no-install-recommends $BEVY_APT; }
+        run: sudo apt-get update -q && sudo apt-get install -y --no-install-recommends $BEVY_APT
+      # Windows : target/ sur un Dev Drive (ReFS, Defender en mode performance),
+      # monté par jonction pour que Cargo et rust-cache gardent le même chemin.
+      # Mesuré sur ps-client : -45 % sur une recompilation, -49 % à froid.
+      - name: Dev Drive pour target/ (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $v = New-VHD -Path C:/ps-devdrive.vhdx -SizeBytes 50GB -Dynamic | Mount-VHD -Passthru | Initialize-Disk -Passthru | New-Partition -AssignDriveLetter -UseMaximumSize | Format-Volume -DevDrive -FileSystemLabel target -Confirm:$false -Force
+          New-Item -ItemType Junction -Path target -Target "$($v.DriveLetter):\" | Out-Null
+          Get-Item target | Format-List FullName, LinkType, Target
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         id: cache
         with:
           save-if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+      - name: target/ toujours sur le Dev Drive (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: if ((Get-Item target).LinkType -ne 'Junction') { Write-Output '::warning::target/ n''est plus une jonction vers le Dev Drive' } else { Get-Volume -FileSystemLabel target | Format-List DriveLetter, FileSystemType, SizeRemaining }
       - name: Compilation des tests
         shell: bash
         run: |
@@ -220,7 +234,7 @@ jobs:
           path: Project-s-content
       - name: Bibliothèques système (Bevy)
         if: inputs.bevy
-        run: sudo apt-get install -y --no-install-recommends $BEVY_APT || { sudo apt-get update && sudo apt-get install -y --no-install-recommends $BEVY_APT; }
+        run: sudo apt-get update -q && sudo apt-get install -y --no-install-recommends $BEVY_APT
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         id: cache
         with:
