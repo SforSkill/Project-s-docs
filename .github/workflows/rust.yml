@@ -3,15 +3,27 @@
 # Appel depuis un dépôt :
 #   jobs:
 #     rust:
-#       uses: SforSkill/Project-s-docs/.github/workflows/rust.yml@v0.1.0
+#       uses: SforSkill/Project-s-docs/.github/workflows/rust.yml@v0.2.0
 #       with:
-#         tools-ref: v0.1.0      # même tag que ci-dessus : version de check_boundaries.py
+#         tools-ref: v0.2.0      # même tag que ci-dessus : version de check_boundaries.py
 #         content: true          # tests qui lisent configs/ et maps/
 #         bevy: true             # bibliothèques système de Bevy (Linux)
-#         extra: "cargo run ..." # commande supplémentaire après les tests (Linux)
+#         extra: "cargo run ..." # commande après les tests (Linux, profil de test)
+#         release-check: "cargo run --release ..."  # job parallèle, vrai profil release
 #
 # Toujours épingler un tag, jamais @main : la CI d'un dépôt ne doit pas changer
 # sans commit dans ce dépôt (VERSIONING.md).
+#
+# Performances (docs/ci-performance.md) :
+# - Les tests compilent en `--release` mais sans LTO ni `codegen-units = 1` :
+#   même niveau d'optimisation (opt-level 3), mêmes features, mêmes
+#   debug-assertions/overflow-checks, même sémantique flottante (rustc ne
+#   réassocie jamais les flottants) ; seule l'optimisation inter-crates et le
+#   découpage LLVM changent. Le binaire livré, lui, est vérifié tel quel par le
+#   job `release-check` (profil release intact), en parallèle des tests.
+#   `test-release-profile: true` rétablit le profil release complet pour les tests.
+# - Les caches Cargo ne sont écrits que depuis la branche par défaut : une PR
+#   (même externe) lit le cache de main mais ne peut ni l'écrire ni l'évincer.
 name: Rust (réutilisable)
 
 on:
@@ -26,21 +38,29 @@ on:
         type: boolean
         default: false
       content-ref:
-        description: Tag de Project-s-content à utiliser
+        description: Tag de Project-s-content (vide = .content-version du dépôt, sinon v0.1.0)
         type: string
-        default: v0.1.0
+        default: ""
       bevy:
         description: Installe les bibliothèques système de Bevy (alsa, udev, wayland, xkbcommon)
         type: boolean
         default: false
       extra:
-        description: Commande lancée après les tests sur Linux (bash)
+        description: Commande lancée après les tests sur Linux (bash, profil de test)
+        type: string
+        default: ""
+      release-check:
+        description: Commande lancée dans un job Linux parallèle avec le vrai profil release (bash)
         type: string
         default: ""
       windows:
         description: Lance aussi les tests sur Windows
         type: boolean
         default: true
+      test-release-profile:
+        description: Tests avec le profil release complet (LTO, codegen-units du dépôt)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -48,43 +68,55 @@ permissions:
 env:
   CARGO_TERM_COLOR: always
   CARGO_INCREMENTAL: 0
+  BEVY_APT: libasound2-dev libudev-dev libwayland-dev libxkbcommon-dev
 
 jobs:
   lint:
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # Avant tout le reste : échoue en quelques secondes sur un problème de format.
+      - run: cargo fmt --all -- --check
       - name: Bibliothèques système (Bevy)
         if: inputs.bevy
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libasound2-dev libudev-dev libwayland-dev libxkbcommon-dev
-      - run: rustup show active-toolchain
-      - uses: Swatinem/rust-cache@v2
-      - run: cargo fmt --all -- --check
+        run: read -ra pkgs <<< "$BEVY_APT" && sudo apt-get update -q && sudo apt-get install -y --no-install-recommends "${pkgs[@]}"
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          save-if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
       - run: cargo clippy --workspace --all-targets --all-features --locked -- -D warnings
       - name: Documentation
         run: cargo doc --workspace --no-deps --all-features --locked
 
   boundaries:
-    runs-on: ubuntu-22.04
+    # ubuntu-24.04 : Python 3.12 préinstallé (tomllib), pas besoin de setup-python.
+    runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: SforSkill/Project-s-docs
           ref: ${{ inputs.tools-ref }}
           path: .ps-docs
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-      - run: python .ps-docs/tools/check_boundaries.py .
+          sparse-checkout: tools
+      - run: python3 --version && python3 .ps-docs/tools/check_boundaries.py .
 
   deny:
     runs-on: ubuntu-22.04
+    env:
+      # Même version que celle embarquée par EmbarkStudios/cargo-deny-action@v2.1.5,
+      # binaire officiel vérifié par empreinte (pas de conteneur à construire).
+      DENY_VERSION: "0.22.2"
+      DENY_SHA256: 9f831cfb5d03a5093c0810091a7bd3b5e4724a1288cbe5718d8ce8cef2590adf
     steps:
-      - uses: actions/checkout@v7
-      - uses: EmbarkStudios/cargo-deny-action@v2
-        with:
-          command: check advisories bans licenses sources
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Installer cargo-deny
+        run: |
+          f="cargo-deny-$DENY_VERSION-x86_64-unknown-linux-musl"
+          curl -fsSL --retry 5 -o deny.tgz "https://github.com/EmbarkStudios/cargo-deny/releases/download/$DENY_VERSION/$f.tar.gz"
+          echo "$DENY_SHA256  deny.tgz" | sha256sum -c --quiet
+          tar xzf deny.tgz --strip-components=1 -C "$HOME/.cargo/bin" "$f/cargo-deny"
+          rm deny.tgz
+      - run: cargo deny --all-features check advisories bans licenses sources
 
   test:
     strategy:
@@ -95,20 +127,115 @@ jobs:
     env:
       PS_CONTENT_DIR: ${{ inputs.content && format('{0}/Project-s-content', github.workspace) || '' }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Version du contenu
+        id: content
+        if: inputs.content
+        shell: bash
+        run: |
+          ref="${{ inputs.content-ref }}"
+          [ -n "$ref" ] || ref=$(tr -d '[:space:]' < .content-version 2>/dev/null || true)
+          echo "ref=${ref:-v0.1.0}" >> "$GITHUB_OUTPUT"
+          echo "Project-s-content : ${ref:-v0.1.0}" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: inputs.content
         with:
           repository: SforSkill/Project-s-content
-          ref: ${{ inputs.content-ref }}
+          ref: ${{ steps.content.outputs.ref }}
           path: Project-s-content
+      - name: Profil de test
+        shell: bash
+        run: |
+          # Voir l'en-tête : ne remplace que LTO, codegen-units et debuginfo.
+          if [ "${{ inputs.test-release-profile }}" = true ]; then
+            echo "Tests : profil release complet du dépôt" >> "$GITHUB_STEP_SUMMARY"
+          else
+            printf '%s\n' CARGO_PROFILE_RELEASE_LTO=false CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16 CARGO_PROFILE_RELEASE_DEBUG=false >> "$GITHUB_ENV"
+            echo "Tests : profil release avec lto=false, codegen-units=16, debug=false" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          # Windows : rust-lld pour lier les binaires de test (mesuré sur le même
+          # processeur : -18 % sur une recompilation des tests, -4 % à froid).
+          # Les binaires livrés (workflows de release) restent liés par link.exe.
+          if [ "$RUNNER_OS" = Windows ]; then
+            echo CARGO_TARGET_X86_64_PC_WINDOWS_MSVC_LINKER=rust-lld >> "$GITHUB_ENV"
+            echo "Windows : binaires de test liés par rust-lld" >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Bibliothèques système (Bevy)
         if: inputs.bevy && runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libasound2-dev libudev-dev libwayland-dev libxkbcommon-dev
-      - uses: Swatinem/rust-cache@v2
-      # Profil release : les tests de simulation (parties de bots, labo réseau) sont lents en debug.
-      - run: cargo test --workspace --all-features --release --locked
+        run: read -ra pkgs <<< "$BEVY_APT" && sudo apt-get update -q && sudo apt-get install -y --no-install-recommends "${pkgs[@]}"
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        id: cache
+        with:
+          save-if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+      - name: Compilation des tests
+        shell: bash
+        run: |
+          s=$(date +%s)
+          cargo test --workspace --all-features --release --locked --no-run
+          echo "build_s=$(( $(date +%s) - s ))" >> ci-metrics.txt
+      - name: Tests
+        shell: bash
+        run: |
+          s=$(date +%s)
+          cargo test --workspace --all-features --release --locked 2>&1 | tee test-output.txt
+          echo "test_s=$(( $(date +%s) - s ))" >> ci-metrics.txt
       - name: Commande supplémentaire
         if: inputs.extra != '' && runner.os == 'Linux'
         shell: bash
-        run: ${{ inputs.extra }}
+        run: |
+          ${{ inputs.extra }}
+      - name: Métriques
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "### Métriques CI — test (${{ runner.os }})"
+            echo "| mesure | valeur |"
+            echo "|---|---|"
+            echo "| cache Cargo | ${{ steps.cache.outputs.cache-hit == 'true' && 'hit exact' || 'partiel ou absent' }} |"
+            sed 's/=/ | /; s/^/| /; s/$/ |/' ci-metrics.txt 2>/dev/null || true
+            if [ -f test-output.txt ]; then
+              grep -h '^test result' test-output.txt | awk '{p+=$4;f+=$6;i+=$8} END {printf "| tests réussis / échoués / ignorés | %d / %d / %d |\n",p,f,i}'
+            fi
+            echo "| taille target/ | $(du -sh target 2>/dev/null | cut -f1) |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  release-check:
+    # Le binaire livré, avec le profil release du dépôt (LTO, codegen-units), en
+    # parallèle des tests plutôt qu'à leur suite.
+    if: inputs.release-check != ''
+    runs-on: ubuntu-22.04
+    env:
+      PS_CONTENT_DIR: ${{ inputs.content && format('{0}/Project-s-content', github.workspace) || '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Version du contenu
+        id: content
+        if: inputs.content
+        run: |
+          ref="${{ inputs.content-ref }}"
+          [ -n "$ref" ] || ref=$(tr -d '[:space:]' < .content-version 2>/dev/null || true)
+          echo "ref=${ref:-v0.1.0}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: inputs.content
+        with:
+          repository: SforSkill/Project-s-content
+          ref: ${{ steps.content.outputs.ref }}
+          path: Project-s-content
+      - name: Bibliothèques système (Bevy)
+        if: inputs.bevy
+        run: read -ra pkgs <<< "$BEVY_APT" && sudo apt-get update -q && sudo apt-get install -y --no-install-recommends "${pkgs[@]}"
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        id: cache
+        with:
+          # Même cache que le build Linux des workflows de release (mêmes unités :
+          # profil release, features par défaut) : la release repart des
+          # dépendances compilées ici sur main. Les variables CARGO*/RUST* du
+          # job doivent rester identiques des deux côtés (clé de cache).
+          shared-key: release-check
+          save-if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+      - name: Vérification du binaire release
+        run: |
+          s=$(date +%s)
+          ${{ inputs.release-check }}
+          echo "| release-check | $(( $(date +%s) - s )) s (cache : ${{ steps.cache.outputs.cache-hit == 'true' && 'hit exact' || 'partiel ou absent' }}) |" >> "$GITHUB_STEP_SUMMARY"
