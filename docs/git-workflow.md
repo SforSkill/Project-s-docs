@@ -17,11 +17,11 @@ Modèle trunk-based : une seule branche permanente, `main`, toujours livrable. P
 2. PR vers `main`, titre au format [Conventional Commits](https://www.conventionalcommits.org/fr/) : `fix(server): …`, `feat(client): …`. Le squash fait du titre le commit lu par release-please.
 3. Revue, CI verte, fusion.
 4. release-please ouvre ou met à jour la PR `chore(main): release x.y.z` : elle cumule tout ce qui a été fusionné depuis la dernière version (changelog, `version.txt`, `Cargo.toml`, `Cargo.lock`).
-5. Fusionner cette PR quand on veut publier : tag `vx.y.z`, pre-release GitHub, puis `release.yml` y attache les archives Windows et Linux.
+5. Fusionner cette PR quand on veut publier : tag `vx.y.z`, release GitHub, puis `release.yml` y attache les archives Windows et Linux.
 
 Types qui déclenchent une version : `feat` (mineure), `fix` et `perf` (patch), `!` ou `BREAKING CHANGE:` (majeure). `docs`, `chore`, `ci`, `test`, `refactor`, `style`, `build` n'en déclenchent pas.
 
-Versions alpha (`versioning: prerelease`, `prerelease-type: alpha`) : pour passer en stable, fusionner une PR dont le corps du commit contient `Release-As: 0.1.0`.
+Versions alpha (`versioning: prerelease`, `prerelease-type: alpha`) : le suffixe `-alpha.N` signale déjà une version instable, donc la release GitHub n'est pas cochée « pre-release » (une pre-release ne peut pas être « Latest » et n'apparaît pas dans le bloc Releases du dépôt). Pour passer en stable, fusionner une PR dont le corps du commit contient `Release-As: 0.1.0`.
 
 Corriger une ancienne version : créer alors une branche `release/0.x` depuis son tag et y recopier le correctif (cherry-pick). Pas avant d'en avoir besoin.
 

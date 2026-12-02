@@ -10,7 +10,7 @@ Deux modèles ont été comparés : Git Flow (`dev` + `main`, promotion puis rep
 
 ## Décision
 
-Trunk-based : branches courtes vers `main` par PR relue, CI verte et titre Conventional Commits, fusion en squash. release-please maintient une PR de release qui cumule les changements ; la fusionner crée le tag, la pre-release et déclenche la construction des archives. Une GitHub App de l'org fournit le jeton de release-please. Détail : [`docs/git-workflow.md`](../git-workflow.md).
+Trunk-based : branches courtes vers `main` par PR relue, CI verte et titre Conventional Commits, fusion en squash. release-please maintient une PR de release qui cumule les changements ; la fusionner crée le tag, la release GitHub et déclenche la construction des archives. Une GitHub App de l'org fournit le jeton de release-please. Détail : [`docs/git-workflow.md`](../git-workflow.md).
 
 ## Conséquences
 
