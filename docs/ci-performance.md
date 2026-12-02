@@ -101,16 +101,25 @@ test n'est plus recompilé deux fois dans le même job. Son cache Cargo
 (`shared-key: release-check`) est relu par le build Linux des workflows de
 release, qui repartent donc des dépendances déjà compilées sur `main`.
 
-### Windows : Dev Drive
+### Windows : rust-lld pour les binaires de test
 
-`target/` est placé sur un Dev Drive (ReFS, Defender en mode performance), créé
-au début du job et monté par jonction à l'emplacement de `./target`. Cargo et
-rust-cache ne voient pas la différence.
+Les runners `windows-latest` tombent sur au moins trois générations de
+processeurs (AMD EPYC 9V45, 9V74 et 7763). Pour le même build à froid, l'écart
+va de 647 s à 1170 s, soit un facteur 1,8. Comparer deux variantes mesurées
+sur deux runners différents n'a donc **aucune valeur** : les mesures ci-dessous
+sont des A/B réalisés dans un même job, donc sur le même processeur.
 
-| Windows, profil de test | disque standard | rust-lld | Dev Drive |
+| A/B dans un même job (`ps-client`, profil de test) | référence | variante | écart |
 |---|---|---|---|
-| build à froid (`ps-client`, tests) | 1274 s | 866 s | **655 s** (−49 %) |
-| recompilation du binaire | 45 s | 30 s | **25 s** (−45 %) |
+| Dev Drive, EPYC 9V45 : à froid / binaire | 647 s / 23,1 s | 643 s / 24,6 s | bruit |
+| Dev Drive, EPYC 9V74, ordre inversé : à froid / binaire | 823 s / 31,8 s | 841 s / 31,7 s | bruit |
+| rust-lld, EPYC 7763 : à froid | 1170 s | 1118 s | −4 % |
+| rust-lld, EPYC 7763 : recompilation du binaire | 41,1 s | 38,0 s | −8 % |
+| rust-lld, EPYC 7763 : recompilation des tests | 14,0 s | 11,4 s | −18 % |
+
+rust-lld lie donc les binaires de test Windows de la CI. Les binaires
+**livrés** (workflows de release) restent liés par link.exe : leur compatibilité
+est établie et l'outillage de diagnostic (PDB) reste le même.
 
 ### Caches
 
@@ -161,6 +170,82 @@ rust-cache ne voient pas la différence.
 - Image identique : même base, même profil release, mêmes fichiers, même
   utilisateur, même healthcheck. Le healthcheck de la CI est inchangé.
 
+## Résultats (2026-12-01, runners GitHub standards)
+
+« Avant » : médiane des PR réelles des 60 dernières exécutions, cache chaud
+pour l'essentiel. « Après » : PR de migration, exécution relancée avec le cache
+chaud (même commit, mêmes runners qu'en production). « Froid » : première
+exécution sans aucun cache. Minutes : somme des jobs arrondis à la minute,
+Windows comptés ×2 (équivalent facturable d'un dépôt privé ; les dépôts publics
+ne paient rien).
+
+| dépôt | PR avant | PR après, cache chaud | gain | après, à froid | minutes avant → après |
+|---|---|---|---|---|---|
+| Project-s | 389 s | **299 s** | −23 % | 993 s | 20 → 15 |
+| Project-s-engine | 434 s (max 1321 s) | **118 s** | −73 % | 773 s | 24 → 8 |
+| Project-s-simulation | 146 s | **81 s** | −45 % | 127 s | 11 → 8 |
+| Project-s-protocol | 60 s | **42 s** | −30 % | 64 s | 6 → 6 |
+| Project-s-netcode | 54 s | **40 s** | −26 % | 46 s | 6 → 6 |
+| Project-s-server (CI) | 71 s | 71 s | ≈ | 178 s | 8 → 7 |
+| Project-s-server (Docker) | 82 s | **35 s** | −57 % | 104 s | 2 → 2 |
+| Project-s-content | 49 s | 45 s | ≈ | 97 s | 6 → 6 |
+
+Détail des jobs qui portaient le chemin critique :
+
+| job | avant | après |
+|---|---|---|
+| Project-s, test Linux | 385 s | **56 s** (compilation 7 s, tests 3 s) |
+| Project-s, test Windows | 247 s | **141 s** |
+| Project-s, vérification du binaire livré | 188–235 s (à la suite des tests) | 291 s (`release-check`, en parallèle) |
+| Project-s-engine, test Linux | 248–337 s | **48 s** |
+| Project-s-engine, test Windows | 430–1009 s | **111 s** |
+| cargo-deny (tous les dépôts) | 30–52 s | **12–23 s** |
+| package Linux du client (release) | 49 s | **14 s** |
+
+Taille des caches : le cache de test Linux de Project-s passe de 1003 Mio à
+570 Mio (−43 %). Les PR n'écrivent plus de cache, ce qui retire environ 2 Gio
+de doublons dans Project-s.
+
+Tests : **aucun changement dans les tests exécutés**. Pour chaque dépôt et
+chaque OS, les mêmes tests (comparés par nom) passent, échouent ou sont
+ignorés, avant et après : Project-s 58/59, engine 20, simulation 88 (+2
+ignorés), protocol 18, content 20, netcode 8, server 4.
+
+### Pourquoi Project-s ne gagne « que » 23 %
+
+Son chemin critique est maintenant `release-check` (≈290 s). Ce job compile le
+binaire **livré** avec le profil release du dépôt : thin LTO et
+`codegen-units = 1`, c'est-à-dire un seul thread LLVM pour toute la crate
+`ps-client`, qu'aucun cache ne peut sauter puisque c'est le code modifié. Pour
+descendre en dessous, il faudrait :
+
+- ne plus vérifier le binaire LTO sur chaque PR, mais seulement sur `main`.
+  Exclu : cela retirerait une vérification de la PR ;
+- changer le profil release, par exemple `codegen-units = 16`. Exclu : le code
+  machine livré changerait. Le dépôt simulation a mesuré +12 % sur un tick
+  sans ce profil ;
+- utiliser un runner plus puissant (voir Limitations).
+
+Sans `release-check`, la PR Project-s serait à 141 s.
+
+### Variabilité des runners
+
+Le même travail varie d'un facteur 1,8 selon le processeur du runner Windows
+(EPYC 9V45, 9V74 ou 7763), et de ±20 % sous Linux. Les chiffres « après »
+viennent d'un seul échantillon par dépôt. Le suivi hebdomadaire (médiane sur
+14 jours) donnera des valeurs plus robustes.
+
+## Limitations restantes (hors périmètre sans validation)
+
+- **Runners plus gros** (GitHub Larger Runners, payants) : le chemin critique
+  de Project-s est mono-thread (LLVM avec `codegen-units = 1`), donc plus de
+  cœurs n'y changent presque rien. Un processeur plus rapide, oui. Le gain
+  estimé est faible pour le coût : non recommandé pour l'instant.
+- **Cache partagé entre dépôts** : voir plus haut ; nécessite un stockage S3
+  payant.
+- **Rendre `rust / release-check` obligatoire** dans le ruleset de Project-s
+  (action d'administration à faire à la main).
+
 ## Écarté (mesuré)
 
 | piste | mesure | décision |
@@ -168,8 +253,9 @@ rust-cache ne voient pas la différence.
 | mold (Linux) | recompilation du binaire 20,9 s contre 20,2 s avec rust-lld | rust-lld est déjà le linker par défaut sous Linux depuis Rust 1.90 : aucun gain |
 | cargo-nextest | les tests durent 1,5 à 4 s par dépôt | rien à paralléliser ; installer l'outil coûterait plus que le gain |
 | tables de lignes dans les tests | `target/` 4,2 Go contre 2,2 Go, temps +10 % | `debug = false` |
-| `CARGO_BUILD_JOBS=3` | build à froid 543 s contre 622 s, un seul échantillon | dans la variance des runners, non retenu sans mesures répétées |
-| rust-lld (Windows) | −32 % à froid, mais moins bon que Dev Drive | voir la ligne « Dev Drive + rust-lld » de la section Résultats |
+| `CARGO_BUILD_JOBS=3` | build à froid 543 s contre 622 s, sur deux runners différents | non concluant : l'écart entre processeurs de runners (×1,8 sous Windows) dépasse largement l'effet mesuré. Pas de saturation mémoire observée avec 4 jobs sur 16 Go |
+| Dev Drive (Windows) | A/B sur le même processeur : écart dans le bruit (−1 % à +3 %) ; une jonction à la place de `target/` était en outre archivée comme un simple lien par rust-cache, ce qui annulait le cache | retiré. Le gain de −49 % mesuré au premier essai venait d'un runner plus rapide, pas de Dev Drive |
+| rust-lld pour les binaires livrés | — | non : gain modeste, et changer le linker d'un binaire distribué demande une validation de compatibilité qui ne se justifie pas pour ce gain |
 | sccache (backend GitHub Actions) | non retenu | voir « Cache partagé entre dépôts » |
 | apt sans `apt-get update` | les listes apt du runner sont périmées : l'installation échoue et il faut quand même `update` | retiré |
 | artefact de la CI réutilisé par la release | — | la CI ne produit pas le binaire Windows, et le build Linux de release relit déjà le cache de `release-check` |
