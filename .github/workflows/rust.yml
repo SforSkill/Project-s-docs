@@ -82,7 +82,7 @@ jobs:
         run: sudo apt-get update -q && sudo apt-get install -y --no-install-recommends $BEVY_APT
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
-          save-if: true # MESURE TEMPORAIRE
+          save-if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
       - run: cargo clippy --workspace --all-targets --all-features --locked -- -D warnings
       - name: Documentation
         run: cargo doc --workspace --no-deps --all-features --locked
@@ -166,7 +166,7 @@ jobs:
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         id: cache
         with:
-          save-if: true # MESURE TEMPORAIRE
+          save-if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
       - name: Compilation des tests
         shell: bash
         run: |
@@ -233,7 +233,7 @@ jobs:
           # dépendances compilées ici sur main. Les variables CARGO*/RUST* du
           # job doivent rester identiques des deux côtés (clé de cache).
           shared-key: release-check
-          save-if: true # MESURE TEMPORAIRE
+          save-if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
       - name: Vérification du binaire release
         run: |
           s=$(date +%s)
