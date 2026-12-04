@@ -1,0 +1,1234 @@
+id;section;titre_section;exigence;granularite;statut;confiance;depots;preuve;ecart
+AL-00-001;0;Mission principale;PROJECT S — MASTER PLAN : WEBSITE, ANALYTICS, REPLAY & COMPETITIVE ECOSYSTEM.;section;METHOD;-;-;consigne de méthode;-
+AL-00-002;0;Mission principale;PROJECT S — ULTIMATE ANALYTICS ENGINE, STATISTICAL INTELLIGENCE & PERSONAL HUB.;section;METHOD;-;-;consigne de méthode;-
+AL-00-003;0;Mission principale;Replay interactif contrefactuel.;section;METHOD;-;-;consigne de méthode;-
+AL-00-004;0;Mission principale;Laboratoire d'expérimentation.;section;METHOD;-;-;consigne de méthode;-
+AL-00-005;0;Mission principale;Player DNA.;section;METHOD;-;-;consigne de méthode;-
+AL-00-006;0;Mission principale;Génération automatique d'entraînements depuis les erreurs réelles.;section;METHOD;-;-;consigne de méthode;-
+AL-00-007;0;Mission principale;API publique et SDK.;section;METHOD;-;-;consigne de méthode;-
+AL-00-008;0;Mission principale;Skill Tree dynamique.;section;METHOD;-;-;consigne de méthode;-
+AL-00-009;0;Mission principale;Role Intelligence.;section;METHOD;-;-;consigne de méthode;-
+AL-00-010;0;Mission principale;Data Quality Engine.;section;METHOD;-;-;consigne de méthode;-
+AL-00-011;0;Mission principale;Simulateur physique de stuffs.;section;METHOD;-;-;consigne de méthode;-
+AL-00-012;0;Mission principale;Recherche automatique de trajectoires.;section;METHOD;-;-;consigne de méthode;-
+AL-00-013;0;Mission principale;Optimisation des positions et des repères de visée.;section;METHOD;-;-;consigne de méthode;-
+AL-00-014;0;Mission principale;Génération automatique de vidéos explicatives en 3D.;section;METHOD;-;-;consigne de méthode;-
+AL-00-015;0;Mission principale;Commandes natives de placement et d'orientation.;section;METHOD;-;-;consigne de méthode;-
+AL-00-016;0;Mission principale;Base de connaissances communautaire des stuffs.;section;METHOD;-;-;consigne de méthode;-
+AL-00-017;0;Mission principale;Intégration de l'ensemble au Personal Hub.;section;METHOD;-;-;consigne de méthode;-
+AL-01-001;1;Analyse de l'existant;Le moteur physique.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-002;1;Analyse de l'existant;La simulation.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-003;1;Analyse de l'existant;Les collisions.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-004;1;Analyse de l'existant;Les armes.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-005;1;Analyse de l'existant;Les équipements.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-006;1;Analyse de l'existant;Les grenades.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-007;1;Analyse de l'existant;Les commandes de console.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-008;1;Analyse de l'existant;Les formats de maps.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-009;1;Analyse de l'existant;Les assets.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-010;1;Analyse de l'existant;Le rendu 3D.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-011;1;Analyse de l'existant;Les replays.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-012;1;Analyse de l'existant;Les outils de navigation.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-013;1;Analyse de l'existant;Les statistiques.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-014;1;Analyse de l'existant;Le Metric Registry.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-015;1;Analyse de l'existant;Le Model Registry.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-016;1;Analyse de l'existant;Le Widget Registry.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-017;1;Analyse de l'existant;Le Personal Hub.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-018;1;Analyse de l'existant;Les outils d'entraînement.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-019;1;Analyse de l'existant;Le coaching.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-020;1;Analyse de l'existant;Le système de comptes.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-021;1;Analyse de l'existant;Les espaces équipes.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-022;1;Analyse de l'existant;Le Nade Solver de CStonx.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-023;1;Analyse de l'existant;Les outils de visualisation des trajectoires de CStonx.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-024;1;Analyse de l'existant;Conserver.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-025;1;Analyse de l'existant;Améliorer.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-026;1;Analyse de l'existant;Étendre.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-027;1;Analyse de l'existant;Mutualiser.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-028;1;Analyse de l'existant;Fusionner.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-01-029;1;Analyse de l'existant;Remplacer.;section;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+AL-02-001;2;Replay interactif contrefactuel;Consulter un match.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-002;2;Replay interactif contrefactuel;Identifier une erreur.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-003;2;Replay interactif contrefactuel;Ouvrir le replay 2D.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-004;2;Replay interactif contrefactuel;Ouvrir le replay 3D.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-005;2;Replay interactif contrefactuel;Choisir une situation.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-006;2;Replay interactif contrefactuel;Sélectionner un instant.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-007;2;Replay interactif contrefactuel;Cliquer sur « Rejouer cette situation ».;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-008;2;Replay interactif contrefactuel;Lancer Project S.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-009;2;Replay interactif contrefactuel;Charger la situation sélectionnée.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-010;2;Replay interactif contrefactuel;Reprendre le contrôle du personnage.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-011;2;Replay interactif contrefactuel;Essayer une autre approche.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-02-012;2;Replay interactif contrefactuel;Comparer les résultats.;section;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs 
+AL-03-001;3;Reconstruction d'un état jouable;Position des joueurs.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-002;3;Reconstruction d'un état jouable;Orientation.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-003;3;Reconstruction d'un état jouable;Vélocité.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-004;3;Reconstruction d'un état jouable;Accélération.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-005;3;Reconstruction d'un état jouable;Santé.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-006;3;Reconstruction d'un état jouable;Armure.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-007;3;Reconstruction d'un état jouable;Inventaire.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-008;3;Reconstruction d'un état jouable;Arme active.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-009;3;Reconstruction d'un état jouable;Munitions.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-010;3;Reconstruction d'un état jouable;Recoil.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-011;3;Reconstruction d'un état jouable;État des équipements.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-012;3;Reconstruction d'un état jouable;Effets actifs.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-013;3;Reconstruction d'un état jouable;État des grenades.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-014;3;Reconstruction d'un état jouable;État des collisions.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-015;3;Reconstruction d'un état jouable;Éléments dynamiques.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-016;3;Reconstruction d'un état jouable;Objectifs.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-017;3;Reconstruction d'un état jouable;Temps restant.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-018;3;Reconstruction d'un état jouable;Score.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-019;3;Reconstruction d'un état jouable;Économie.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-020;3;Reconstruction d'un état jouable;État des animations.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-021;3;Reconstruction d'un état jouable;Timers.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-022;3;Reconstruction d'un état jouable;États internes pertinents.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-023;3;Reconstruction d'un état jouable;Générateurs pseudo-aléatoires lorsque nécessaires.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-024;3;Reconstruction d'un état jouable;Versions des maps.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-025;3;Reconstruction d'un état jouable;Versions de simulation.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-03-026;3;Reconstruction d'un état jouable;Versions des assets.;section;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+AL-04-001;4;Branching Replay Engine;Situation originale.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-002;4;Branching Replay Engine;Alternative 1.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-003;4;Branching Replay Engine;Alternative 2.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-004;4;Branching Replay Engine;Alternative 3.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-005;4;Branching Replay Engine;Identifiant.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-006;4;Branching Replay Engine;Replay parent.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-007;4;Branching Replay Engine;Tick de départ.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-008;4;Branching Replay Engine;État initial.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-009;4;Branching Replay Engine;Configuration.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-010;4;Branching Replay Engine;Mode de comportement des adversaires.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-011;4;Branching Replay Engine;Résultat.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-012;4;Branching Replay Engine;Statistiques.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-04-013;4;Branching Replay Engine;Historique.;section;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+AL-05-001;5;Comportement des adversaires;Comportement des adversaires;section (sans sous-item);MISSING;moyenne;-;aucune occurrence ghost/reactive dans simulation et analytics;ghost, bots réactifs, variations absents
+AL-06-001;6;Comparaison des alternatives;Résultat.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-002;6;Comparaison des alternatives;Dégâts.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-003;6;Comparaison des alternatives;Temps.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-004;6;Comparaison des alternatives;Précision.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-005;6;Comparaison des alternatives;Placement.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-006;6;Comparaison des alternatives;Mouvement.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-007;6;Comparaison des alternatives;Exposition.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-008;6;Comparaison des alternatives;Gestion de l'objectif.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-009;6;Comparaison des alternatives;Utilisation des équipements.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-010;6;Comparaison des alternatives;Soutien collectif.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-011;6;Comparaison des alternatives;Probabilité estimée de réussite.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-06-012;6;Comparaison des alternatives;Différence avec la situation originale.;section;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné 
+AL-07-001;7;Laboratoire d'expérimentation personnel;Sensibilité.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-002;7;Laboratoire d'expérimentation personnel;Sensibilité de visée.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-003;7;Laboratoire d'expérimentation personnel;Crosshair.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-004;7;Laboratoire d'expérimentation personnel;Résolution.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-005;7;Laboratoire d'expérimentation personnel;FOV lorsque configurable.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-006;7;Laboratoire d'expérimentation personnel;Paramètres graphiques.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-007;7;Laboratoire d'expérimentation personnel;Paramètres de mouvement disponibles.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-008;7;Laboratoire d'expérimentation personnel;Routine d'entraînement.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-009;7;Laboratoire d'expérimentation personnel;Temps d'échauffement.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-010;7;Laboratoire d'expérimentation personnel;Type d'exercice.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-011;7;Laboratoire d'expérimentation personnel;Arme.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-012;7;Laboratoire d'expérimentation personnel;Préparation avant match.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-013;7;Laboratoire d'expérimentation personnel;Comparer deux sensibilités.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-014;7;Laboratoire d'expérimentation personnel;Comparer deux crosshairs.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-015;7;Laboratoire d'expérimentation personnel;Mesurer l'évolution de la précision après un changement.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-016;7;Laboratoire d'expérimentation personnel;Comparer les performances avec ou sans échauffement.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-07-017;7;Laboratoire d'expérimentation personnel;Mesurer l'impact d'un entraînement spécifique.;section;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand
+AL-08-001;8;Experimental Design Engine;Comparaison avant/après.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-002;8;Experimental Design Engine;A/B testing.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-003;8;Experimental Design Engine;Tests croisés.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-004;8;Experimental Design Engine;Randomisation des conditions.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-005;8;Experimental Design Engine;Séquences ABBA.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-006;8;Experimental Design Engine;Comparaisons intra-joueur.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-007;8;Experimental Design Engine;Périodes d'adaptation.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-008;8;Experimental Design Engine;Répétitions contrôlées.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-009;8;Experimental Design Engine;Effet d'apprentissage.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-010;8;Experimental Design Engine;Ordre des essais.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-011;8;Experimental Design Engine;Difficulté des exercices.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-012;8;Experimental Design Engine;Niveau des adversaires.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-013;8;Experimental Design Engine;Variabilité naturelle.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-014;8;Experimental Design Engine;Changements de patch.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-015;8;Experimental Design Engine;Conditions techniques.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-016;8;Experimental Design Engine;Différence moyenne.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-017;8;Experimental Design Engine;Différence médiane.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-018;8;Experimental Design Engine;Taille d'effet.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-019;8;Experimental Design Engine;Intervalle de confiance.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-020;8;Experimental Design Engine;Distribution.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-021;8;Experimental Design Engine;Probabilité estimée d'amélioration.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-022;8;Experimental Design Engine;Stabilité du résultat.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-023;8;Experimental Design Engine;Tests appariés.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-024;8;Experimental Design Engine;Bootstrap groupé.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-025;8;Experimental Design Engine;Modèles à effets mixtes.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-026;8;Experimental Design Engine;Permutation tests.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-08-027;8;Experimental Design Engine;Approches bayésiennes.;section;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+AL-09-001;9;Intégration au Personal Hub;Expériences en cours.;section;MISSING;haute;website;resources/hub/widgets.json : 11 types, aucun type expérience;widget à créer
+AL-09-002;9;Intégration au Personal Hub;Historique des expériences.;section;MISSING;haute;website;resources/hub/widgets.json : 11 types, aucun type expérience;widget à créer
+AL-09-003;9;Intégration au Personal Hub;Comparatifs.;section;MISSING;haute;website;resources/hub/widgets.json : 11 types, aucun type expérience;widget à créer
+AL-09-004;9;Intégration au Personal Hub;Résultats.;section;MISSING;haute;website;resources/hub/widgets.json : 11 types, aucun type expérience;widget à créer
+AL-09-005;9;Intégration au Personal Hub;Objectifs.;section;MISSING;haute;website;resources/hub/widgets.json : 11 types, aucun type expérience;widget à créer
+AL-09-006;9;Intégration au Personal Hub;Configurations sauvegardées.;section;MISSING;haute;website;resources/hub/widgets.json : 11 types, aucun type expérience;widget à créer
+AL-09-007;9;Intégration au Personal Hub;Graphiques.;section;MISSING;haute;website;resources/hub/widgets.json : 11 types, aucun type expérience;widget à créer
+AL-09-008;9;Intégration au Personal Hub;Replays associés.;section;MISSING;haute;website;resources/hub/widgets.json : 11 types, aucun type expérience;widget à créer
+AL-09-009;9;Intégration au Personal Hub;Recommandations.;section;MISSING;haute;website;resources/hub/widgets.json : 11 types, aucun type expérience;widget à créer
+AL-10-001;10;Signature comportementale;Agressivité observée.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-002;10;Signature comportementale;Passivité observée.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-003;10;Signature comportementale;Préférences d'engagement.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-004;10;Signature comportementale;Positions privilégiées.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-005;10;Signature comportementale;Types de déplacement.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-006;10;Signature comportementale;Gestion des distances.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-007;10;Signature comportementale;Préférences d'armes.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-008;10;Signature comportementale;Utilisation des équipements.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-009;10;Signature comportementale;Gestion des risques.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-010;10;Signature comportementale;Timing.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-011;10;Signature comportementale;Tendances de rotation.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-012;10;Signature comportementale;Création d'espace.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-013;10;Signature comportementale;Soutien.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-014;10;Signature comportementale;Trading.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-015;10;Signature comportementale;Autonomie.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-016;10;Signature comportementale;Coordination.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-017;10;Signature comportementale;Adaptabilité.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-018;10;Signature comportementale;Régularité.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-019;10;Signature comportementale;Comportements selon les situations numériques.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-10-020;10;Signature comportementale;Comportements selon les phases du round.;section;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles
+AL-11-001;11;Algorithmes Player DNA;Normalisée.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-002;11;Algorithmes Player DNA;Contextualisée.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-003;11;Algorithmes Player DNA;Versionnée.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-004;11;Algorithmes Player DNA;Accompagnée d'une incertitude.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-005;11;Algorithmes Player DNA;Clustering hiérarchique.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-006;11;Algorithmes Player DNA;K-means.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-007;11;Algorithmes Player DNA;Gaussian Mixture Models.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-008;11;Algorithmes Player DNA;HDBSCAN.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-009;11;Algorithmes Player DNA;PCA.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-010;11;Algorithmes Player DNA;UMAP pour la visualisation exploratoire.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-011;11;Algorithmes Player DNA;Modèles probabilistes de comportement.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-012;11;Algorithmes Player DNA;Embeddings de séquences.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-013;11;Algorithmes Player DNA;Entry.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-014;11;Algorithmes Player DNA;Support.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-015;11;Algorithmes Player DNA;Anchor.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-016;11;Algorithmes Player DNA;Rotator.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-017;11;Algorithmes Player DNA;Lurker.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-018;11;Algorithmes Player DNA;Aggressive playmaker.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-019;11;Algorithmes Player DNA;Defensive specialist.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-020;11;Algorithmes Player DNA;Utility specialist.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-021;11;Algorithmes Player DNA;Trade specialist.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-11-022;11;Algorithmes Player DNA;Flexible player.;section;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+AL-12-001;12;Compatibilité entre joueurs;Complémentarité.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-12-002;12;Compatibilité entre joueurs;Redondance.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-12-003;12;Compatibilité entre joueurs;Couverture des compétences.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-12-004;12;Compatibilité entre joueurs;Répartition des rôles.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-12-005;12;Compatibilité entre joueurs;Coordination historique.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-12-006;12;Compatibilité entre joueurs;Synergie observée.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-12-007;12;Compatibilité entre joueurs;Équilibre des comportements.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-12-008;12;Compatibilité entre joueurs;Compatibilité théorique.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-12-009;12;Compatibilité entre joueurs;Synergie effectivement observée.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-12-010;12;Compatibilité entre joueurs;Résultats collectifs.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-12-011;12;Compatibilité entre joueurs;Incertitude.;section;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+AL-13-001;13;Détection dynamique des rôles;Par action.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-002;13;Détection dynamique des rôles;Par phase.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-003;13;Détection dynamique des rôles;Par round.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-004;13;Détection dynamique des rôles;Par côté.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-005;13;Détection dynamique des rôles;Par map.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-006;13;Détection dynamique des rôles;Par match.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-007;13;Détection dynamique des rôles;Par période.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-008;13;Détection dynamique des rôles;Ordre d'engagement.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-009;13;Détection dynamique des rôles;Positions.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-010;13;Détection dynamique des rôles;Distances entre alliés.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-011;13;Détection dynamique des rôles;Trajectoires.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-012;13;Détection dynamique des rôles;Contrôle spatial.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-013;13;Détection dynamique des rôles;Utilisation des équipements.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-014;13;Détection dynamique des rôles;Couverture.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-015;13;Détection dynamique des rôles;Objectifs.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-016;13;Détection dynamique des rôles;Trades.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-017;13;Détection dynamique des rôles;Rotations.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-13-018;13;Détection dynamique des rôles;Interactions collectives.;section;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés 
+AL-14-001;14;Algorithme de classification;Règles explicables.;section;EXPERIMENTAL;moyenne;analytics;ps-analytics::role;seuils non calibrés
+AL-14-002;14;Algorithme de classification;Classification multi-label.;section;EXPERIMENTAL;moyenne;analytics;ps-analytics::role;seuils non calibrés
+AL-14-003;14;Algorithme de classification;Hidden Markov Models.;section;EXPERIMENTAL;moyenne;analytics;ps-analytics::role;seuils non calibrés
+AL-14-004;14;Algorithme de classification;Modèles de segmentation temporelle.;section;EXPERIMENTAL;moyenne;analytics;ps-analytics::role;seuils non calibrés
+AL-14-005;14;Algorithme de classification;Modèles supervisés lorsque suffisamment de données annotées existent.;section;EXPERIMENTAL;moyenne;analytics;ps-analytics::role;seuils non calibrés
+AL-14-006;14;Algorithme de classification;Entry : 58 %.;section;EXPERIMENTAL;moyenne;analytics;ps-analytics::role;seuils non calibrés
+AL-14-007;14;Algorithme de classification;Support : 26 %.;section;EXPERIMENTAL;moyenne;analytics;ps-analytics::role;seuils non calibrés
+AL-14-008;14;Algorithme de classification;Playmaker : 12 %.;section;EXPERIMENTAL;moyenne;analytics;ps-analytics::role;seuils non calibrés
+AL-14-009;14;Algorithme de classification;Autres : 4 %.;section;EXPERIMENTAL;moyenne;analytics;ps-analytics::role;seuils non calibrés
+AL-15-001;15;Statistiques contextualisées par rôle;S-Rating.;section;MISSING;faible;analytics;non trouvé;-
+AL-15-002;15;Statistiques contextualisées par rôle;S-Team.;section;MISSING;faible;analytics;non trouvé;-
+AL-15-003;15;Statistiques contextualisées par rôle;S-Space.;section;MISSING;faible;analytics;non trouvé;-
+AL-15-004;15;Statistiques contextualisées par rôle;S-Impact.;section;MISSING;faible;analytics;non trouvé;-
+AL-15-005;15;Statistiques contextualisées par rôle;Coaching.;section;MISSING;faible;analytics;non trouvé;-
+AL-15-006;15;Statistiques contextualisées par rôle;Player DNA.;section;MISSING;faible;analytics;non trouvé;-
+AL-15-007;15;Statistiques contextualisées par rôle;Scouting.;section;MISSING;faible;analytics;non trouvé;-
+AL-15-008;15;Statistiques contextualisées par rôle;Comparatifs.;section;MISSING;faible;analytics;non trouvé;-
+AL-15-009;15;Statistiques contextualisées par rôle;Personal Hub.;section;MISSING;faible;analytics;non trouvé;-
+AL-16-001;16;Arbre de compétences;Aim.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-002;16;Arbre de compétences;Crosshair Placement.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-003;16;Arbre de compétences;Recoil.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-004;16;Arbre de compétences;Movement.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-005;16;Arbre de compétences;Positioning.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-006;16;Arbre de compétences;Utility.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-007;16;Arbre de compétences;Economy.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-008;16;Arbre de compétences;Decision Making.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-009;16;Arbre de compétences;Awareness.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-010;16;Arbre de compétences;Teamplay.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-011;16;Arbre de compétences;Trading.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-012;16;Arbre de compétences;Space Creation.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-013;16;Arbre de compétences;Clutch.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-014;16;Arbre de compétences;Adaptability.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-015;16;Arbre de compétences;Consistency.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-016;16;Arbre de compétences;Objectives.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-017;16;Arbre de compétences;Acquisition.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-018;16;Arbre de compétences;Flick.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-019;16;Arbre de compétences;Tracking.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-020;16;Arbre de compétences;Micro-adjustments.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-021;16;Arbre de compétences;Target switching.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-022;16;Arbre de compétences;First bullet accuracy.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-16-023;16;Arbre de compétences;Recoil compensation.;section;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+AL-17-001;17;Progression des compétences;Résultats réels.;section;PARTIAL;moyenne;analytics;statuts du moteur;aucune progression humaine
+AL-17-002;17;Progression des compétences;Difficulté.;section;PARTIAL;moyenne;analytics;statuts du moteur;aucune progression humaine
+AL-17-003;17;Progression des compétences;Régularité.;section;PARTIAL;moyenne;analytics;statuts du moteur;aucune progression humaine
+AL-17-004;17;Progression des compétences;Volume de données.;section;PARTIAL;moyenne;analytics;statuts du moteur;aucune progression humaine
+AL-17-005;17;Progression des compétences;Évolution.;section;PARTIAL;moyenne;analytics;statuts du moteur;aucune progression humaine
+AL-17-006;17;Progression des compétences;Comparaison contextualisée.;section;PARTIAL;moyenne;analytics;statuts du moteur;aucune progression humaine
+AL-17-007;17;Progression des compétences;Niveau de confiance.;section;PARTIAL;moyenne;analytics;statuts du moteur;aucune progression humaine
+AL-17-008;17;Progression des compétences;Conservation des acquis.;section;PARTIAL;moyenne;analytics;statuts du moteur;aucune progression humaine
+AL-18-001;18;Dépendances;Préaim.;section;TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+AL-18-002;18;Dépendances;Acquisition.;section;TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+AL-18-003;18;Dépendances;Premier tir.;section;TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+AL-18-004;18;Dépendances;Conversion du duel.;section;TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+AL-18-005;18;Dépendances;D'identifier une faiblesse.;section;TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+AL-18-006;18;Dépendances;De comprendre ses composants.;section;TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+AL-18-007;18;Dépendances;De consulter les statistiques associées.;section;TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+AL-18-008;18;Dépendances;De revoir les erreurs.;section;TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+AL-18-009;18;Dépendances;De lancer un exercice.;section;TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+AL-18-010;18;Dépendances;De suivre la progression.;section;TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+AL-19-001;19;Scenario Generator;Death Cause Analysis.;section;PARTIAL;haute;analytics;drills_follow_tips_then_weak_axes (table conseil → exercice);aucun scénario jouable généré
+AL-19-002;19;Scenario Generator;Aim Analytics.;section;PARTIAL;haute;analytics;drills_follow_tips_then_weak_axes (table conseil → exercice);aucun scénario jouable généré
+AL-19-003;19;Scenario Generator;Movement Analytics.;section;PARTIAL;haute;analytics;drills_follow_tips_then_weak_axes (table conseil → exercice);aucun scénario jouable généré
+AL-19-004;19;Scenario Generator;Positioning Intelligence.;section;PARTIAL;haute;analytics;drills_follow_tips_then_weak_axes (table conseil → exercice);aucun scénario jouable généré
+AL-19-005;19;Scenario Generator;Trading Intelligence.;section;PARTIAL;haute;analytics;drills_follow_tips_then_weak_axes (table conseil → exercice);aucun scénario jouable généré
+AL-19-006;19;Scenario Generator;Utility Intelligence.;section;PARTIAL;haute;analytics;drills_follow_tips_then_weak_axes (table conseil → exercice);aucun scénario jouable généré
+AL-19-007;19;Scenario Generator;Decision Intelligence.;section;PARTIAL;haute;analytics;drills_follow_tips_then_weak_axes (table conseil → exercice);aucun scénario jouable généré
+AL-19-008;19;Scenario Generator;Role Intelligence.;section;PARTIAL;haute;analytics;drills_follow_tips_then_weak_axes (table conseil → exercice);aucun scénario jouable généré
+AL-19-009;19;Scenario Generator;Replay & Retry.;section;PARTIAL;haute;analytics;drills_follow_tips_then_weak_axes (table conseil → exercice);aucun scénario jouable généré
+AL-20-001;20;Paramètres des scénarios;Map.;section;MISSING;haute;-;-;-
+AL-20-002;20;Paramètres des scénarios;Zone.;section;MISSING;haute;-;-;-
+AL-20-003;20;Paramètres des scénarios;Position initiale.;section;MISSING;haute;-;-;-
+AL-20-004;20;Paramètres des scénarios;Orientation.;section;MISSING;haute;-;-;-
+AL-20-005;20;Paramètres des scénarios;Arme.;section;MISSING;haute;-;-;-
+AL-20-006;20;Paramètres des scénarios;Équipement.;section;MISSING;haute;-;-;-
+AL-20-007;20;Paramètres des scénarios;Santé.;section;MISSING;haute;-;-;-
+AL-20-008;20;Paramètres des scénarios;Distance.;section;MISSING;haute;-;-;-
+AL-20-009;20;Paramètres des scénarios;Vélocité.;section;MISSING;haute;-;-;-
+AL-20-010;20;Paramètres des scénarios;Type de cible.;section;MISSING;haute;-;-;-
+AL-20-011;20;Paramètres des scénarios;Comportement.;section;MISSING;haute;-;-;-
+AL-20-012;20;Paramètres des scénarios;Timing.;section;MISSING;haute;-;-;-
+AL-20-013;20;Paramètres des scénarios;Difficulté.;section;MISSING;haute;-;-;-
+AL-20-014;20;Paramètres des scénarios;Conditions de réussite.;section;MISSING;haute;-;-;-
+AL-20-015;20;Paramètres des scénarios;Métriques évaluées.;section;MISSING;haute;-;-;-
+AL-21-001;21;Adaptive Training Engine;Taux de réussite.;section;MISSING;haute;-;-;-
+AL-21-002;21;Adaptive Training Engine;Régularité.;section;MISSING;haute;-;-;-
+AL-21-003;21;Adaptive Training Engine;Erreur mécanique.;section;MISSING;haute;-;-;-
+AL-21-004;21;Adaptive Training Engine;Progression.;section;MISSING;haute;-;-;-
+AL-21-005;21;Adaptive Training Engine;Fatigue observable dans les performances, sans prétendre diagnostiquer son état réel.;section;MISSING;haute;-;-;-
+AL-21-006;21;Adaptive Training Engine;Maîtrise.;section;MISSING;haute;-;-;-
+AL-21-007;21;Adaptive Training Engine;Difficulté.;section;MISSING;haute;-;-;-
+AL-21-008;21;Adaptive Training Engine;Curriculum learning.;section;MISSING;haute;-;-;-
+AL-21-009;21;Adaptive Training Engine;Répétition espacée.;section;MISSING;haute;-;-;-
+AL-21-010;21;Adaptive Training Engine;Estimation de compétence.;section;MISSING;haute;-;-;-
+AL-21-011;21;Adaptive Training Engine;Ajustement adaptatif de difficulté.;section;MISSING;haute;-;-;-
+AL-21-012;21;Adaptive Training Engine;Modèles de progression.;section;MISSING;haute;-;-;-
+AL-22-001;22;Validation du transfert;Performance en exercice.;section;DATA_REQUIRED;haute;-;-;demande des matchs humains avant/après
+AL-22-002;22;Validation du transfert;Performance compétitive.;section;DATA_REQUIRED;haute;-;-;demande des matchs humains avant/après
+AL-22-003;22;Validation du transfert;Progression durable.;section;DATA_REQUIRED;haute;-;-;demande des matchs humains avant/après
+AL-22-004;22;Validation du transfert;Effet temporaire.;section;DATA_REQUIRED;haute;-;-;demande des matchs humains avant/après
+AL-22-005;22;Validation du transfert;Corrélation.;section;DATA_REQUIRED;haute;-;-;demande des matchs humains avant/après
+AL-22-006;22;Validation du transfert;Effet causal lorsqu'un protocole permet de l'estimer.;section;DATA_REQUIRED;haute;-;-;demande des matchs humains avant/après
+AL-23-001;23;Qualité des données;Complétude.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-002;23;Qualité des données;Intégrité.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-003;23;Qualité des données;Synchronisation.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-004;23;Qualité des données;Continuité temporelle.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-005;23;Qualité des données;Déduplication.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-006;23;Qualité des données;Cohérence.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-007;23;Qualité des données;Précision.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-008;23;Qualité des données;Provenance.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-009;23;Qualité des données;Version.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-010;23;Qualité des données;Événements manquants.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-011;23;Qualité des données;Ticks manquants.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-012;23;Qualité des données;Données client non fiables.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-013;23;Qualité des données;Assets incompatibles.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-23-014;23;Qualité des données;Replays partiels.;section;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) 
+AL-24-001;24;Qualité par famille de métriques;Statistiques générales.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-24-002;24;Qualité par famille de métriques;Aim.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-24-003;24;Qualité par famille de métriques;Mouvement.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-24-004;24;Qualité par famille de métriques;Visibilité.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-24-005;24;Qualité par famille de métriques;Recoil.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-24-006;24;Qualité par famille de métriques;Positionnement.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-24-007;24;Qualité par famille de métriques;Économie.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-24-008;24;Qualité par famille de métriques;Objectifs.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-24-009;24;Qualité par famille de métriques;Teamplay.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-24-010;24;Qualité par famille de métriques;Modèles probabilistes.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-24-011;24;Qualité par famille de métriques;Replays.;section;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+AL-25-001;25;Data Lineage;Match source.;section;TESTED;haute;analytics;lineage_finds_stale_analyses;-
+AL-25-002;25;Data Lineage;Événements.;section;TESTED;haute;analytics;lineage_finds_stale_analyses;-
+AL-25-003;25;Data Lineage;Version de simulation.;section;TESTED;haute;analytics;lineage_finds_stale_analyses;-
+AL-25-004;25;Data Lineage;Version du calcul.;section;TESTED;haute;analytics;lineage_finds_stale_analyses;-
+AL-25-005;25;Data Lineage;Version du modèle.;section;TESTED;haute;analytics;lineage_finds_stale_analyses;-
+AL-25-006;25;Data Lineage;Caractéristiques utilisées.;section;TESTED;haute;analytics;lineage_finds_stale_analyses;-
+AL-25-007;25;Data Lineage;État de qualité.;section;TESTED;haute;analytics;lineage_finds_stale_analyses;-
+AL-25-008;25;Data Lineage;Date de traitement.;section;TESTED;haute;analytics;lineage_finds_stale_analyses;-
+AL-26-001;26;Developer Platform;API publique versionnée.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-002;26;Developer Platform;Documentation OpenAPI.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-003;26;Developer Platform;Authentification.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-004;26;Developer Platform;Clés API.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-005;26;Developer Platform;Permissions.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-006;26;Developer Platform;Scopes.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-007;26;Developer Platform;Quotas.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-008;26;Developer Platform;Rate limiting.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-009;26;Developer Platform;Exemples.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-010;26;Developer Platform;SDK.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-011;26;Developer Platform;Environnement de test.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-26-012;26;Developer Platform;Changelog.;section;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+AL-27-001;27;SDK officiels;Rust.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-002;27;SDK officiels;TypeScript.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-003;27;SDK officiels;Python.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-004;27;SDK officiels;Consultation des profils publics.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-005;27;SDK officiels;Consultation des matchs autorisés.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-006;27;SDK officiels;Statistiques.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-007;27;SDK officiels;Méta.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-008;27;SDK officiels;Maps.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-009;27;SDK officiels;Armes.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-010;27;SDK officiels;Classements.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-011;27;SDK officiels;Équipes.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-012;27;SDK officiels;Replays autorisés.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-013;27;SDK officiels;Bibliothèque de stuffs.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-27-014;27;SDK officiels;Manifestes de contenu.;section;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+AL-28-001;28;Vision générale;Vision générale;section (sans sous-item);METHOD;-;-;titre de partie;-
+AL-29-001;29;Simulateur manuel de stuffs;Map.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-002;29;Simulateur manuel de stuffs;Version de map.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-003;29;Simulateur manuel de stuffs;Équipement.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-004;29;Simulateur manuel de stuffs;Position initiale X, Y, Z.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-005;29;Simulateur manuel de stuffs;Orientation de visée.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-006;29;Simulateur manuel de stuffs;Posture.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-007;29;Simulateur manuel de stuffs;Mode de lancer.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-008;29;Simulateur manuel de stuffs;Force de lancer lorsque applicable.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-009;29;Simulateur manuel de stuffs;Vélocité initiale.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-010;29;Simulateur manuel de stuffs;Déplacement.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-011;29;Simulateur manuel de stuffs;Saut.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-012;29;Simulateur manuel de stuffs;Timing.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-013;29;Simulateur manuel de stuffs;Zone cible.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-014;29;Simulateur manuel de stuffs;Cliquer sur une carte 2D.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-015;29;Simulateur manuel de stuffs;Cliquer sur une surface en 3D.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-016;29;Simulateur manuel de stuffs;Saisir des coordonnées.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-017;29;Simulateur manuel de stuffs;Sélectionner un callout.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-018;29;Simulateur manuel de stuffs;Choisir une position enregistrée.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-019;29;Simulateur manuel de stuffs;Importer une position depuis le jeu.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-020;29;Simulateur manuel de stuffs;Choisir une position issue d'un replay.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-021;29;Simulateur manuel de stuffs;Origine.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-022;29;Simulateur manuel de stuffs;Trajectoire.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-023;29;Simulateur manuel de stuffs;Rebonds.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-024;29;Simulateur manuel de stuffs;Collisions.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-025;29;Simulateur manuel de stuffs;Position d'activation.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-026;29;Simulateur manuel de stuffs;Position finale.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-027;29;Simulateur manuel de stuffs;Temps de trajet.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-028;29;Simulateur manuel de stuffs;Durée d'effet.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-029;29;Simulateur manuel de stuffs;Zone d'effet.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-030;29;Simulateur manuel de stuffs;Validité du lancer.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-29-031;29;Simulateur manuel de stuffs;Éventuelles contraintes.;section;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+AL-30-001;30;Simulation physique exacte;Gravité.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-002;30;Simulation physique exacte;Vélocité.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-003;30;Simulation physique exacte;Accélération.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-004;30;Simulation physique exacte;Position de lancement.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-005;30;Simulation physique exacte;Orientation.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-006;30;Simulation physique exacte;Offset de la main ou de l'équipement.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-007;30;Simulation physique exacte;Posture.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-008;30;Simulation physique exacte;Vitesse du personnage.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-009;30;Simulation physique exacte;Impulsion initiale.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-010;30;Simulation physique exacte;Géométrie des collisions.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-011;30;Simulation physique exacte;Matériaux.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-012;30;Simulation physique exacte;Restitution.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-013;30;Simulation physique exacte;Friction.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-014;30;Simulation physique exacte;Rebonds.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-015;30;Simulation physique exacte;Collisions avec les surfaces.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-016;30;Simulation physique exacte;Objets dynamiques pertinents.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-017;30;Simulation physique exacte;Timers.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-018;30;Simulation physique exacte;Conditions d'activation.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-019;30;Simulation physique exacte;Conditions de fin de trajectoire.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-30-020;30;Simulation physique exacte;Règles spécifiques à chaque équipement.;section;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine
+AL-31-001;31;Gestion précise des collisions;BVH.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-002;31;Gestion précise des collisions;AABB.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-003;31;Gestion précise des collisions;Spatial partitioning.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-004;31;Gestion précise des collisions;Raycasting.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-005;31;Gestion précise des collisions;Swept collision.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-006;31;Gestion précise des collisions;Continuous Collision Detection.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-007;31;Gestion précise des collisions;Time of Impact.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-008;31;Gestion précise des collisions;Collision shapes.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-009;31;Gestion précise des collisions;Spatial hashing.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-010;31;Gestion précise des collisions;Géométrie visible.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-011;31;Gestion précise des collisions;Géométrie de collision.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-012;31;Gestion précise des collisions;Éléments décoratifs sans collision.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-013;31;Gestion précise des collisions;Objets dynamiques.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-31-014;31;Gestion précise des collisions;Surfaces possédant des propriétés spécifiques.;section;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+AL-32-001;32;Modes de recherche automatique;Orientation.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-002;32;Modes de recherche automatique;Mode de lancer.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-003;32;Modes de recherche automatique;Conditions de mouvement autorisées.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-004;32;Modes de recherche automatique;Trajectoire valide.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-005;32;Modes de recherche automatique;Le placement est facilement reproductible.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-006;32;Modes de recherche automatique;Le repère de visée est identifiable.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-007;32;Modes de recherche automatique;Simplicité.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-008;32;Modes de recherche automatique;Précision.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-009;32;Modes de recherche automatique;Robustesse.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-010;32;Modes de recherche automatique;Rapidité.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-011;32;Modes de recherche automatique;Sécurité contextuelle estimée.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-012;32;Modes de recherche automatique;Qualité des repères.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-32-013;32;Modes de recherche automatique;Facilité de mémorisation.;section;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+AL-33-001;33;Trajectory Search Engine;Position X.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-002;33;Trajectory Search Engine;Position Y.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-003;33;Trajectory Search Engine;Position Z.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-004;33;Trajectory Search Engine;Yaw.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-005;33;Trajectory Search Engine;Pitch.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-006;33;Trajectory Search Engine;Posture.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-007;33;Trajectory Search Engine;Type de lancer.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-008;33;Trajectory Search Engine;Vélocité initiale.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-009;33;Trajectory Search Engine;Timing.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-010;33;Trajectory Search Engine;Équipement.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-011;33;Trajectory Search Engine;Navmesh.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-012;33;Trajectory Search Engine;Graphe de navigation.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-013;33;Trajectory Search Engine;Surfaces de placement.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-014;33;Trajectory Search Engine;Positions proches des repères.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-015;33;Trajectory Search Engine;Échantillonnage stratifié.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-016;33;Trajectory Search Engine;Suites de Sobol ou Halton lorsque pertinentes.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-017;33;Trajectory Search Engine;Candidats issus de solutions précédentes.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-018;33;Trajectory Search Engine;Grid refinement.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-019;33;Trajectory Search Engine;Coordinate search.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-020;33;Trajectory Search Engine;Nelder-Mead.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-021;33;Trajectory Search Engine;Differential Evolution.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-022;33;Trajectory Search Engine;CMA-ES.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-023;33;Trajectory Search Engine;Optimisation bayésienne.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-33-024;33;Trajectory Search Engine;Multi-start optimisation.;section;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread
+AL-34-001;34;Optimisation des performances de recherche;Calcul parallèle Rust.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-002;34;Optimisation des performances de recherche;Rayon.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-003;34;Optimisation des performances de recherche;Spatial acceleration.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-004;34;Optimisation des performances de recherche;Précalcul des collisions.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-005;34;Optimisation des performances de recherche;Caches par version de map.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-006;34;Optimisation des performances de recherche;Caches par équipement.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-007;34;Optimisation des performances de recherche;Déduplication.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-008;34;Optimisation des performances de recherche;Réutilisation des candidats.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-009;34;Optimisation des performances de recherche;Early rejection.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-010;34;Optimisation des performances de recherche;Branch and bound lorsque des bornes valides existent.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-011;34;Optimisation des performances de recherche;Traitements par lots.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-012;34;Optimisation des performances de recherche;Annulation.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-013;34;Optimisation des performances de recherche;Checkpoints.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-014;34;Optimisation des performances de recherche;Budgets configurables.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-015;34;Optimisation des performances de recherche;Exécution progressive.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-016;34;Optimisation des performances de recherche;État de la recherche.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-017;34;Optimisation des performances de recherche;Nombre de candidats évalués.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-018;34;Optimisation des performances de recherche;Solutions trouvées.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-019;34;Optimisation des performances de recherche;Meilleure solution actuelle.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-020;34;Optimisation des performances de recherche;Niveau de raffinement.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-021;34;Optimisation des performances de recherche;Temps écoulé.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-34-022;34;Optimisation des performances de recherche;Ressources utilisées lorsque pertinent.;section;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+AL-35-001;35;Fonction objectif;Target Accuracy.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-002;35;Fonction objectif;Effect Coverage.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-003;35;Fonction objectif;Position Simplicity.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-004;35;Fonction objectif;Crosshair Reference Quality.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-005;35;Fonction objectif;Robustness.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-006;35;Fonction objectif;Execution Simplicity.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-007;35;Fonction objectif;Memorability.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-008;35;Fonction objectif;Time Efficiency.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-009;35;Fonction objectif;Repeatability.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-010;35;Fonction objectif;Accessibility.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-011;35;Fonction objectif;25 % : efficacité de l'effet.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-012;35;Fonction objectif;25 % : robustesse.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-013;35;Fonction objectif;20 % : simplicité du placement.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-014;35;Fonction objectif;20 % : qualité du repère de visée.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-015;35;Fonction objectif;10 % : simplicité d'exécution.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-016;35;Fonction objectif;Position accessible.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-017;35;Fonction objectif;Lancer physiquement possible.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-018;35;Fonction objectif;Équipement valide.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-019;35;Fonction objectif;Effet suffisant.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-35-020;35;Fonction objectif;Compatibilité avec la version de map.;section;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche
+AL-36-001;36;Objectif principal;Le placement physique du joueur.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-002;36;Objectif principal;Le positionnement de son crosshair.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-003;36;Objectif principal;Coin de mur.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-004;36;Objectif principal;Intersection entre deux murs.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-005;36;Objectif principal;Bordure.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-006;36;Objectif principal;Encadrement.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-007;36;Objectif principal;Pilier.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-008;36;Objectif principal;Caisse.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-009;36;Objectif principal;Changement de texture.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-010;36;Objectif principal;Séparation de matériaux.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-011;36;Objectif principal;Intersection de lignes.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-012;36;Objectif principal;Détail architectural.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-013;36;Objectif principal;Extrémité d'un élément fixe.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-36-014;36;Objectif principal;Repère géométrique facilement reconnaissable.;section;PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+AL-37-001;37;Extraction des repères de placement;Coins convexes.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-002;37;Extraction des repères de placement;Coins concaves.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-003;37;Extraction des repères de placement;Intersections de surfaces.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-004;37;Extraction des repères de placement;Jonctions sol-mur.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-005;37;Extraction des repères de placement;Bordures.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-006;37;Extraction des repères de placement;Renfoncements.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-007;37;Extraction des repères de placement;Extrémités.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-008;37;Extraction des repères de placement;Obstacles fixes.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-009;37;Extraction des repères de placement;Surfaces de contact.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-010;37;Extraction des repères de placement;Positions de blocage naturelles.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-011;37;Extraction des repères de placement;Géométrie des meshes.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-012;37;Extraction des repères de placement;Normales.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-013;37;Extraction des repères de placement;Adjacence des triangles.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-014;37;Extraction des repères de placement;Variations d'angles.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-015;37;Extraction des repères de placement;Collision geometry.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-016;37;Extraction des repères de placement;Navmesh.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-017;37;Extraction des repères de placement;Distance fields.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-37-018;37;Extraction des repères de placement;Analyse topologique.;section;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+AL-38-001;38;Position Anchor Engine;Identifiant stable.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-002;38;Position Anchor Engine;Map.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-003;38;Position Anchor Engine;Version.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-004;38;Position Anchor Engine;Coordonnées.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-005;38;Position Anchor Engine;Type.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-006;38;Position Anchor Engine;Surfaces associées.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-007;38;Position Anchor Engine;Accessibilité.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-008;38;Position Anchor Engine;Posture compatible.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-009;38;Position Anchor Engine;Direction d'approche.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-010;38;Position Anchor Engine;Précision attendue.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-011;38;Position Anchor Engine;Tolérance.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-012;38;Position Anchor Engine;Stabilité.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-013;38;Position Anchor Engine;Instructions de placement.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-014;38;Position Anchor Engine;Place-toi dans le coin.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-015;38;Position Anchor Engine;Recule contre le mur.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-016;38;Position Anchor Engine;Décale-toi jusqu'à toucher la caisse.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-38-017;38;Position Anchor Engine;Aligne-toi avec la séparation au sol.;section;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit
+AL-39-001;39;Score de simplicité du placement;Nombre de contraintes physiques naturelles.;section;TESTED;moyenne;simulation;score.rs;non calibré
+AL-39-002;39;Score de simplicité du placement;Stabilité du contact.;section;TESTED;moyenne;simulation;score.rs;non calibré
+AL-39-003;39;Score de simplicité du placement;Facilité d'accès.;section;TESTED;moyenne;simulation;score.rs;non calibré
+AL-39-004;39;Score de simplicité du placement;Visibilité du repère.;section;TESTED;moyenne;simulation;score.rs;non calibré
+AL-39-005;39;Score de simplicité du placement;Ambiguïté.;section;TESTED;moyenne;simulation;score.rs;non calibré
+AL-39-006;39;Score de simplicité du placement;Nombre d'étapes nécessaires.;section;TESTED;moyenne;simulation;score.rs;non calibré
+AL-39-007;39;Score de simplicité du placement;Tolérance aux erreurs.;section;TESTED;moyenne;simulation;score.rs;non calibré
+AL-39-008;39;Score de simplicité du placement;Stabilité entre versions.;section;TESTED;moyenne;simulation;score.rs;non calibré
+AL-39-009;39;Score de simplicité du placement;Dépendance à la posture.;section;TESTED;moyenne;simulation;score.rs;non calibré
+AL-40-001;40;Extraction des repères visuels;Géométrie.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-002;40;Extraction des repères visuels;Textures.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-003;40;Extraction des repères visuels;Matériaux.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-004;40;Extraction des repères visuels;UV.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-005;40;Extraction des repères visuels;Décals statiques.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-006;40;Extraction des repères visuels;Transitions de matériaux.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-007;40;Extraction des repères visuels;Contours.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-008;40;Extraction des repères visuels;Intersections.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-009;40;Extraction des repères visuels;Contrastes.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-010;40;Extraction des repères visuels;Éléments architecturaux.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-011;40;Extraction des repères visuels;Harris corner detection.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-012;40;Extraction des repères visuels;Shi-Tomasi.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-013;40;Extraction des repères visuels;FAST.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-014;40;Extraction des repères visuels;ORB.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-015;40;Extraction des repères visuels;SIFT lorsque pertinent.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-016;40;Extraction des repères visuels;Détection de contours.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-017;40;Extraction des repères visuels;Détection de lignes.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-018;40;Extraction des repères visuels;Hough Transform.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-019;40;Extraction des repères visuels;Analyse de contraste.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-40-020;40;Extraction des repères visuels;Analyse multi-échelle.;section;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+AL-41-001;41;Crosshair Anchor Engine;Position 3D.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-002;41;Crosshair Anchor Engine;Direction depuis la caméra.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-003;41;Crosshair Anchor Engine;Coordonnées projetées.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-004;41;Crosshair Anchor Engine;Yaw.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-005;41;Crosshair Anchor Engine;Pitch.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-006;41;Crosshair Anchor Engine;Visibilité.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-007;41;Crosshair Anchor Engine;Occlusion.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-008;41;Crosshair Anchor Engine;Contraste.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-009;41;Crosshair Anchor Engine;Taille apparente.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-010;41;Crosshair Anchor Engine;Stabilité.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-011;41;Crosshair Anchor Engine;Unicité.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-012;41;Crosshair Anchor Engine;Sensibilité au FOV.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-013;41;Crosshair Anchor Engine;Sensibilité à la résolution.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-41-014;41;Crosshair Anchor Engine;Sensibilité aux paramètres graphiques.;section;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+AL-42-001;42;Recherche conjointe position et visée;Trouver un lancer.;section;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+AL-42-002;42;Recherche conjointe position et visée;Chercher ensuite un repère approximatif.;section;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+AL-42-003;42;Recherche conjointe position et visée;Identifier les Position Anchors.;section;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+AL-42-004;42;Recherche conjointe position et visée;Identifier les Crosshair Anchors visibles.;section;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+AL-42-005;42;Recherche conjointe position et visée;Construire des couples position/repère.;section;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+AL-42-006;42;Recherche conjointe position et visée;Simuler les lancers associés.;section;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+AL-42-007;42;Recherche conjointe position et visée;Vérifier la cible.;section;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+AL-42-008;42;Recherche conjointe position et visée;Ajuster les candidats.;section;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+AL-42-009;42;Recherche conjointe position et visée;Mesurer la robustesse.;section;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+AL-42-010;42;Recherche conjointe position et visée;Classer les solutions.;section;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+AL-43-001;43;Qualité visuelle des repères;Contraste local.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-002;43;Qualité visuelle des repères;Unicité.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-003;43;Qualité visuelle des repères;Stabilité.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-004;43;Qualité visuelle des repères;Netteté.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-005;43;Qualité visuelle des repères;Reconnaissance à plusieurs résolutions.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-006;43;Qualité visuelle des repères;Reconnaissance à plusieurs qualités graphiques.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-007;43;Qualité visuelle des repères;Visibilité depuis la position.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-008;43;Qualité visuelle des repères;Distance angulaire.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-009;43;Qualité visuelle des repères;Facilité de description.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-010;43;Qualité visuelle des repères;Faible ambiguïté.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-011;43;Qualité visuelle des repères;Robustesse aux modifications de lumière.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-012;43;Qualité visuelle des repères;Mobiles.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-013;43;Qualité visuelle des repères;Animés.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-014;43;Qualité visuelle des repères;Aléatoires.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-015;43;Qualité visuelle des repères;Dépendants des effets temporaires.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-016;43;Qualité visuelle des repères;Invisibles avec certaines configurations.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-017;43;Qualité visuelle des repères;Trop petits.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-018;43;Qualité visuelle des repères;Ambigus.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-019;43;Qualité visuelle des repères;Dépendants d'une ombre dynamique.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-43-020;43;Qualité visuelle des repères;Susceptibles de disparaître en faible qualité graphique.;section;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+AL-44-001;44;Tolérance aux erreurs humaines;Position X.;section;DATA_REQUIRED;haute;simulation;robust.rs ErrorModel (hypothèses documentées);aucune mesure humaine
+AL-44-002;44;Tolérance aux erreurs humaines;Position Y.;section;DATA_REQUIRED;haute;simulation;robust.rs ErrorModel (hypothèses documentées);aucune mesure humaine
+AL-44-003;44;Tolérance aux erreurs humaines;Position Z.;section;DATA_REQUIRED;haute;simulation;robust.rs ErrorModel (hypothèses documentées);aucune mesure humaine
+AL-44-004;44;Tolérance aux erreurs humaines;Yaw.;section;DATA_REQUIRED;haute;simulation;robust.rs ErrorModel (hypothèses documentées);aucune mesure humaine
+AL-44-005;44;Tolérance aux erreurs humaines;Pitch.;section;DATA_REQUIRED;haute;simulation;robust.rs ErrorModel (hypothèses documentées);aucune mesure humaine
+AL-44-006;44;Tolérance aux erreurs humaines;Posture.;section;DATA_REQUIRED;haute;simulation;robust.rs ErrorModel (hypothèses documentées);aucune mesure humaine
+AL-44-007;44;Tolérance aux erreurs humaines;Vélocité.;section;DATA_REQUIRED;haute;simulation;robust.rs ErrorModel (hypothèses documentées);aucune mesure humaine
+AL-44-008;44;Tolérance aux erreurs humaines;Timing.;section;DATA_REQUIRED;haute;simulation;robust.rs ErrorModel (hypothèses documentées);aucune mesure humaine
+AL-44-009;44;Tolérance aux erreurs humaines;Mode de lancer lorsque applicable.;section;DATA_REQUIRED;haute;simulation;robust.rs ErrorModel (hypothèses documentées);aucune mesure humaine
+AL-45-001;45;Simulation Monte Carlo;Génère des perturbations de placement.;section;TESTED;haute;simulation;wilson_matches_reference_values ; robustness_counts_ledge_falls_as_failures_and_walls_as_invalid (corrigé, PR simulation#15)
+AL-45-002;45;Simulation Monte Carlo;Génère des perturbations angulaires.;section;TESTED;haute;simulation;wilson_matches_reference_values ; robustness_counts_ledge_falls_as_failures_and_walls_as_invalid (corrigé, PR simulation#15)
+AL-45-003;45;Simulation Monte Carlo;Génère les variations de timing pertinentes.;section;TESTED;haute;simulation;wilson_matches_reference_values ; robustness_counts_ledge_falls_as_failures_and_walls_as_invalid (corrigé, PR simulation#15)
+AL-45-004;45;Simulation Monte Carlo;Exécute la simulation native.;section;TESTED;haute;simulation;wilson_matches_reference_values ; robustness_counts_ledge_falls_as_failures_and_walls_as_invalid (corrigé, PR simulation#15)
+AL-45-005;45;Simulation Monte Carlo;Vérifie l'effet obtenu.;section;TESTED;haute;simulation;wilson_matches_reference_values ; robustness_counts_ledge_falls_as_failures_and_walls_as_invalid (corrigé, PR simulation#15)
+AL-45-006;45;Simulation Monte Carlo;Calcule le taux de réussite.;section;TESTED;haute;simulation;wilson_matches_reference_values ; robustness_counts_ledge_falls_as_failures_and_walls_as_invalid (corrigé, PR simulation#15)
+AL-45-007;45;Simulation Monte Carlo;Calcule l'incertitude.;section;TESTED;haute;simulation;wilson_matches_reference_values ; robustness_counts_ledge_falls_as_failures_and_walls_as_invalid (corrigé, PR simulation#15)
+AL-46-001;46;Analyse de sensibilité;Tolérance horizontale.;section;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+AL-46-002;46;Analyse de sensibilité;Tolérance verticale.;section;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+AL-46-003;46;Analyse de sensibilité;Tolérance de position.;section;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+AL-46-004;46;Analyse de sensibilité;Tolérance de timing.;section;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+AL-46-005;46;Analyse de sensibilité;Sensibilité au mouvement.;section;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+AL-46-006;46;Analyse de sensibilité;Sensibilité au type de lancer.;section;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+AL-46-007;46;Analyse de sensibilité;Perturbations locales.;section;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+AL-46-008;46;Analyse de sensibilité;Analyse de variance.;section;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+AL-46-009;46;Analyse de sensibilité;Morris method.;section;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+AL-46-010;46;Analyse de sensibilité;Indices de Sobol lorsque le coût de calcul le permet.;section;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+AL-47-001;47;Classification de difficulté;Très facile.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-002;47;Classification de difficulté;Facile.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-003;47;Classification de difficulté;Intermédiaire.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-004;47;Classification de difficulté;Avancé.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-005;47;Classification de difficulté;Expert.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-006;47;Classification de difficulté;Nombre d'étapes.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-007;47;Classification de difficulté;Placement.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-008;47;Classification de difficulté;Repère de visée.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-009;47;Classification de difficulté;Timing.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-010;47;Classification de difficulté;Mouvement.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-011;47;Classification de difficulté;Tolérance.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-012;47;Classification de difficulté;Type de lancer.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-013;47;Classification de difficulté;Taux de réussite observé.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-47-014;47;Classification de difficulté;Robustesse simulée.;section;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+AL-48-001;48;Génération automatique de vidéos 3D;La véritable map Project S.;section;MISSING;haute;-;0 occurrence ffmpeg/MediaRecorder/mp4;viewer 3D schématique seulement
+AL-48-002;48;Génération automatique de vidéos 3D;Les véritables textures.;section;MISSING;haute;-;0 occurrence ffmpeg/MediaRecorder/mp4;viewer 3D schématique seulement
+AL-48-003;48;Génération automatique de vidéos 3D;Les véritables matériaux.;section;MISSING;haute;-;0 occurrence ffmpeg/MediaRecorder/mp4;viewer 3D schématique seulement
+AL-48-004;48;Génération automatique de vidéos 3D;Le véritable équipement.;section;MISSING;haute;-;0 occurrence ffmpeg/MediaRecorder/mp4;viewer 3D schématique seulement
+AL-48-005;48;Génération automatique de vidéos 3D;Les véritables animations disponibles.;section;MISSING;haute;-;0 occurrence ffmpeg/MediaRecorder/mp4;viewer 3D schématique seulement
+AL-48-006;48;Génération automatique de vidéos 3D;Les véritables positions.;section;MISSING;haute;-;0 occurrence ffmpeg/MediaRecorder/mp4;viewer 3D schématique seulement
+AL-48-007;48;Génération automatique de vidéos 3D;La véritable orientation.;section;MISSING;haute;-;0 occurrence ffmpeg/MediaRecorder/mp4;viewer 3D schématique seulement
+AL-48-008;48;Génération automatique de vidéos 3D;La véritable trajectoire calculée.;section;MISSING;haute;-;0 occurrence ffmpeg/MediaRecorder/mp4;viewer 3D schématique seulement
+AL-49-001;49;Séquence vidéo;Map.;section;MISSING;haute;-;-;-
+AL-49-002;49;Séquence vidéo;Équipement.;section;MISSING;haute;-;-;-
+AL-49-003;49;Séquence vidéo;Position de départ.;section;MISSING;haute;-;-;-
+AL-49-004;49;Séquence vidéo;Zone cible.;section;MISSING;haute;-;-;-
+AL-49-005;49;Séquence vidéo;Difficulté.;section;MISSING;haute;-;-;-
+AL-49-006;49;Séquence vidéo;Robustesse.;section;MISSING;haute;-;-;-
+AL-49-007;49;Séquence vidéo;Coin.;section;MISSING;haute;-;-;-
+AL-49-008;49;Séquence vidéo;Mur.;section;MISSING;haute;-;-;-
+AL-49-009;49;Séquence vidéo;Bordure.;section;MISSING;haute;-;-;-
+AL-49-010;49;Séquence vidéo;Texture.;section;MISSING;haute;-;-;-
+AL-49-011;49;Séquence vidéo;Surface.;section;MISSING;haute;-;-;-
+AL-49-012;49;Séquence vidéo;Élément architectural.;section;MISSING;haute;-;-;-
+AL-50-001;50;Données affichées;Position X, Y, Z du joueur.;section;MISSING;haute;-;-;-
+AL-50-002;50;Données affichées;Yaw.;section;MISSING;haute;-;-;-
+AL-50-003;50;Données affichées;Pitch.;section;MISSING;haute;-;-;-
+AL-50-004;50;Données affichées;Point de repère 3D lorsque disponible.;section;MISSING;haute;-;-;-
+AL-50-005;50;Données affichées;Coordonnées du repère.;section;MISSING;haute;-;-;-
+AL-50-006;50;Données affichées;Posture.;section;MISSING;haute;-;-;-
+AL-50-007;50;Données affichées;Mode de lancer.;section;MISSING;haute;-;-;-
+AL-50-008;50;Données affichées;Équipement.;section;MISSING;haute;-;-;-
+AL-50-009;50;Données affichées;Timing.;section;MISSING;haute;-;-;-
+AL-50-010;50;Données affichées;Temps de trajet.;section;MISSING;haute;-;-;-
+AL-50-011;50;Données affichées;Position finale.;section;MISSING;haute;-;-;-
+AL-50-012;50;Données affichées;Robustesse.;section;MISSING;haute;-;-;-
+AL-50-013;50;Données affichées;Difficulté.;section;MISSING;haute;-;-;-
+AL-51-001;51;Formats disponibles;Preview interactive 3D.;section;MISSING;haute;-;-;-
+AL-51-002;51;Formats disponibles;Vue première personne.;section;MISSING;haute;-;-;-
+AL-51-003;51;Formats disponibles;Vidéo explicative.;section;MISSING;haute;-;-;-
+AL-51-004;51;Formats disponibles;Vidéo courte.;section;MISSING;haute;-;-;-
+AL-51-005;51;Formats disponibles;Vue 2D.;section;MISSING;haute;-;-;-
+AL-51-006;51;Formats disponibles;Trajectoire interactive.;section;MISSING;haute;-;-;-
+AL-51-007;51;Formats disponibles;Image du repère de placement.;section;MISSING;haute;-;-;-
+AL-51-008;51;Formats disponibles;Image du repère de visée.;section;MISSING;haute;-;-;-
+AL-51-009;51;Formats disponibles;Carte de partage.;section;MISSING;haute;-;-;-
+AL-52-001;52;Pipeline de génération;Validation de la solution.;section;MISSING;haute;-;-;-
+AL-52-002;52;Pipeline de génération;Sélection des assets versionnés.;section;MISSING;haute;-;-;-
+AL-52-003;52;Pipeline de génération;Construction de la scène.;section;MISSING;haute;-;-;-
+AL-52-004;52;Pipeline de génération;Placement du personnage.;section;MISSING;haute;-;-;-
+AL-52-005;52;Pipeline de génération;Configuration de la caméra.;section;MISSING;haute;-;-;-
+AL-52-006;52;Pipeline de génération;Configuration du crosshair.;section;MISSING;haute;-;-;-
+AL-52-007;52;Pipeline de génération;Exécution du lancer.;section;MISSING;haute;-;-;-
+AL-52-008;52;Pipeline de génération;Capture de la séquence.;section;MISSING;haute;-;-;-
+AL-52-009;52;Pipeline de génération;Encodage.;section;MISSING;haute;-;-;-
+AL-52-010;52;Pipeline de génération;Génération des miniatures.;section;MISSING;haute;-;-;-
+AL-52-011;52;Pipeline de génération;Validation.;section;MISSING;haute;-;-;-
+AL-52-012;52;Pipeline de génération;Publication autorisée.;section;MISSING;haute;-;-;-
+AL-52-013;52;Pipeline de génération;Rendu natif automatisé.;section;MISSING;haute;-;-;-
+AL-52-014;52;Pipeline de génération;Rendu headless lorsque compatible.;section;MISSING;haute;-;-;-
+AL-52-015;52;Pipeline de génération;WebGPU.;section;MISSING;haute;-;-;-
+AL-52-016;52;Pipeline de génération;WebGL2.;section;MISSING;haute;-;-;-
+AL-52-017;52;Pipeline de génération;WebCodecs.;section;MISSING;haute;-;-;-
+AL-52-018;52;Pipeline de génération;FFmpeg.;section;MISSING;haute;-;-;-
+AL-52-019;52;Pipeline de génération;Workers dédiés.;section;MISSING;haute;-;-;-
+AL-53-001;53;Console de développement et d'entraînement;Console de développement et d'entraînement;section (sans sous-item);PARTIAL;haute;simulation, server;voir 54-60;client sans commande (0 occurrence setpos dans Project-s)
+AL-54-001;54;Téléportation;Origine du personnage.;section;PARTIAL;haute;simulation, server;sim : teleport_is_refused_outside_training… ; serveur : training_commands_move_the_own_player_and_replay_exactly
+AL-54-002;54;Téléportation;Position des pieds.;section;PARTIAL;haute;simulation, server;sim : teleport_is_refused_outside_training… ; serveur : training_commands_move_the_own_player_and_replay_exactly
+AL-54-003;54;Téléportation;Position de caméra.;section;PARTIAL;haute;simulation, server;sim : teleport_is_refused_outside_training… ; serveur : training_commands_move_the_own_player_and_replay_exactly
+AL-54-004;54;Téléportation;Centre du collider.;section;PARTIAL;haute;simulation, server;sim : teleport_is_refused_outside_training… ; serveur : training_commands_move_the_own_player_and_replay_exactly
+AL-55-001;55;Orientation du personnage;Orientation du personnage;section (sans sous-item);PARTIAL;haute;simulation, server;mêmes tests ;client absent
+AL-56-001;56;Visée vers un point 3D;Récupère la position réelle de la caméra.;section;PARTIAL;haute;simulation;anchors.rs : calcul des angles vers un point;pas de commande console
+AL-56-002;56;Visée vers un point 3D;Calcule le vecteur entre la caméra et le point cible.;section;PARTIAL;haute;simulation;anchors.rs : calcul des angles vers un point;pas de commande console
+AL-56-003;56;Visée vers un point 3D;Normalise ce vecteur.;section;PARTIAL;haute;simulation;anchors.rs : calcul des angles vers un point;pas de commande console
+AL-56-004;56;Visée vers un point 3D;Convertis-le en orientation selon le référentiel du moteur.;section;PARTIAL;haute;simulation;anchors.rs : calcul des angles vers un point;pas de commande console
+AL-56-005;56;Visée vers un point 3D;Applique l'orientation.;section;PARTIAL;haute;simulation;anchors.rs : calcul des angles vers un point;pas de commande console
+AL-56-006;56;Visée vers un point 3D;Vérifie la précision obtenue.;section;PARTIAL;haute;simulation;anchors.rs : calcul des angles vers un point;pas de commande console
+AL-57-001;57;Commandes complémentaires;Commandes complémentaires;section (sans sous-item);MISSING;haute;-;0 occurrence lineup_load/preview/test;-
+AL-58-001;58;Import et export de stuffs;Map.;section;PARTIAL;haute;simulation;export.rs LineupRecord ; search_record_and_revalidate
+AL-58-002;58;Import et export de stuffs;Position.;section;PARTIAL;haute;simulation;export.rs LineupRecord ; search_record_and_revalidate
+AL-58-003;58;Import et export de stuffs;Orientation.;section;PARTIAL;haute;simulation;export.rs LineupRecord ; search_record_and_revalidate
+AL-58-004;58;Import et export de stuffs;Posture.;section;PARTIAL;haute;simulation;export.rs LineupRecord ; search_record_and_revalidate
+AL-58-005;58;Import et export de stuffs;Équipement.;section;PARTIAL;haute;simulation;export.rs LineupRecord ; search_record_and_revalidate
+AL-58-006;58;Import et export de stuffs;Configuration d'entraînement.;section;PARTIAL;haute;simulation;export.rs LineupRecord ; search_record_and_revalidate
+AL-59-001;59;Intégration site vers jeu;Intégration site vers jeu;section (sans sous-item);MISSING;haute;-;-;aucun lien profond
+AL-60-001;60;Sécurité des commandes;Aux sessions d'entraînement.;section;TESTED;haute;simulation, server;refus hors entraînement, débit, longueur, slot imposé ; PR server#11 (plantage distant corrigé)
+AL-60-002;60;Sécurité des commandes;Aux serveurs locaux autorisés.;section;TESTED;haute;simulation, server;refus hors entraînement, débit, longueur, slot imposé ; PR server#11 (plantage distant corrigé)
+AL-60-003;60;Sécurité des commandes;Aux environnements de développement.;section;TESTED;haute;simulation, server;refus hors entraînement, débit, longueur, slot imposé ; PR server#11 (plantage distant corrigé)
+AL-60-004;60;Sécurité des commandes;Aux administrateurs disposant des permissions nécessaires.;section;TESTED;haute;simulation, server;refus hors entraînement, débit, longueur, slot imposé ; PR server#11 (plantage distant corrigé)
+AL-61-001;61;Bibliothèque personnelle;Brouillon.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-002;61;Bibliothèque personnelle;Personnel.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-003;61;Bibliothèque personnelle;Favori.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-004;61;Bibliothèque personnelle;Équipe.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-005;61;Bibliothèque personnelle;Non répertorié.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-006;61;Bibliothèque personnelle;Public.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-007;61;Bibliothèque personnelle;Archivé.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-008;61;Bibliothèque personnelle;Incompatible.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-009;61;Bibliothèque personnelle;À revalider.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-010;61;Bibliothèque personnelle;Renommer.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-011;61;Bibliothèque personnelle;Ajouter une description.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-012;61;Bibliothèque personnelle;Ajouter des tags.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-013;61;Bibliothèque personnelle;Modifier les instructions.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-014;61;Bibliothèque personnelle;Ajouter à une collection.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-015;61;Bibliothèque personnelle;Partager avec son équipe.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-016;61;Bibliothèque personnelle;Publier dans la bibliothèque communautaire.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-017;61;Bibliothèque personnelle;Retirer une publication.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-61-018;61;Bibliothèque personnelle;Supprimer lorsque les règles de conservation le permettent.;section;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+AL-62-001;62;Base de connaissances communautaire;Identifiant.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-002;62;Base de connaissances communautaire;Auteur.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-003;62;Base de connaissances communautaire;Map.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-004;62;Base de connaissances communautaire;Version.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-005;62;Base de connaissances communautaire;Équipement.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-006;62;Base de connaissances communautaire;Callout de départ.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-007;62;Base de connaissances communautaire;Callout cible.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-008;62;Base de connaissances communautaire;Position.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-009;62;Base de connaissances communautaire;Orientation.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-010;62;Base de connaissances communautaire;Repère de placement.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-011;62;Base de connaissances communautaire;Repère de visée.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-012;62;Base de connaissances communautaire;Posture.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-013;62;Base de connaissances communautaire;Type de lancer.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-014;62;Base de connaissances communautaire;Trajectoire.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-015;62;Base de connaissances communautaire;Conditions.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-016;62;Base de connaissances communautaire;Effet.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-017;62;Base de connaissances communautaire;Difficulté.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-018;62;Base de connaissances communautaire;Robustesse.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-019;62;Base de connaissances communautaire;Vidéo.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-020;62;Base de connaissances communautaire;Captures.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-021;62;Base de connaissances communautaire;Commandes.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-022;62;Base de connaissances communautaire;Date de création.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-023;62;Base de connaissances communautaire;Date de validation.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-024;62;Base de connaissances communautaire;Version de simulation.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-62-025;62;Base de connaissances communautaire;Statut.;section;BLOCKED;moyenne;-;-;modération et Core
+AL-63-001;63;Recherche intelligente;Par map.;section;MISSING;haute;-;-;-
+AL-63-002;63;Recherche intelligente;Par version.;section;MISSING;haute;-;-;-
+AL-63-003;63;Recherche intelligente;Par équipement.;section;MISSING;haute;-;-;-
+AL-63-004;63;Recherche intelligente;Par côté.;section;MISSING;haute;-;-;-
+AL-63-005;63;Recherche intelligente;Par position de départ.;section;MISSING;haute;-;-;-
+AL-63-006;63;Recherche intelligente;Par destination.;section;MISSING;haute;-;-;-
+AL-63-007;63;Recherche intelligente;Par callout.;section;MISSING;haute;-;-;-
+AL-63-008;63;Recherche intelligente;Par difficulté.;section;MISSING;haute;-;-;-
+AL-63-009;63;Recherche intelligente;Par robustesse.;section;MISSING;haute;-;-;-
+AL-63-010;63;Recherche intelligente;Par type de lancer.;section;MISSING;haute;-;-;-
+AL-63-011;63;Recherche intelligente;Par auteur.;section;MISSING;haute;-;-;-
+AL-63-012;63;Recherche intelligente;Par collection.;section;MISSING;haute;-;-;-
+AL-63-013;63;Recherche intelligente;Par qualité des repères.;section;MISSING;haute;-;-;-
+AL-63-014;63;Recherche intelligente;Tous les stuffs vers une zone.;section;MISSING;haute;-;-;-
+AL-63-015;63;Recherche intelligente;Tous les stuffs depuis une position.;section;MISSING;haute;-;-;-
+AL-63-016;63;Recherche intelligente;Les stuffs les plus simples.;section;MISSING;haute;-;-;-
+AL-63-017;63;Recherche intelligente;Les stuffs ne nécessitant aucun mouvement.;section;MISSING;haute;-;-;-
+AL-63-018;63;Recherche intelligente;Les stuffs les plus robustes.;section;MISSING;haute;-;-;-
+AL-63-019;63;Recherche intelligente;Les stuffs validés sur la version actuelle de la map.;section;MISSING;haute;-;-;-
+AL-64-001;64;Détection des doublons;Position.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-002;64;Détection des doublons;Orientation.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-003;64;Détection des doublons;Équipement.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-004;64;Détection des doublons;Type de lancer.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-005;64;Détection des doublons;Trajectoire.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-006;64;Détection des doublons;Position finale.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-007;64;Détection des doublons;Zone d'effet.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-008;64;Détection des doublons;Repères.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-009;64;Détection des doublons;Distances spatiales.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-010;64;Détection des doublons;Distances angulaires.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-011;64;Détection des doublons;Similarité des trajectoires.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-012;64;Détection des doublons;Clustering.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-013;64;Détection des doublons;Similarité des zones d'effet.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-014;64;Détection des doublons;Propose de réutiliser l'entrée.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-015;64;Détection des doublons;Propose de créer une variante si nécessaire.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-016;64;Détection des doublons;Conserve les différences significatives.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-64-017;64;Détection des doublons;Évite les doublons artificiels.;section;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+AL-65-001;65;Validation communautaire;Tester un stuff.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-002;65;Validation communautaire;Confirmer sa réussite.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-003;65;Validation communautaire;Signaler un problème.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-004;65;Validation communautaire;Évaluer sa difficulté.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-005;65;Validation communautaire;Évaluer la clarté des repères.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-006;65;Validation communautaire;Suggérer une amélioration.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-007;65;Validation communautaire;Publier une variante.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-008;65;Validation communautaire;Validation physique automatique.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-009;65;Validation communautaire;Validation par simulation de robustesse.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-010;65;Validation communautaire;Validation humaine observée.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-011;65;Validation communautaire;Popularité.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-65-012;65;Validation communautaire;Qualité des explications.;section;BLOCKED;moyenne;-;-;comptes, modération
+AL-66-001;66;Versionnement et revalidation;Hash de map.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-002;66;Versionnement et revalidation;Hash de collision.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-003;66;Versionnement et revalidation;Hash des assets nécessaires.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-004;66;Versionnement et revalidation;Version de physique.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-005;66;Versionnement et revalidation;Version d'équipement.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-006;66;Versionnement et revalidation;Position Anchor.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-007;66;Versionnement et revalidation;Crosshair Anchor.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-008;66;Versionnement et revalidation;Identifie les stuffs concernés.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-009;66;Versionnement et revalidation;Rejoue les simulations.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-010;66;Versionnement et revalidation;Vérifie leur efficacité.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-011;66;Versionnement et revalidation;Vérifie leur robustesse.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-012;66;Versionnement et revalidation;Vérifie les repères visuels.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-013;66;Versionnement et revalidation;Mets à jour leur statut.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-014;66;Versionnement et revalidation;Régénère les previews si nécessaire.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-015;66;Versionnement et revalidation;Valide.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-016;66;Versionnement et revalidation;À revalider.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-017;66;Versionnement et revalidation;Modifié.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-018;66;Versionnement et revalidation;Incompatible.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-66-019;66;Versionnement et revalidation;Obsolète.;section;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+AL-67-001;67;Widgets supplémentaires;Player DNA.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-002;67;Widgets supplémentaires;Compatibilité entre joueurs.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-003;67;Widgets supplémentaires;Skill Tree.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-004;67;Widgets supplémentaires;Rôles observés.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-005;67;Widgets supplémentaires;Expériences.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-006;67;Widgets supplémentaires;Progression expérimentale.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-007;67;Widgets supplémentaires;Exercices générés.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-008;67;Widgets supplémentaires;Replay & Retry.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-009;67;Widgets supplémentaires;Scénarios sauvegardés.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-010;67;Widgets supplémentaires;Mes stuffs.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-011;67;Widgets supplémentaires;Mes stuffs favoris.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-012;67;Widgets supplémentaires;Stuffs de mon équipe.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-013;67;Widgets supplémentaires;Simulateur.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-014;67;Widgets supplémentaires;Recherche de trajectoires.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-015;67;Widgets supplémentaires;Trajectoires sauvegardées.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-016;67;Widgets supplémentaires;Stuffs par map.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-017;67;Widgets supplémentaires;Stuffs par équipement.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-018;67;Widgets supplémentaires;Stuffs à apprendre.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-019;67;Widgets supplémentaires;Stuffs maîtrisés.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-67-020;67;Widgets supplémentaires;Stuffs à revalider.;section;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+AL-68-001;68;Profil Utility Specialist;Utility Impact.;section;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+AL-68-002;68;Profil Utility Specialist;Statistiques d'utilisation.;section;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+AL-68-003;68;Profil Utility Specialist;Efficacité.;section;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+AL-68-004;68;Profil Utility Specialist;Stuffs favoris.;section;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+AL-68-005;68;Profil Utility Specialist;Stuffs par map.;section;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+AL-68-006;68;Profil Utility Specialist;Stuffs à apprendre.;section;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+AL-68-007;68;Profil Utility Specialist;Simulateur.;section;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+AL-68-008;68;Profil Utility Specialist;Exercices.;section;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+AL-68-009;68;Profil Utility Specialist;Progression.;section;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+AL-68-010;68;Profil Utility Specialist;Replays associés.;section;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+AL-69-001;69;Lineup Mastery;Tentatives.;section;MISSING;haute;-;-;dépend des commandes client
+AL-69-002;69;Lineup Mastery;Réussites.;section;MISSING;haute;-;-;dépend des commandes client
+AL-69-003;69;Lineup Mastery;Taux de réussite.;section;MISSING;haute;-;-;dépend des commandes client
+AL-69-004;69;Lineup Mastery;Dernière utilisation.;section;MISSING;haute;-;-;dépend des commandes client
+AL-69-005;69;Lineup Mastery;Temps de préparation.;section;MISSING;haute;-;-;dépend des commandes client
+AL-69-006;69;Lineup Mastery;Erreur de placement.;section;MISSING;haute;-;-;dépend des commandes client
+AL-69-007;69;Lineup Mastery;Erreur de visée.;section;MISSING;haute;-;-;dépend des commandes client
+AL-69-008;69;Lineup Mastery;Régularité.;section;MISSING;haute;-;-;dépend des commandes client
+AL-69-009;69;Lineup Mastery;Progression.;section;MISSING;haute;-;-;dépend des commandes client
+AL-69-010;69;Lineup Mastery;Niveau de maîtrise.;section;MISSING;haute;-;-;dépend des commandes client
+AL-70-001;70;Recommandations post-match;Analyse du replay.;section;MISSING;moyenne;analytics;coach 0.1 sans lineups;-
+AL-70-002;70;Recommandations post-match;Stuffs existants dans la bibliothèque.;section;MISSING;moyenne;analytics;coach 0.1 sans lineups;-
+AL-70-003;70;Recommandations post-match;Exercices associés.;section;MISSING;moyenne;analytics;coach 0.1 sans lineups;-
+AL-70-004;70;Recommandations post-match;Recherche d'une nouvelle solution.;section;MISSING;moyenne;analytics;coach 0.1 sans lineups;-
+AL-70-005;70;Recommandations post-match;Comparaison avec les utilisations précédentes.;section;MISSING;moyenne;analytics;coach 0.1 sans lineups;-
+AL-70-006;70;Recommandations post-match;Objectif personnel.;section;MISSING;moyenne;analytics;coach 0.1 sans lineups;-
+AL-71-001;71;Génération depuis une situation historique;Sélectionner un instant.;section;MISSING;haute;-;-;-
+AL-71-002;71;Génération depuis une situation historique;Sélectionner sa position.;section;MISSING;haute;-;-;-
+AL-71-003;71;Génération depuis une situation historique;Sélectionner un équipement disponible.;section;MISSING;haute;-;-;-
+AL-71-004;71;Génération depuis une situation historique;Définir une zone cible.;section;MISSING;haute;-;-;-
+AL-71-005;71;Génération depuis une situation historique;Lancer la recherche.;section;MISSING;haute;-;-;-
+AL-71-006;71;Génération depuis une situation historique;Visualiser les trajectoires.;section;MISSING;haute;-;-;-
+AL-71-007;71;Génération depuis une situation historique;Comparer les solutions.;section;MISSING;haute;-;-;-
+AL-71-008;71;Génération depuis une situation historique;Choisir une solution.;section;MISSING;haute;-;-;-
+AL-71-009;71;Génération depuis une situation historique;Générer son aperçu.;section;MISSING;haute;-;-;-
+AL-71-010;71;Génération depuis une situation historique;Sauvegarder le stuff.;section;MISSING;haute;-;-;-
+AL-71-011;71;Génération depuis une situation historique;Lancer un exercice.;section;MISSING;haute;-;-;-
+AL-72-001;72;Entraînement automatique des stuffs;Placement.;section;MISSING;haute;-;-;dépend des commandes client
+AL-72-002;72;Entraînement automatique des stuffs;Repère.;section;MISSING;haute;-;-;dépend des commandes client
+AL-72-003;72;Entraînement automatique des stuffs;Orientation.;section;MISSING;haute;-;-;dépend des commandes client
+AL-72-004;72;Entraînement automatique des stuffs;Instructions.;section;MISSING;haute;-;-;dépend des commandes client
+AL-72-005;72;Entraînement automatique des stuffs;Trajectoire.;section;MISSING;haute;-;-;dépend des commandes client
+AL-73-001;73;Interface du simulateur;Map.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-002;73;Interface du simulateur;Version.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-003;73;Interface du simulateur;Équipement.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-004;73;Interface du simulateur;Mode de recherche.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-005;73;Interface du simulateur;Position de départ.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-006;73;Interface du simulateur;Zone cible.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-007;73;Interface du simulateur;Filtres.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-008;73;Interface du simulateur;Niveau de difficulté.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-009;73;Interface du simulateur;Préférences de recherche.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-010;73;Interface du simulateur;Viewer 2D.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-011;73;Interface du simulateur;Viewer 3D.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-012;73;Interface du simulateur;Trajectoires.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-013;73;Interface du simulateur;Positions.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-014;73;Interface du simulateur;Collisions.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-015;73;Interface du simulateur;Zones d'effet.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-016;73;Interface du simulateur;Repères.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-017;73;Interface du simulateur;Solutions.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-018;73;Interface du simulateur;Scores.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-019;73;Interface du simulateur;Robustesse.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-020;73;Interface du simulateur;Difficulté.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-021;73;Interface du simulateur;Repères.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-022;73;Interface du simulateur;Coordonnées.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-023;73;Interface du simulateur;Vidéo.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-024;73;Interface du simulateur;Commandes.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-73-025;73;Interface du simulateur;Sauvegarde.;section;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+AL-74-001;74;Modes d'utilisation;Simple.;section;PARTIAL;moyenne;website;préréglages quick/thorough (lineup.ts);-
+AL-74-002;74;Modes d'utilisation;Avancé.;section;PARTIAL;moyenne;website;préréglages quick/thorough (lineup.ts);-
+AL-74-003;74;Modes d'utilisation;Expert.;section;PARTIAL;moyenne;website;préréglages quick/thorough (lineup.ts);-
+AL-74-004;74;Modes d'utilisation;Tolérances.;section;PARTIAL;moyenne;website;préréglages quick/thorough (lineup.ts);-
+AL-74-005;74;Modes d'utilisation;Budget de recherche.;section;PARTIAL;moyenne;website;préréglages quick/thorough (lineup.ts);-
+AL-74-006;74;Modes d'utilisation;Contraintes.;section;PARTIAL;moyenne;website;préréglages quick/thorough (lineup.ts);-
+AL-74-007;74;Modes d'utilisation;Pondérations.;section;PARTIAL;moyenne;website;préréglages quick/thorough (lineup.ts);-
+AL-74-008;74;Modes d'utilisation;Méthode d'optimisation lorsque pertinent.;section;PARTIAL;moyenne;website;préréglages quick/thorough (lineup.ts);-
+AL-74-009;74;Modes d'utilisation;Paramètres autorisés.;section;PARTIAL;moyenne;website;préréglages quick/thorough (lineup.ts);-
+AL-75-001;75;Présentation des résultats;Qualité globale.;section;PARTIAL;haute;website;taux, IC de Wilson, n, Pareto affichés;invalid (PR simulation#15) pas encore affiché
+AL-75-002;75;Présentation des résultats;Efficacité.;section;PARTIAL;haute;website;taux, IC de Wilson, n, Pareto affichés;invalid (PR simulation#15) pas encore affiché
+AL-75-003;75;Présentation des résultats;Robustesse.;section;PARTIAL;haute;website;taux, IC de Wilson, n, Pareto affichés;invalid (PR simulation#15) pas encore affiché
+AL-75-004;75;Présentation des résultats;Difficulté.;section;PARTIAL;haute;website;taux, IC de Wilson, n, Pareto affichés;invalid (PR simulation#15) pas encore affiché
+AL-75-005;75;Présentation des résultats;Qualité du placement.;section;PARTIAL;haute;website;taux, IC de Wilson, n, Pareto affichés;invalid (PR simulation#15) pas encore affiché
+AL-75-006;75;Présentation des résultats;Qualité du repère de visée.;section;PARTIAL;haute;website;taux, IC de Wilson, n, Pareto affichés;invalid (PR simulation#15) pas encore affiché
+AL-75-007;75;Présentation des résultats;Type de lancer.;section;PARTIAL;haute;website;taux, IC de Wilson, n, Pareto affichés;invalid (PR simulation#15) pas encore affiché
+AL-75-008;75;Présentation des résultats;Temps de trajet.;section;PARTIAL;haute;website;taux, IC de Wilson, n, Pareto affichés;invalid (PR simulation#15) pas encore affiché
+AL-75-009;75;Présentation des résultats;Statut de validation.;section;PARTIAL;haute;website;taux, IC de Wilson, n, Pareto affichés;invalid (PR simulation#15) pas encore affiché
+AL-76-001;76;Architecture;Shared Physics Engine.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-002;76;Architecture;Map Geometry Engine.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-003;76;Architecture;Visibility Engine.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-004;76;Architecture;Landmark Engine.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-005;76;Architecture;Trajectory Search Engine.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-006;76;Architecture;Robustness Engine.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-007;76;Architecture;Lineup Registry.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-008;76;Architecture;Replay Engine.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-009;76;Architecture;Render Pipeline.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-010;76;Architecture;Scenario Generator.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-011;76;Architecture;Analytics Engine.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-012;76;Architecture;Model Registry.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-76-013;76;Architecture;Personal Hub.;section;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+AL-77-001;77;Priorités de calcul;Simulation interactive.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-002;77;Priorités de calcul;Recherche automatique.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-003;77;Priorités de calcul;Raffinement.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-004;77;Priorités de calcul;Robustesse.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-005;77;Priorités de calcul;Détection des repères.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-006;77;Priorités de calcul;Génération des vidéos.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-007;77;Priorités de calcul;Revalidation des anciens stuffs.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-008;77;Priorités de calcul;Agrégations communautaires.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-009;77;Priorités de calcul;Les serveurs compétitifs.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-010;77;Priorités de calcul;Le site vitrine.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-011;77;Priorités de calcul;Les profils.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-012;77;Priorités de calcul;Les replays.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-77-013;77;Priorités de calcul;Les recherches simples.;section;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+AL-78-001;78;Cache et précalcul;Géométrie.;section;MISSING;faible;-;non trouvé;-
+AL-78-002;78;Cache et précalcul;Collisions.;section;MISSING;faible;-;non trouvé;-
+AL-78-003;78;Cache et précalcul;Navmesh.;section;MISSING;faible;-;non trouvé;-
+AL-78-004;78;Cache et précalcul;Graphe spatial.;section;MISSING;faible;-;non trouvé;-
+AL-78-005;78;Cache et précalcul;Position Anchors.;section;MISSING;faible;-;non trouvé;-
+AL-78-006;78;Cache et précalcul;Crosshair Anchors exploitables.;section;MISSING;faible;-;non trouvé;-
+AL-78-007;78;Cache et précalcul;Métadonnées de matériaux.;section;MISSING;faible;-;non trouvé;-
+AL-78-008;78;Cache et précalcul;Points d'intérêt.;section;MISSING;faible;-;non trouvé;-
+AL-79-001;79;Benchmarks;Simulations par seconde.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-002;79;Benchmarks;Temps de recherche.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-003;79;Benchmarks;Temps de raffinement.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-004;79;Benchmarks;Temps de validation.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-005;79;Benchmarks;Coût de détection des repères.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-006;79;Benchmarks;Coût des simulations Monte Carlo.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-007;79;Benchmarks;Temps de génération des vidéos.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-008;79;Benchmarks;CPU.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-009;79;Benchmarks;RAM.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-010;79;Benchmarks;GPU.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-011;79;Benchmarks;Volume de stockage.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-012;79;Benchmarks;Temps de chargement web.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-79-013;79;Benchmarks;Précision des résultats.;section;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md
+AL-80-001;80;Tests physiques;Trajectoires simples.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-002;80;Tests physiques;Trajectoires avec collisions.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-003;80;Tests physiques;Rebonds.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-004;80;Tests physiques;Friction.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-005;80;Tests physiques;Restitution.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-006;80;Tests physiques;Différents matériaux.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-007;80;Tests physiques;Changements de posture.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-008;80;Tests physiques;Différents types de lancer.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-009;80;Tests physiques;Différentes vitesses.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-010;80;Tests physiques;Activations.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-011;80;Tests physiques;Effets.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-80-012;80;Tests physiques;Cas limites numériques.;section;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+AL-81-001;81;Tests des algorithmes de recherche;Validité des solutions.;section;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+AL-81-002;81;Tests des algorithmes de recherche;Reproductibilité.;section;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+AL-81-003;81;Tests des algorithmes de recherche;Recherche depuis différentes zones.;section;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+AL-81-004;81;Tests des algorithmes de recherche;Pertinence du raffinement.;section;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+AL-81-005;81;Tests des algorithmes de recherche;Gestion des cibles impossibles.;section;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+AL-81-006;81;Tests des algorithmes de recherche;Gestion des positions invalides.;section;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+AL-81-007;81;Tests des algorithmes de recherche;Annulation.;section;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+AL-81-008;81;Tests des algorithmes de recherche;Budgets.;section;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+AL-81-009;81;Tests des algorithmes de recherche;Déduplication.;section;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+AL-81-010;81;Tests des algorithmes de recherche;Classement multicritère.;section;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+AL-82-001;82;Tests des repères;Détection des coins.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-82-002;82;Tests des repères;Détection des bordures.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-82-003;82;Tests des repères;Détection des intersections.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-82-004;82;Tests des repères;Détection des transitions de textures.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-82-005;82;Tests des repères;Visibilité.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-82-006;82;Tests des repères;Accessibilité.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-82-007;82;Tests des repères;Stabilité.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-82-008;82;Tests des repères;Unicité.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-82-009;82;Tests des repères;Compatibilité multi-résolution.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-82-010;82;Tests des repères;Compatibilité multi-FOV.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-82-011;82;Tests des repères;Compatibilité des paramètres graphiques.;section;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+AL-83-001;83;Tests de reproductibilité humaine;Stuffs classiques sans optimisation.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-002;83;Tests de reproductibilité humaine;Stuffs optimisés uniquement pour la trajectoire.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-003;83;Tests de reproductibilité humaine;Stuffs optimisés pour la robustesse.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-004;83;Tests de reproductibilité humaine;Stuffs optimisés pour les repères.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-005;83;Tests de reproductibilité humaine;Stuffs optimisés conjointement.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-006;83;Tests de reproductibilité humaine;Taux de réussite au premier essai.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-007;83;Tests de reproductibilité humaine;Nombre moyen de tentatives.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-008;83;Tests de reproductibilité humaine;Temps de préparation.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-009;83;Tests de reproductibilité humaine;Erreur de position.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-010;83;Tests de reproductibilité humaine;Erreur de visée.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-011;83;Tests de reproductibilité humaine;Mémorisation.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-83-012;83;Tests de reproductibilité humaine;Réussite après une période sans entraînement.;section;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+AL-84-001;84;Tests des vidéos;La bonne map est utilisée.;section;MISSING;haute;-;-;-
+AL-84-002;84;Tests des vidéos;Les textures sont correctes.;section;MISSING;haute;-;-;-
+AL-84-003;84;Tests des vidéos;Les positions sont exactes.;section;MISSING;haute;-;-;-
+AL-84-004;84;Tests des vidéos;L'orientation est correcte.;section;MISSING;haute;-;-;-
+AL-84-005;84;Tests des vidéos;Le repère est visible.;section;MISSING;haute;-;-;-
+AL-84-006;84;Tests des vidéos;Le crosshair est correctement aligné.;section;MISSING;haute;-;-;-
+AL-84-007;84;Tests des vidéos;Le mode de lancer est respecté.;section;MISSING;haute;-;-;-
+AL-84-008;84;Tests des vidéos;La trajectoire correspond à la simulation.;section;MISSING;haute;-;-;-
+AL-84-009;84;Tests des vidéos;Le résultat final est identique dans les tolérances prévues.;section;MISSING;haute;-;-;-
+AL-85-001;85;Tests des commandes;setpos.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-002;85;Tests des commandes;getpos.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-003;85;Tests des commandes;setang.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-004;85;Tests des commandes;getang.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-005;85;Tests des commandes;lookat.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-006;85;Tests des commandes;Chargement d'un stuff.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-007;85;Tests des commandes;Compatibilité des coordonnées.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-008;85;Tests des commandes;Conversion des orientations.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-009;85;Tests des commandes;Restrictions compétitives.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-010;85;Tests des commandes;Permissions.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-011;85;Tests des commandes;Paramètres invalides.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-85-012;85;Tests des commandes;Entrées malveillantes.;section;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+AL-86-001;86;Tests de la bibliothèque;Sauvegarde.;section;MISSING;haute;-;-;-
+AL-86-002;86;Tests de la bibliothèque;Import.;section;MISSING;haute;-;-;-
+AL-86-003;86;Tests de la bibliothèque;Export.;section;MISSING;haute;-;-;-
+AL-86-004;86;Tests de la bibliothèque;Publication.;section;MISSING;haute;-;-;-
+AL-86-005;86;Tests de la bibliothèque;Partage.;section;MISSING;haute;-;-;-
+AL-86-006;86;Tests de la bibliothèque;Permissions.;section;MISSING;haute;-;-;-
+AL-86-007;86;Tests de la bibliothèque;Recherche.;section;MISSING;haute;-;-;-
+AL-86-008;86;Tests de la bibliothèque;Déduplication.;section;MISSING;haute;-;-;-
+AL-86-009;86;Tests de la bibliothèque;Versionnement.;section;MISSING;haute;-;-;-
+AL-86-010;86;Tests de la bibliothèque;Revalidation.;section;MISSING;haute;-;-;-
+AL-86-011;86;Tests de la bibliothèque;Migration.;section;MISSING;haute;-;-;-
+AL-86-012;86;Tests de la bibliothèque;Suppression.;section;MISSING;haute;-;-;-
+AL-86-013;86;Tests de la bibliothèque;Archivage.;section;MISSING;haute;-;-;-
+AL-87-001;87;Parcours complet du simulateur;J'ouvre Project S sur le web.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-002;87;Parcours complet du simulateur;Je sélectionne une map.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-003;87;Parcours complet du simulateur;La map s'affiche en 2D ou en 3D.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-004;87;Parcours complet du simulateur;Je choisis un équipement.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-005;87;Parcours complet du simulateur;Je sélectionne une zone de départ.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-006;87;Parcours complet du simulateur;Je sélectionne une destination.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-007;87;Parcours complet du simulateur;Je demande une recherche automatique.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-008;87;Parcours complet du simulateur;Le moteur identifie des positions accessibles.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-009;87;Parcours complet du simulateur;Le moteur identifie des repères de placement.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-010;87;Parcours complet du simulateur;Le moteur identifie des repères de visée.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-011;87;Parcours complet du simulateur;Le moteur simule les trajectoires.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-012;87;Parcours complet du simulateur;Le moteur analyse les collisions.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-013;87;Parcours complet du simulateur;Le moteur raffine les candidats.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-014;87;Parcours complet du simulateur;Le moteur mesure leur robustesse.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-015;87;Parcours complet du simulateur;Le moteur classe les résultats.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-016;87;Parcours complet du simulateur;Je compare plusieurs solutions.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-017;87;Parcours complet du simulateur;Je sélectionne un stuff.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-018;87;Parcours complet du simulateur;Je visualise sa trajectoire.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-019;87;Parcours complet du simulateur;Je consulte ses repères.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-020;87;Parcours complet du simulateur;Je regarde une vidéo 3D en première personne.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-021;87;Parcours complet du simulateur;Je consulte le placement exact.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-022;87;Parcours complet du simulateur;Je consulte l'orientation exacte.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-023;87;Parcours complet du simulateur;Je copie les commandes.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-024;87;Parcours complet du simulateur;Je lance une session d'entraînement.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-025;87;Parcours complet du simulateur;Le jeu charge la map et la situation.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-026;87;Parcours complet du simulateur;Je reproduis le stuff.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-027;87;Parcours complet du simulateur;Le résultat correspond à la simulation.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-028;87;Parcours complet du simulateur;Je sauvegarde le stuff dans mon espace personnel.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-029;87;Parcours complet du simulateur;Je choisis éventuellement de le publier.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-030;87;Parcours complet du simulateur;Le stuff devient accessible dans la bibliothèque selon ses permissions.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-031;87;Parcours complet du simulateur;Je suis ma maîtrise du lancer.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-87-032;87;Parcours complet du simulateur;Le système vérifie sa validité après une mise à jour.;section;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+AL-88-001;88;Parcours Replay & Retry;Consulter une erreur réelle.;section;MISSING;haute;-;-;reprise en jeu absente
+AL-88-002;88;Parcours Replay & Retry;Revoir le replay.;section;MISSING;haute;-;-;reprise en jeu absente
+AL-88-003;88;Parcours Replay & Retry;Reprendre le contrôle de son personnage.;section;MISSING;haute;-;-;reprise en jeu absente
+AL-88-004;88;Parcours Replay & Retry;Répéter une situation.;section;MISSING;haute;-;-;reprise en jeu absente
+AL-88-005;88;Parcours Replay & Retry;Tester plusieurs approches.;section;MISSING;haute;-;-;reprise en jeu absente
+AL-88-006;88;Parcours Replay & Retry;Comparer ses résultats.;section;MISSING;haute;-;-;reprise en jeu absente
+AL-88-007;88;Parcours Replay & Retry;Créer un exercice.;section;MISSING;haute;-;-;reprise en jeu absente
+AL-88-008;88;Parcours Replay & Retry;Suivre sa progression.;section;MISSING;haute;-;-;reprise en jeu absente
+AL-89-001;89;Parcours analytique;Consulter son Player DNA.;section;PARTIAL;haute;analytics, website;golden.rs sur 2 matchs de bots (CI verte);aucun joueur humain
+AL-89-002;89;Parcours analytique;Comprendre ses rôles.;section;PARTIAL;haute;analytics, website;golden.rs sur 2 matchs de bots (CI verte);aucun joueur humain
+AL-89-003;89;Parcours analytique;Consulter son Skill Tree.;section;PARTIAL;haute;analytics, website;golden.rs sur 2 matchs de bots (CI verte);aucun joueur humain
+AL-89-004;89;Parcours analytique;Identifier une faiblesse.;section;PARTIAL;haute;analytics, website;golden.rs sur 2 matchs de bots (CI verte);aucun joueur humain
+AL-89-005;89;Parcours analytique;Générer un entraînement.;section;PARTIAL;haute;analytics, website;golden.rs sur 2 matchs de bots (CI verte);aucun joueur humain
+AL-89-006;89;Parcours analytique;Créer une expérience.;section;PARTIAL;haute;analytics, website;golden.rs sur 2 matchs de bots (CI verte);aucun joueur humain
+AL-89-007;89;Parcours analytique;Mesurer son évolution.;section;PARTIAL;haute;analytics, website;golden.rs sur 2 matchs de bots (CI verte);aucun joueur humain
+AL-89-008;89;Parcours analytique;Ajouter tous ces éléments à son Personal Hub.;section;PARTIAL;haute;analytics, website;golden.rs sur 2 matchs de bots (CI verte);aucun joueur humain
+AL-90-001;90;Documentation;Architecture.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-002;90;Documentation;Algorithmes.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-003;90;Documentation;Formules.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-004;90;Documentation;Pseudocode.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-005;90;Documentation;Hypothèses.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-006;90;Documentation;Limites.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-007;90;Documentation;Formats de données.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-008;90;Documentation;Commandes de console.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-009;90;Documentation;API.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-010;90;Documentation;SDK.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-011;90;Documentation;Format des stuffs.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-012;90;Documentation;Format des repères.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-013;90;Documentation;Format des scénarios.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-014;90;Documentation;Pipeline vidéo.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-015;90;Documentation;Pipeline de revalidation.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-016;90;Documentation;Tests.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-017;90;Documentation;Benchmarks.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-90-018;90;Documentation;Procédures de maintenance.;section;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+AL-91-001;91;Rapport final;Dépôts modifiés.;section;METHOD;-;-;ce dossier;-
+AL-91-002;91;Rapport final;Fonctionnalités développées.;section;METHOD;-;-;ce dossier;-
+AL-91-003;91;Rapport final;Fonctionnalités réutilisées.;section;METHOD;-;-;ce dossier;-
+AL-91-004;91;Rapport final;Doublons supprimés.;section;METHOD;-;-;ce dossier;-
+AL-91-005;91;Rapport final;Architecture retenue.;section;METHOD;-;-;ce dossier;-
+AL-91-006;91;Rapport final;Algorithmes retenus.;section;METHOD;-;-;ce dossier;-
+AL-91-007;91;Rapport final;Justification des choix.;section;METHOD;-;-;ce dossier;-
+AL-91-008;91;Rapport final;Résultats de tests.;section;METHOD;-;-;ce dossier;-
+AL-91-009;91;Rapport final;Précision des simulations.;section;METHOD;-;-;ce dossier;-
+AL-91-010;91;Rapport final;Performances.;section;METHOD;-;-;ce dossier;-
+AL-91-011;91;Rapport final;Coûts de calcul.;section;METHOD;-;-;ce dossier;-
+AL-91-012;91;Rapport final;Coûts de stockage.;section;METHOD;-;-;ce dossier;-
+AL-91-013;91;Rapport final;Nombre de trajectoires évaluées dans les benchmarks.;section;METHOD;-;-;ce dossier;-
+AL-91-014;91;Rapport final;Qualité des repères.;section;METHOD;-;-;ce dossier;-
+AL-91-015;91;Rapport final;Robustesse mesurée.;section;METHOD;-;-;ce dossier;-
+AL-91-016;91;Rapport final;Qualité des vidéos.;section;METHOD;-;-;ce dossier;-
+AL-91-017;91;Rapport final;Commandes disponibles.;section;METHOD;-;-;ce dossier;-
+AL-91-018;91;Rapport final;Fonctionnalités du Personal Hub.;section;METHOD;-;-;ce dossier;-
+AL-91-019;91;Rapport final;Résultats de l'API et des SDK.;section;METHOD;-;-;ce dossier;-
+AL-91-020;91;Rapport final;Limitations.;section;METHOD;-;-;ce dossier;-
+AL-91-021;91;Rapport final;Risques.;section;METHOD;-;-;ce dossier;-
+AL-91-022;91;Rapport final;Commits.;section;METHOD;-;-;ce dossier;-
+AL-91-023;91;Rapport final;Pull requests.;section;METHOD;-;-;ce dossier;-
+AL-91-024;91;Rapport final;Implémenté.;section;METHOD;-;-;ce dossier;-
+AL-91-025;91;Rapport final;Testé.;section;METHOD;-;-;ce dossier;-
+AL-91-026;91;Rapport final;Validé.;section;METHOD;-;-;ce dossier;-
+AL-91-027;91;Rapport final;Expérimental.;section;METHOD;-;-;ce dossier;-
+AL-91-028;91;Rapport final;En attente de données.;section;METHOD;-;-;ce dossier;-
+AL-91-029;91;Rapport final;Bloqué.;section;METHOD;-;-;ce dossier;-
+AL-91-030;91;Rapport final;Non commencé.;section;METHOD;-;-;ce dossier;-
+AL-91-031;91;Rapport final;Physiquement valide.;section;METHOD;-;-;ce dossier;-
+AL-91-032;91;Rapport final;Efficace.;section;METHOD;-;-;ce dossier;-
+AL-91-033;91;Rapport final;Facile à reproduire.;section;METHOD;-;-;ce dossier;-
+AL-91-034;91;Rapport final;Facile à mémoriser.;section;METHOD;-;-;ce dossier;-
+AL-91-035;91;Rapport final;Tolérante aux erreurs.;section;METHOD;-;-;ce dossier;-
+AL-91-036;91;Rapport final;Facile à comprendre.;section;METHOD;-;-;ce dossier;-
+AL-91-037;91;Rapport final;Documentée.;section;METHOD;-;-;ce dossier;-
+AL-91-038;91;Rapport final;Vérifiable.;section;METHOD;-;-;ce dossier;-
+AL-91-039;91;Rapport final;Partageable.;section;METHOD;-;-;ce dossier;-
+AL-91-040;91;Rapport final;Entraînable.;section;METHOD;-;-;ce dossier;-

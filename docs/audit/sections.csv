@@ -1,0 +1,93 @@
+section;titre;statut;confiance;depots;preuve;ecart
+0;Mission principale;METHOD;-;-;consigne de méthode;-
+1;Analyse de l'existant;METHOD;-;-;consigne de méthode (fait : ../planned/intelligence.md, ce dossier);-
+2;Replay interactif contrefactuel;PARTIAL;moyenne;simulation, analytics, website;ps-sim-net tests branch_without_edit_does_not_diverge, edited_branch_diverges_deterministically ; analytics tests/whatif.rs ; site « Et si ? » sur feat/intelligence-whatif (non fusionnée);aucune reprise en jeu ; branches analytics et site sans PR
+3;Reconstruction d'un état jouable;PARTIAL;moyenne;simulation;seeking_reproduces_the_recording (hash identique);état non chargeable dans le client
+4;Branching Replay Engine;TESTED;haute;simulation;ps-sim-net::branch, 2 tests de divergence déterministe;exposition dans le jeu absente
+5;Comportement des adversaires;MISSING;moyenne;-;aucune occurrence ghost/reactive dans simulation et analytics;ghost, bots réactifs, variations absents
+6;Comparaison des alternatives;PARTIAL;moyenne;analytics, website;analytics docs/whatif.md, tests/whatif.rs;non fusionné ; bots seulement
+7;Laboratoire d'expérimentation personnel;DATA_REQUIRED;haute;analytics;ps-analytics::experiment ; tests welch_by_hand, abba_cancels_a_linear_drift, beta_binomial_by_hand;aucune interface ; aucune donnée humaine appariée
+8;Experimental Design Engine;DATA_REQUIRED;haute;analytics;mêmes tests + resampling_is_seeded_and_exact_on_degenerate_cases;validé sur formes closes seulement
+9;Intégration au Personal Hub (laboratoire);MISSING;haute;website;resources/hub/widgets.json : 11 types, aucun type expérience;widget à créer
+10;Signature comportementale;DATA_REQUIRED;haute;analytics;ps-analytics::dna ; dna_axes_and_percentiles;percentiles vides sans 30 joueurs humains
+11;Algorithmes Player DNA;TESTED;haute;analytics;dna_axes_and_percentiles, dna_similarity_and_traits;non calibré
+12;Compatibilité entre joueurs;PARTIAL;moyenne;analytics;similarité seulement (dna_similarity_and_traits);synergie d'équipe absente
+13;Détection dynamique des rôles;EXPERIMENTAL;haute;analytics;roles_are_shares_of_the_team;seuils non calibrés ; pas de détection par action ni par phase
+14;Algorithme de classification;EXPERIMENTAL;moyenne;analytics;ps-analytics::role;seuils non calibrés
+15;Statistiques contextualisées par rôle;MISSING;faible;analytics;non trouvé;-
+16;Arbre de compétences;PARTIAL;haute;analytics;skill_tree_statuses (moteur);contenu de l'arbre et seuils non écrits
+17;Progression des compétences;PARTIAL;moyenne;analytics;statuts du moteur;aucune progression humaine
+18;Dépendances (arbre);TESTED;haute;analytics;skill_tree_statuses (prérequis, cycles);-
+19;Scenario Generator;PARTIAL;haute;analytics;drills_follow_tips_then_weak_axes (table conseil → exercice);aucun scénario jouable généré
+20;Paramètres des scénarios;MISSING;haute;-;-;-
+21;Adaptive Training Engine;MISSING;haute;-;-;-
+22;Validation du transfert;DATA_REQUIRED;haute;-;-;demande des matchs humains avant/après
+23;Qualité des données;PARTIAL;haute;analytics;data_quality_rules, out_of_range_positions_are_reported;pas de quarantaine (0 occurrence) ; branchement site non fusionné
+24;Qualité par famille de métriques;PARTIAL;moyenne;analytics;ps-analytics::quality (éligibilité);non affiché dans l'administration
+25;Data Lineage;TESTED;haute;analytics;lineage_finds_stale_analyses;-
+26;Developer Platform;BLOCKED;haute;-;0 occurrence OpenAPI dans les 5 dépôts;dépend du Core (comptes, droits, quotas), inexistant
+27;SDK officiels;BLOCKED;haute;-;aucun SDK;dépend de l'API publique
+28;Vision générale (stuffs);METHOD;-;-;titre de partie;-
+29;Simulateur manuel de stuffs;PARTIAL;haute;simulation, website;calculateur /lineups (ps-lineup-wasm, test e2e);lancers en course et sautés non pris en charge (throw.rs)
+30;Simulation physique exacte;TESTED;haute;simulation;full_throw/crouched_throw/lob_and_mid_throws_match_native_simulation ; simulate_matches_the_native_engine;limité aux lancers à l'arrêt
+31;Gestion précise des collisions;PARTIAL;moyenne;simulation;lob_over_the_wall_lands_behind_it (moteur natif partagé);arêtes, tunneling, mesh visuel ≠ collision non testés spécifiquement
+32;Modes de recherche automatique;PARTIAL;haute;simulation;fixed_position_search…, anchored_only_zone_search_uses_landmarks, impossible_target_returns_nothing;recherche inverse, depuis un replay, multi-étages non trouvées
+33;Trajectory Search Engine;TESTED;haute;simulation;tests/search.rs (10 tests) ; budget_is_respected_single_thread;heuristique : pas d'optimum global garanti
+34;Optimisation des performances de recherche;TESTED;haute;simulation;lineup_bench ps_citadel : 150 512 simulations en 0,26 s (20 threads, 4/12/2026);-
+35;Fonction objectif;TESTED;moyenne;simulation;score.rs, target.rs ; tests de recherche;pondérations non justifiées par des données
+36;Objectif principal (reproductibilité);PARTIAL;moyenne;simulation;scores position/visée dans quality;reproductibilité humaine non mesurée
+37;Extraction des repères de placement;TESTED;haute;simulation;finds_the_concave_corner_and_wall_ends;géométrie seule
+38;Position Anchor Engine;TESTED;haute;simulation;mêmes tests ; teleport_is_refused_where_the_player_does_not_fit;reproduction par un joueur non testée
+39;Score de simplicité du placement;TESTED;moyenne;simulation;score.rs;non calibré
+40;Extraction des repères visuels;PARTIAL;haute;simulation;crosshair_anchors_are_visible_convex_corners;textures, décals, matériaux inconnus de la simulation
+41;Crosshair Anchor Engine;PARTIAL;haute;simulation;idem;FOV, résolution, réglages graphiques non pris en compte
+42;Recherche conjointe position et visée;PARTIAL;haute;simulation;anchored_only_zone_search_uses_landmarks;bench ps_citadel : 0 solution ancrée
+43;Qualité visuelle des repères;MISSING;haute;-;contraste et unicité non calculables sans le rendu;-
+44;Tolérance aux erreurs humaines;DATA_REQUIRED;haute;simulation;robust.rs ErrorModel (hypothèses documentées);aucune mesure humaine
+45;Simulation Monte Carlo;TESTED;haute;simulation;wilson_matches_reference_values ; robustness_counts_ledge_falls_as_failures_and_walls_as_invalid (corrigé, PR simulation#15);-
+46;Analyse de sensibilité;IMPLEMENTED;moyenne;simulation;robust::tolerance_map;aucun test de tolerance_map
+47;Classification de difficulté;MISSING;haute;-;0 occurrence difficulty dans ps-lineup et le site;-
+48;Génération automatique de vidéos 3D;MISSING;haute;-;0 occurrence ffmpeg/MediaRecorder/mp4;viewer 3D schématique seulement
+49;Séquence vidéo;MISSING;haute;-;-;-
+50;Données affichées (vidéo);MISSING;haute;-;-;-
+51;Formats disponibles (vidéo);MISSING;haute;-;-;-
+52;Pipeline de génération (vidéo);MISSING;haute;-;-;-
+53;Console de développement et d'entraînement;PARTIAL;haute;simulation, server;voir 54-60;client sans commande (0 occurrence setpos dans Project-s)
+54;Téléportation (setpos);PARTIAL;haute;simulation, server;sim : teleport_is_refused_outside_training… ; serveur : training_commands_move_the_own_player_and_replay_exactly;client absent ; serveur sur branche non fusionnée
+55;Orientation (setang);PARTIAL;haute;simulation, server;mêmes tests ;client absent
+56;Visée vers un point 3D (lookat);PARTIAL;haute;simulation;anchors.rs : calcul des angles vers un point;pas de commande console
+57;Commandes complémentaires (lineup_*);MISSING;haute;-;0 occurrence lineup_load/preview/test;-
+58;Import et export de stuffs;PARTIAL;haute;simulation;export.rs LineupRecord ; search_record_and_revalidate;pas de stockage
+59;Intégration site vers jeu;MISSING;haute;-;-;aucun lien profond
+60;Sécurité des commandes;TESTED;haute;simulation, server;refus hors entraînement, débit, longueur, slot imposé ; PR server#11 (plantage distant corrigé);revue de sécurité indépendante faite par la session précédente, non rejouée
+61;Bibliothèque personnelle;MISSING;moyenne;website;comptes Steam présents (routes/web.php), aucun stockage de lineup;-
+62;Base de connaissances communautaire;BLOCKED;moyenne;-;-;modération et Core
+63;Recherche intelligente;MISSING;haute;-;-;-
+64;Détection des doublons;PARTIAL;moyenne;simulation;identifiant par contenu (export.rs), déduplication dans la recherche;pas de base où dédupliquer
+65;Validation communautaire;BLOCKED;moyenne;-;-;comptes, modération
+66;Versionnement et revalidation;PARTIAL;haute;simulation;revalidation_follows_map_changes;aucune revalidation automatique à la publication d'une carte
+67;Widgets supplémentaires;MISSING;haute;website;widgets.json : 11 types, aucun pour les lineups;-
+68;Profil Utility Specialist;MISSING;haute;website;presets.json : 16 profils, utility absent;-
+69;Lineup Mastery;MISSING;haute;-;-;dépend des commandes client
+70;Recommandations post-match (stuffs);MISSING;moyenne;analytics;coach 0.1 sans lineups;-
+71;Génération depuis une situation historique;MISSING;haute;-;-;-
+72;Entraînement automatique des stuffs;MISSING;haute;-;-;dépend des commandes client
+73;Interface du simulateur;PARTIAL;haute;website;page /lineups, LineupCalculator.tsx, test e2e;3D schématique
+74;Modes d'utilisation;PARTIAL;moyenne;website;préréglages quick/thorough (lineup.ts);-
+75;Présentation des résultats;PARTIAL;haute;website;taux, IC de Wilson, n, Pareto affichés;invalid (PR simulation#15) pas encore affiché
+76;Architecture;TESTED;haute;simulation, website;une seule physique : .wasm identique au natif (doc ps-lineup-wasm, tests/engine.rs);-
+77;Priorités de calcul;PARTIAL;faible;simulation;budget, annulation (invalid_start_and_cancellation);-
+78;Cache et précalcul;MISSING;faible;-;non trouvé;-
+79;Benchmarks;PARTIAL;haute;simulation;lineup_bench ; docs/lineup-engine.md;pas de benchmark vidéo, repères, site
+80;Tests physiques;TESTED;haute;simulation;5 tests de fidélité au moteur natif;-
+81;Tests des algorithmes de recherche;TESTED;haute;simulation;tests/search.rs;taux de découverte sur problèmes à faisabilité connue non mesuré
+82;Tests des repères;PARTIAL;haute;simulation;2 tests géométriques;aucun test visuel
+83;Tests de reproductibilité humaine;DATA_REQUIRED;haute;-;-;protocole à écrire, joueurs nécessaires
+84;Tests des vidéos;MISSING;haute;-;-;-
+85;Tests des commandes;PARTIAL;haute;simulation, server;tests sim + serveur (10 + 3);aucun test client
+86;Tests de la bibliothèque;MISSING;haute;-;-;-
+87;Parcours complet du simulateur;PARTIAL;moyenne;website;e2e /lineups (Playwright, non rejoué ici);étapes jeu, vidéo, bibliothèque absentes
+88;Parcours Replay & Retry;MISSING;haute;-;-;reprise en jeu absente
+89;Parcours analytique;PARTIAL;haute;analytics, website;golden.rs sur 2 matchs de bots (CI verte);aucun joueur humain
+90;Documentation;PARTIAL;haute;tous;intelligence.md, lineup-engine.md, training-commands.md, whatif.md;-
+91;Rapport final;METHOD;-;-;ce dossier;-
