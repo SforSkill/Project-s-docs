@@ -22,6 +22,8 @@ site).
 | Modèles probabilistes calibrés | **non** (outils statistiques écrits et testés, rien de calibré) | `Project-s-analytics` |
 | Commandes `setpos`/`setang`/`setstance` | **simulation seulement** : parseur et téléportation autoritaire, rejouée par les replays | `ps-sim::training` ; serveur et client à intégrer |
 
+Audit critique et matrice d'exigences du 4 décembre 2026 : [../audit/README.md](../audit/README.md).
+
 ## Fonctionnalités
 
 | # | Fonctionnalité | État | Où | Prérequis / blocage |
