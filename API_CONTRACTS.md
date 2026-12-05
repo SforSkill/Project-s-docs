@@ -9,7 +9,7 @@ Les composants ne partagent jamais de structures internes : ils échangent uniqu
 
 | Communication | Transport | Contrat | Version | État |
 |---|---|---|---|---|
-| Client ↔ Server (jeu) | UDP chiffré, 4 canaux | `ps-transport` (poignée de main, chiffrement, fiabilité) + `ps-sim-net::proto` (messages de jeu, snapshots delta, flux urgent) | `TRANSPORT_VERSION = 1`, `GAME_PROTOCOL = 1` | **implémenté** |
+| Client ↔ Server (jeu) | UDP chiffré, 4 canaux | `ps-transport` (poignée de main, chiffrement, fiabilité) + `ps-sim-net::proto` (messages de jeu, snapshots delta, flux urgent) | `TRANSPORT_VERSION = 1`, `GAME_PROTOCOL = 2` (passage en revue : Project-s-simulation#13) | **implémenté** |
 | Contenu partagé client/serveur | fichiers | `Project-s-content/manifests/content.toml` (format 1, sha256 par fichier, `data_fingerprint`) | `format = 1`, contenu `0.1.0` | **implémenté** |
 | Replays | fichier `.psrp` | `ps-replay` (conteneur), `ps-sim-net::record` (contenu) | `FORMAT_VERSION = 1` | **implémenté** (enregistrement, relecture en test ; aucun lecteur dans le client) |
 | Exploitation du serveur | HTTP local (127.0.0.1), jeton Bearer | `/health`, `/metrics` (Prometheus), `/status`, `/command` ([deployment.md](https://github.com/SforSkill/Project-s-server/blob/main/docs/deployment.md)) | non versionné (outil local) | **implémenté** |
@@ -46,11 +46,17 @@ sequenceDiagram
   end
 ```
 
+## Commandes d'entraînement (`GAME_PROTOCOL = 2`)
+
+- `ClientMsg::Training(String)` (variante ajoutée en dernier) : une ligne `setpos`, `setang`, `setstance` ou `getpos`, au plus `TRAINING_LINE_MAX = 256` octets. Elle ne porte aucun slot : le serveur l'applique au joueur de la connexion.
+- `ServerMsg::Placement(Teleport)` (ajoutée en dernier) : placement normalisé après une commande acceptée ; le client recale sa prédiction et sa vue dessus. `getpos` et les refus répondent par un `Notice`.
+- Accepté seulement en mode `training`, avec un débit borné par connexion. Règles côté serveur : `Project-s-server/docs/training-commands.md` ; côté simulation : `Project-s-simulation/docs/lineup-engine.md`.
+
 ## Ticket de connexion (mode officiel, prévu)
 
 1. Le Core vérifie le compte (Trust : pas de bannissement actif), réserve le joueur sur un match, puis émet `TicketClaims { version, ticket_id, account_id, session_id, match_id, server_id, team, ranked, game_protocol, issued_at, expires_at }`, valable quelques dizaines de secondes, enveloppé dans `SignedTicket { claims, key_id, signature }`.
 2. Il signe `SIGNING_CONTEXT || JSON(claims)` avec sa clé privée Ed25519. **La clé privée ne quitte jamais le Core.**
-3. Le client transmet le ticket au serveur dans `Join`. Ce champ n'existe pas encore. Il sera optionnel, puisque le mode communautaire s'en passe, mais il change le format sur le fil : `GAME_PROTOCOL` passera donc à 2.
+3. Le client transmet le ticket au serveur dans `Join`. Ce champ n'existe pas encore. Il sera optionnel, puisque le mode communautaire s'en passe, mais il change le format sur le fil : `GAME_PROTOCOL` passera donc à la version suivante (3, la 2 étant prise par les commandes d'entraînement).
 4. Le serveur vérifie la signature avec la clé publique `key_id` (configuration du serveur), puis `validate_for_match(server_id, match_id, now)`. Un ticket ne vaut que pour un seul match sur un seul serveur, avec au plus `MAX_CLOCK_SKEW_MS = 5000` de décalage d'horloge.
 
 Cette vérification se fera à la connexion, jamais dans la boucle de tick. La révocation en cours de partie passera par l'événement `PLAYER_SESSION_REVOKED` ou `PLAYER_BANNED`, poussé au serveur par le Core.
