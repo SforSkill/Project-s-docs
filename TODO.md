@@ -20,15 +20,10 @@ Cette branche (`to-do`) est la seule liste du travail restant de l'écosystème 
 
 ### À fusionner et à publier
 
-Toutes ces PR sont des brouillons ; aucune n'est fusionnée.
-- [ ] Ordre de fusion : simulation#16 → server#15 et Project-S#40 → analytics#7 → website#16.
-  - Project-s-simulation#16 : `ClientMsg::Authenticate`, ticket signé du Core.
-  - Project-s-server#15 : tickets vérifiés, identités écrites à côté du replay.
-  - Project-S#40 : le client transmet le ticket de connexion.
-  - Project-s-analytics#7 : analytics v4 (312 métriques, ingestion, modèles, méta, feature store).
-  - Project-s-website#16 : identité, ingestion, méta, profils, timeline.
-- [ ] Project-s-docs#9 : registre de l'audit et fait F10.
-- [ ] Taguer chaque dépôt après fusion (release-please), puis aligner les versions.
+Fusionnées le 7 décembre 2026 : Project-s-simulation#16, Project-s-server#15, Project-s-analytics#7, Project-s-website#16 (déployé en production), Project-s-docs#9 et #10.
+- [ ] Project-S#40 (le client transmet le ticket signé) : CI verte, il ne manque que l'approbation demandée par la règle de `main`. À approuver ou à fusionner par un admin.
+- [ ] Publier les versions : PR release-please ouvertes, Project-s-simulation#17 et Project-s-server#16 (et les suivantes, côté client et analytics), puis aligner les versions épinglées.
+- [ ] Le client épingle le serveur et la simulation par commit (`da99491`, `5327d81`) : passer aux tags une fois les versions publiées.
 
 ### Déploiement (non fait, demande l'accès au serveur)
 
