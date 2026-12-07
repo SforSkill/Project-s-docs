@@ -311,6 +311,7 @@
    "registry_id": "A-001",
    "domain": "A",
    "title": "Moteur Rust (client Bevy + crates de simulation) : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -334,6 +335,7 @@
    "registry_id": "A-002",
    "domain": "A",
    "title": "Simulation déterministe : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -358,6 +360,7 @@
    "registry_id": "A-003",
    "domain": "A",
    "title": "Simulation 128 Hz : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -382,6 +385,7 @@
    "registry_id": "A-005",
    "domain": "A",
    "title": "Collisions : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -403,6 +407,7 @@
    "registry_id": "A-006",
    "domain": "A",
    "title": "Hitboxes : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -425,6 +430,7 @@
    "registry_id": "A-007",
    "domain": "A",
    "title": "Animations : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -448,6 +454,7 @@
    "registry_id": "A-008",
    "domain": "A",
    "title": "Rendu 3D : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -469,6 +476,7 @@
    "registry_id": "A-009",
    "domain": "A",
    "title": "Textures et matériaux : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -491,6 +499,7 @@
    "registry_id": "A-011",
    "domain": "A",
    "title": "Recoil déterministe : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -512,6 +521,7 @@
    "registry_id": "A-016",
    "domain": "A",
    "title": "Grenades (flash, fumigène, molotov, HE) : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -533,6 +543,7 @@
    "registry_id": "A-019",
    "domain": "A",
    "title": "Mode compétitif 5v5 : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -557,6 +568,7 @@
    "registry_id": "A-022",
    "domain": "A",
    "title": "Prolongations (MR15/MR12/MR16 + OT) : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -578,6 +590,7 @@
    "registry_id": "A-023",
    "domain": "A",
    "title": "Personnages liquides stylisés : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -600,6 +613,7 @@
    "registry_id": "A-024",
    "domain": "A",
    "title": "Maps compétitives (de_foundry, de_kovna, ps_citadel) : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -624,6 +638,7 @@
    "registry_id": "A-026",
    "domain": "A",
    "title": "Direction artistique semi-réaliste : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -646,6 +661,7 @@
    "registry_id": "A-028",
    "domain": "A",
    "title": "Commandes de console : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -667,6 +683,7 @@
    "registry_id": "A-029",
    "domain": "A",
    "title": "Bots (navigation, achats, objectifs) : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -688,6 +705,7 @@
    "registry_id": "A-031",
    "domain": "A",
    "title": "Sons enregistrés et réglages audio : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -709,6 +727,7 @@
    "registry_id": "A-032",
    "domain": "A",
    "title": "Ragdoll : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -730,6 +749,7 @@
    "registry_id": "A-033",
    "domain": "A",
    "title": "Client Linux : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -751,6 +771,7 @@
    "registry_id": "B-001",
    "domain": "B",
    "title": "Serveurs autoritatifs : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -776,6 +797,7 @@
    "registry_id": "B-004",
    "domain": "B",
    "title": "Interpolation / extrapolation bornée : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -800,6 +822,7 @@
    "registry_id": "B-007",
    "domain": "B",
    "title": "Gestion des pertes de paquets : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -825,6 +848,7 @@
    "registry_id": "B-008",
    "domain": "B",
    "title": "Échange sécurisé des clés (UDP chiffré) : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap",
     "security"
@@ -849,463 +873,552 @@
    "id": "BL-025",
    "registry_id": "B-009",
    "domain": "B",
-   "title": "Authentification des joueurs : ABSENT → suivant",
+   "title": "Authentification des joueurs : API_READY → suivant",
+   "state": "open",
    "types": [
-    "absent"
+    "other"
    ],
    "priority": "P1",
    "complexity": "XL",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "dépend du Core",
-   "evidence_now": "F7 ; Steam OpenID existe sur le site, sans lien avec le jeu",
+   "repos": [
+    "core",
+    "server"
+   ],
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "le client ne s'authentifie pas encore auprès du Core ; site non relié",
+   "evidence_now": "F11 ; code d'appareil (jeu <-> navigateur), POST /v1/service/login pour le site (Steam OpenID), refresh tokens à rotation et détection de réutilisation ; tests device_flow_links_the_game_to_a_browser_session, stolen_refresh_token_revokes_the_session",
    "depends_on": [
     "X-P0-01",
     "X-P1-03",
-    "FACT:F7"
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Authentification des joueurs » existe dans le dépôt responsable, est testé et atteignable par un joueur ; corriger : dépend du Core",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : le client ne s'authentifie pas encore auprès du Core ; site non relié",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-026",
    "registry_id": "B-010",
    "domain": "B",
-   "title": "Sessions de jeu (tickets) : CODE_ONLY → suivant",
+   "title": "Sessions de jeu (tickets) : API_READY → suivant",
+   "state": "open",
    "types": [
-    "badly_integrated"
+    "other"
    ],
    "priority": "P1",
    "complexity": "L",
    "repos": [
+    "core",
+    "server",
     "protocol"
    ],
-   "current_status": "CODE_ONLY",
-   "current_levels": "10100",
-   "problem": "aucun émetteur ni vérificateur (F7)",
-   "evidence_now": "ps-core-protocol ticket.rs, tests/contracts.rs",
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "client : Project-S#40 non fusionnée ; aucune partie de bout en bout avec un vrai client",
+   "evidence_now": "F11 ; émis par le Core (Ed25519), vérifiés par le serveur (signature, serveur, match, équipe, expiration, ticket le plus récent seul) ; test official_match_follows_the_core_allocation",
    "depends_on": [
     "X-P0-01",
     "X-P1-03",
-    "FACT:F7"
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Sessions de jeu (tickets) » est appelé par un service ou une interface et testé de bout en bout ; corriger : aucun émetteur ni vérificateur (F7)",
-   "expected_evidence": "test d'intégration et route / commande qui l'appelle"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : client : Project-S#40 non fusionnée ; aucune partie de bout en bout avec un vrai client",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-027",
    "registry_id": "B-011",
    "domain": "B",
-   "title": "Reconnexion : PARTIAL → suivant",
+   "title": "Reconnexion : API_READY → suivant",
+   "state": "open",
    "types": [
-    "partial"
+    "other"
    ],
    "priority": "P2",
    "complexity": "M",
    "repos": [
+    "core",
+    "server",
     "client"
    ],
-   "current_status": "PARTIAL",
-   "current_levels": "111R0",
-   "problem": "pas de reprise de slot ni de verrou de match",
-   "evidence_now": "commandes reconnect/retry",
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "le client ne redemande pas de ticket au Core",
+   "evidence_now": "F11 ; le Core garde la place du joueur et délivre un nouveau ticket ; le serveur signale départ et retour (PresenceReport) ; client : commandes reconnect/retry",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Reconnexion » couvre toute l'exigence source, tests compris ; corriger : pas de reprise de slot ni de verrou de match",
-   "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : le client ne redemande pas de ticket au Core",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-028",
    "registry_id": "B-012",
    "domain": "B",
-   "title": "Restauration des sessions : ABSENT → suivant",
+   "title": "Restauration des sessions : API_READY → suivant",
+   "state": "open",
    "types": [
-    "absent"
+    "other"
    ],
    "priority": "P2",
    "complexity": "L",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "F7",
+   "repos": [
+    "core"
+   ],
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "pas de client",
+   "evidence_now": "F11 ; sessions et refresh tokens rejoués depuis le journal ; tests restart_replays_without_duplicates, refresh_reuse_revocation_survives_restart",
    "depends_on": [
     "X-P0-01",
     "X-P1-03",
-    "FACT:F7"
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Restauration des sessions » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : pas de client",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-029",
    "registry_id": "B-013",
    "domain": "B",
-   "title": "Files d'attente : CODE_ONLY → suivant",
+   "title": "Files d'attente : API_READY → suivant",
+   "state": "open",
    "types": [
-    "badly_integrated"
+    "other"
    ],
    "priority": "P1",
    "complexity": "L",
    "repos": [
+    "core",
     "protocol"
    ],
-   "current_status": "CODE_ONLY",
-   "current_levels": "10100",
-   "problem": "aucun service (F7)",
-   "evidence_now": "matchmaking.rs (QueueRequest, MatchmakingNotification)",
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "pas de client",
+   "evidence_now": "F11 ; POST/DELETE /v1/queue, entrées bornées, refus INCOMPATIBLE_VERSION ; test queue_input_is_bounded ; smoke test",
    "depends_on": [
     "X-P0-01",
     "X-P1-03",
-    "FACT:F7"
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Files d'attente » est appelé par un service ou une interface et testé de bout en bout ; corriger : aucun service (F7)",
-   "expected_evidence": "test d'intégration et route / commande qui l'appelle"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : pas de client",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-030",
    "registry_id": "B-014",
    "domain": "B",
-   "title": "Matchmaking : ABSENT → suivant",
+   "title": "Matchmaking : API_READY → suivant",
+   "state": "open",
    "types": [
-    "absent"
+    "other"
    ],
    "priority": "P1",
    "complexity": "XL",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "F7 ; seuls des types de messages existent",
+   "repos": [
+    "core"
+   ],
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "aucun joueur réel, paramètres non calibrés",
+   "evidence_now": "F11 ; matchmaking.rs (mode, région, ping, cartes communes, élargissement progressif), confirmation et ready check ; docs/matchmaking.md ; test full_player_journey",
    "depends_on": [
     "X-P0-01",
     "X-P1-03",
-    "FACT:F7"
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Matchmaking » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : aucun joueur réel, paramètres non calibrés",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-031",
    "registry_id": "B-015",
    "domain": "B",
-   "title": "Algorithme d'équilibrage des équipes : ABSENT → suivant",
+   "title": "Algorithme d'équilibrage des équipes : API_READY → suivant",
+   "state": "open",
    "types": [
-    "absent"
+    "other"
    ],
    "priority": "P1",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "0 occurrence (glicko, trueskill, équilibrage)",
+   "repos": [
+    "core"
+   ],
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "non calibré sur des joueurs réels",
+   "evidence_now": "F11 ; balance.rs (groupes indivisibles, écart minimal entre équipes) ; docs/matchmaking.md",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Algorithme d'équilibrage des équipes » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : non calibré sur des joueurs réels",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-032",
    "registry_id": "B-016",
    "domain": "B",
-   "title": "MMR : ABSENT → suivant",
+   "title": "MMR : API_READY → suivant",
+   "state": "open",
    "types": [
-    "absent"
+    "other"
    ],
    "priority": "P1",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "0 occurrence",
+   "repos": [
+    "core"
+   ],
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "pas de données réelles",
+   "evidence_now": "F11 ; rating.rs Weng–Lin (μ, σ) ; docs/rating.md ; comparatif rating_compare.rs",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« MMR » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : pas de données réelles",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-033",
    "registry_id": "B-017",
    "domain": "B",
-   "title": "Elo : ABSENT → suivant",
+   "title": "Elo : NOT_APPLICABLE → suivant",
+   "state": "closed",
    "types": [
-    "absent"
+    "other"
    ],
    "priority": "P1",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "core"
+   ],
+   "current_status": "NOT_APPLICABLE",
+   "current_levels": "20200",
    "problem": "—",
-   "evidence_now": "0 calcul Elo",
+   "evidence_now": "F11 ; Elo comparé puis écarté au profit de Weng–Lin (docs/rating.md, rating_compare.rs)",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Elo » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "—",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-034",
    "registry_id": "B-018",
    "domain": "B",
-   "title": "Rangs : ABSENT → suivant",
+   "title": "Rangs : API_READY → suivant",
+   "state": "open",
    "types": [
-    "absent"
+    "other"
    ],
    "priority": "P2",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "—",
+   "repos": [
+    "core"
+   ],
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "pas d'affichage client ni site",
+   "evidence_now": "F11 ; rating.rs (rang dérivé de l'estimation prudente)",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Rangs » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : pas d'affichage client ni site",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-035",
    "registry_id": "B-019",
    "domain": "B",
-   "title": "Saisons : ABSENT → suivant",
+   "title": "Saisons : API_READY → suivant",
+   "state": "open",
    "types": [
-    "absent"
+    "other"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "0 occurrence « season »",
+   "repos": [
+    "core"
+   ],
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "invalidation d'un match d'une saison précédente non gérée",
+   "evidence_now": "F11 ; saisons dans state.rs et l'API",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Saisons » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : invalidation d'un match d'une saison précédente non gérée",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-036",
    "registry_id": "B-020",
    "domain": "B",
-   "title": "Classements : ABSENT → suivant",
+   "title": "Classements : API_READY → suivant",
+   "state": "open",
    "types": [
-    "absent"
+    "other"
    ],
    "priority": "P2",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "0 occurrence « leaderboard »",
+   "repos": [
+    "core"
+   ],
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "pas de cache ; site non relié",
+   "evidence_now": "F11 ; GET /v1/leaderboard ; test invalidation_restores_ratings",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Classements » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : pas de cache ; site non relié",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-037",
    "registry_id": "B-021",
    "domain": "B",
-   "title": "Groupes de joueurs (party) : CODE_ONLY → suivant",
+   "title": "Groupes de joueurs (party) : API_READY → suivant",
+   "state": "open",
    "types": [
-    "badly_integrated"
+    "other"
    ],
    "priority": "P2",
    "complexity": "L",
    "repos": [
+    "core",
     "protocol"
    ],
-   "current_status": "CODE_ONLY",
-   "current_levels": "10100",
-   "problem": "—",
-   "evidence_now": "ids.rs PartyId, events.rs",
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "pas de client",
+   "evidence_now": "F11 ; invitations (16 au plus), chef de groupe ; test party_premade_queues_together",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Groupes de joueurs (party) » est appelé par un service ou une interface et testé de bout en bout",
-   "expected_evidence": "test d'intégration et route / commande qui l'appelle"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : pas de client",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-038",
    "registry_id": "B-022",
    "domain": "B",
-   "title": "Premades : ABSENT → suivant",
+   "title": "Premades : API_READY → suivant",
+   "state": "open",
    "types": [
-    "absent"
+    "other"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "core"
+   ],
+   "current_status": "API_READY",
+   "current_levels": "21200",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F11 ; groupe mis en file ensemble, équipe indivisible ; test party_premade_queues_together",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Premades » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-039",
    "registry_id": "B-023",
    "domain": "B",
-   "title": "Allocation des serveurs : PARTIAL → suivant",
+   "title": "Allocation des serveurs : API_READY → suivant",
+   "state": "open",
    "types": [
-    "partial"
+    "other"
    ],
    "priority": "P2",
    "complexity": "L",
    "repos": [
-    "infra"
+    "core",
+    "server",
+    "protocol"
    ],
-   "current_status": "PARTIAL",
-   "current_levels": "10100",
-   "problem": "aucun orchestrateur (docs/planned/orchestrator.md) ; SDK Agones non intégré",
-   "evidence_now": "Project-s-infra kubernetes/agones, helm (lint/template en CI)",
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "Agones non intégré ; pas de démarrage d'instances",
+   "evidence_now": "F11 ; ps-orchestrator (placement idempotent, compatibilité des versions), allocation dans la réponse au heartbeat ; tests outdated_server_is_never_allocated, lost_server_aborts_and_frees_players ; smoke test",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Allocation des serveurs » couvre toute l'exigence source, tests compris ; corriger : aucun orchestrateur (docs/planned/orchestrator.md) ; SDK Agones non intégré",
-   "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : Agones non intégré ; pas de démarrage d'instances",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-040",
    "registry_id": "B-024",
    "domain": "B",
-   "title": "Gestion des abandons : CODE_ONLY → suivant",
+   "title": "Gestion des abandons : API_READY → suivant",
+   "state": "open",
    "types": [
-    "badly_integrated"
+    "other"
    ],
    "priority": "P2",
    "complexity": "M",
    "repos": [
-    "protocol"
+    "core",
+    "server"
    ],
-   "current_status": "CODE_ONLY",
-   "current_levels": "10100",
+   "current_status": "API_READY",
+   "current_levels": "21200",
    "problem": "—",
-   "evidence_now": "results.rs abandoned ; sanctions.rs",
+   "evidence_now": "F11 ; abandon signalé par le serveur, délai de pénalité, perte adoucie pour les coéquipiers ; test abandon_cooldown_and_softened_loss",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Gestion des abandons » est appelé par un service ou une interface et testé de bout en bout",
-   "expected_evidence": "test d'intégration et route / commande qui l'appelle"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-041",
    "registry_id": "B-025",
    "domain": "B",
-   "title": "Annulation des matchs : CODE_ONLY → suivant",
+   "title": "Annulation des matchs : API_READY → suivant",
+   "state": "open",
    "types": [
-    "badly_integrated"
+    "other"
    ],
    "priority": "P2",
    "complexity": "M",
    "repos": [
-    "protocol"
+    "core"
    ],
-   "current_status": "CODE_ONLY",
-   "current_levels": "10100",
+   "current_status": "API_READY",
+   "current_levels": "21200",
    "problem": "—",
-   "evidence_now": "events.rs MatchmakingCancelled",
+   "evidence_now": "F11 ; refus ou ready check manqué : remise en file et pénalité ; serveur perdu : match interrompu ; tests ready_check_failure_requeues_and_penalizes, lost_server_aborts_and_frees_players",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Annulation des matchs » est appelé par un service ou une interface et testé de bout en bout",
-   "expected_evidence": "test d'intégration et route / commande qui l'appelle"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-042",
    "registry_id": "B-026",
    "domain": "B",
-   "title": "Validation des résultats : PARTIAL → suivant",
+   "title": "Validation des résultats : API_READY → suivant",
+   "state": "open",
    "types": [
-    "partial"
+    "other"
    ],
    "priority": "P1",
    "complexity": "M",
    "repos": [
-    "protocol",
-    "analytics"
+    "core",
+    "server",
+    "protocol"
    ],
-   "current_status": "PARTIAL",
-   "current_levels": "11100",
-   "problem": "pas de résultat officiel signé ni stocké",
-   "evidence_now": "results.rs ; analytics validate.rs",
+   "current_status": "API_READY",
+   "current_levels": "21200",
+   "problem": "résultat non signé par le serveur (secret partagé seulement)",
+   "evidence_now": "F11 ; résultat accepté seulement du serveur alloué, pour un match en cours, une seule fois ; test no_score_before_the_match_starts",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Validation des résultats » couvre toute l'exigence source, tests compris ; corriger : pas de résultat officiel signé ni stocké",
-   "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
+   "acceptance": "affiché dans le front et atteignable depuis la navigation ; corriger : résultat non signé par le serveur (secret partagé seulement)",
+   "expected_evidence": "commit, CI et vérification en production"
   },
   {
    "id": "BL-043",
    "registry_id": "B-027",
    "domain": "B",
-   "title": "Protection contre le boosting : ABSENT → suivant",
+   "title": "Protection contre le boosting : PARTIAL → suivant",
+   "state": "open",
    "types": [
-    "absent"
+    "partial"
    ],
    "priority": "P3",
    "complexity": "L",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "0 occurrence",
+   "repos": [
+    "core"
+   ],
+   "current_status": "PARTIAL",
+   "current_levels": "21100",
+   "problem": "ni revue automatique ni sanction",
+   "evidence_now": "F11 ; écart de niveau borné dans un groupe classé (matchmaking.rs), signal de rencontres répétées (state.rs)",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
-   "acceptance": "« Protection contre le boosting » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "« Protection contre le boosting » couvre toute l'exigence source, tests compris ; corriger : ni revue automatique ni sanction",
+   "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
   },
   {
    "id": "BL-044",
    "registry_id": "B-028",
    "domain": "B",
    "title": "Intégrité compétitive (anti-triche, sanctions) : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
    "priority": "P2",
    "complexity": "XL",
    "repos": [
+    "core",
     "server",
     "protocol"
    ],
    "current_status": "PARTIAL",
-   "current_levels": "10100",
+   "current_levels": "11200",
    "problem": "aucun anti-triche client (docs/planned/anticheat.md)",
-   "evidence_now": "autorité serveur ; ps-visibility ; sanctions.rs (types)",
+   "evidence_now": "autorité serveur ; ps-visibility ; F11 sanctions hiérarchisées et journal d'audit (tests ban_revokes_sessions_and_blocks_tickets, moderator_cannot_sanction_staff_or_lift_admin_sanctions)",
    "depends_on": [
     "X-P0-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F11"
    ],
    "acceptance": "« Intégrité compétitive (anti-triche, sanctions) » couvre toute l'exigence source, tests compris ; corriger : aucun anti-triche client (docs/planned/anticheat.md)",
    "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
@@ -1315,6 +1428,7 @@
    "registry_id": "B-031",
    "domain": "B",
    "title": "Liste de serveurs : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -1337,6 +1451,7 @@
    "registry_id": "C-002",
    "domain": "C",
    "title": "Navigation cohérente : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1361,6 +1476,7 @@
    "registry_id": "C-004",
    "domain": "C",
    "title": "Vidéos du véritable jeu : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -1385,6 +1501,7 @@
    "registry_id": "C-005",
    "domain": "C",
    "title": "Arsenal : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1411,6 +1528,7 @@
    "registry_id": "C-006",
    "domain": "C",
    "title": "Maps : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1437,6 +1555,7 @@
    "registry_id": "C-008",
    "domain": "C",
    "title": "Roadmap : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1461,6 +1580,7 @@
    "registry_id": "C-009",
    "domain": "C",
    "title": "Devlogs : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1485,6 +1605,7 @@
    "registry_id": "C-010",
    "domain": "C",
    "title": "Changelog : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1509,6 +1630,7 @@
    "registry_id": "C-011",
    "domain": "C",
    "title": "Téléchargement : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1534,6 +1656,7 @@
    "registry_id": "C-012",
    "domain": "C",
    "title": "Launcher : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -1556,6 +1679,7 @@
    "registry_id": "C-013",
    "domain": "C",
    "title": "Mises à jour automatiques du jeu : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -1580,6 +1704,7 @@
    "registry_id": "C-014",
    "domain": "C",
    "title": "Statut des serveurs : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -1604,6 +1729,7 @@
    "registry_id": "C-015",
    "domain": "C",
    "title": "Nombre de joueurs : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -1628,6 +1754,7 @@
    "registry_id": "C-016",
    "domain": "C",
    "title": "Onboarding : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -1653,6 +1780,7 @@
    "registry_id": "C-018",
    "domain": "C",
    "title": "Thèmes (clair/sombre) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -1677,6 +1805,7 @@
    "registry_id": "C-019",
    "domain": "C",
    "title": "Responsive : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1701,6 +1830,7 @@
    "registry_id": "C-020",
    "domain": "C",
    "title": "SEO technique (meta, canonical, hreflang) : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1726,6 +1856,7 @@
    "registry_id": "C-021",
    "domain": "C",
    "title": "Sitemap : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1751,6 +1882,7 @@
    "registry_id": "C-022",
    "domain": "C",
    "title": "Robots.txt : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1776,6 +1908,7 @@
    "registry_id": "C-023",
    "domain": "C",
    "title": "Données structurées : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1800,6 +1933,7 @@
    "registry_id": "C-024",
    "domain": "C",
    "title": "Open Graph : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -1824,6 +1958,7 @@
    "registry_id": "C-025",
    "domain": "C",
    "title": "Pages indexables : BLOCKED → suivant",
+   "state": "open",
    "types": [
     "blocked",
     "tests_missing"
@@ -1850,6 +1985,7 @@
    "registry_id": "C-026",
    "domain": "C",
    "title": "Partage des performances : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -1876,6 +2012,7 @@
    "registry_id": "C-027",
    "domain": "C",
    "title": "Analytics respectueux de la vie privée : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -1900,6 +2037,7 @@
    "registry_id": "C-028",
    "domain": "C",
    "title": "Suivi des conversions : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -1924,6 +2062,7 @@
    "registry_id": "C-029",
    "domain": "C",
    "title": "Intégrations communautaires : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -1948,6 +2087,7 @@
    "registry_id": "C-030",
    "domain": "C",
    "title": "Automatisation des contenus (release → site) : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -1973,6 +2113,7 @@
    "registry_id": "D-001",
    "domain": "D",
    "title": "Statistiques générales (K, D, A, ADR, KAST, HS %, K/D, survie, MVP) : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2000,6 +2141,7 @@
    "registry_id": "D-002",
    "domain": "D",
    "title": "Aim — précision (premier tir, tête, précision) : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2024,6 +2166,7 @@
    "registry_id": "D-003",
    "domain": "D",
    "title": "Acquisition (réaction, temps jusqu'aux dégâts) : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2051,6 +2194,7 @@
    "registry_id": "D-004",
    "domain": "D",
    "title": "Flick : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2079,6 +2223,7 @@
    "registry_id": "D-005",
    "domain": "D",
    "title": "Tracking : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2106,6 +2251,7 @@
    "registry_id": "D-006",
    "domain": "D",
    "title": "Crosshair Placement : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2130,6 +2276,7 @@
    "registry_id": "D-007",
    "domain": "D",
    "title": "Recoil : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2156,6 +2303,7 @@
    "registry_id": "D-008",
    "domain": "D",
    "title": "Movement : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2180,6 +2328,7 @@
    "registry_id": "D-009",
    "domain": "D",
    "title": "Positioning : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2206,6 +2355,7 @@
    "registry_id": "D-010",
    "domain": "D",
    "title": "Duel Efficiency : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -2234,6 +2384,7 @@
    "registry_id": "D-011",
    "domain": "D",
    "title": "Opening : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2258,6 +2409,7 @@
    "registry_id": "D-012",
    "domain": "D",
    "title": "Trading : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2284,6 +2436,7 @@
    "registry_id": "D-013",
    "domain": "D",
    "title": "Utility : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2308,6 +2461,7 @@
    "registry_id": "D-014",
    "domain": "D",
    "title": "Economy : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2332,6 +2486,7 @@
    "registry_id": "D-015",
    "domain": "D",
    "title": "Clutch : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -2359,6 +2514,7 @@
    "registry_id": "D-016",
    "domain": "D",
    "title": "Game Sense : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2385,6 +2541,7 @@
    "registry_id": "D-017",
    "domain": "D",
    "title": "Decision Making : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -2412,6 +2569,7 @@
    "registry_id": "D-018",
    "domain": "D",
    "title": "Awareness : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2438,6 +2596,7 @@
    "registry_id": "D-019",
    "domain": "D",
    "title": "Space Creation : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2464,6 +2623,7 @@
    "registry_id": "D-020",
    "domain": "D",
    "title": "Teamplay : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2491,6 +2651,7 @@
    "registry_id": "D-021",
    "domain": "D",
    "title": "Communication : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -2513,6 +2674,7 @@
    "registry_id": "D-022",
    "domain": "D",
    "title": "Objectives : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2539,6 +2701,7 @@
    "registry_id": "D-023",
    "domain": "D",
    "title": "Adaptability : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2565,6 +2728,7 @@
    "registry_id": "D-024",
    "domain": "D",
    "title": "Predictability : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2591,6 +2755,7 @@
    "registry_id": "D-025",
    "domain": "D",
    "title": "Consistency : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2615,6 +2780,7 @@
    "registry_id": "D-026",
    "domain": "D",
    "title": "Win Impact : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -2643,6 +2809,7 @@
    "registry_id": "D-027",
    "domain": "D",
    "title": "Technical Performance : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent",
     "tests_missing"
@@ -2668,6 +2835,7 @@
    "registry_id": "D-028",
    "domain": "D",
    "title": "Learning & Progression : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2694,6 +2862,7 @@
    "registry_id": "D-029",
    "domain": "D",
    "title": "Contexte des kills (distance, pénétration, fumée, flash) : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2718,6 +2887,7 @@
    "registry_id": "D-030",
    "domain": "D",
    "title": "Usage des armes : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2742,6 +2912,7 @@
    "registry_id": "D-031",
    "domain": "D",
    "title": "Couverture 300–500 métriques : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -2768,6 +2939,7 @@
    "registry_id": "E-001",
    "domain": "E",
    "title": "Metric Registry : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2793,6 +2965,7 @@
    "registry_id": "E-002",
    "domain": "E",
    "title": "Model Registry : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2820,6 +2993,7 @@
    "registry_id": "E-003",
    "domain": "E",
    "title": "Widget Registry : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2844,6 +3018,7 @@
    "registry_id": "E-004",
    "domain": "E",
    "title": "Feature Store : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2870,6 +3045,7 @@
    "registry_id": "E-005",
    "domain": "E",
    "title": "Data Quality Engine : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2895,6 +3071,7 @@
    "registry_id": "E-006",
    "domain": "E",
    "title": "Data Lineage : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2919,6 +3096,7 @@
    "registry_id": "E-007",
    "domain": "E",
    "title": "Visibility Engine (analytics) : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -2946,6 +3124,7 @@
    "registry_id": "E-008",
    "domain": "E",
    "title": "Reconstruction temporelle : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -2971,6 +3150,7 @@
    "registry_id": "E-009",
    "domain": "E",
    "title": "Interaction Detection Engine : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -2997,6 +3177,7 @@
    "registry_id": "E-010",
    "domain": "E",
    "title": "Aim Reconstruction : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -3023,6 +3204,7 @@
    "registry_id": "E-011",
    "domain": "E",
    "title": "Flick Detection : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3049,6 +3231,7 @@
    "registry_id": "E-012",
    "domain": "E",
    "title": "Tracking (algorithme) : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3075,6 +3258,7 @@
    "registry_id": "E-013",
    "domain": "E",
    "title": "Recoil Reconstruction : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -3101,6 +3285,7 @@
    "registry_id": "E-014",
    "domain": "E",
    "title": "Movement Analytics : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -3125,6 +3310,7 @@
    "registry_id": "E-015",
    "domain": "E",
    "title": "Positioning Intelligence : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -3147,6 +3333,7 @@
    "registry_id": "E-016",
    "domain": "E",
    "title": "Duel Detection : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -3173,6 +3360,7 @@
    "registry_id": "E-017",
    "domain": "E",
    "title": "Trading Intelligence : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3199,6 +3387,7 @@
    "registry_id": "E-018",
    "domain": "E",
    "title": "Space Creation (algorithme) : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3225,6 +3414,7 @@
    "registry_id": "E-019",
    "domain": "E",
    "title": "Utility Intelligence : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -3249,6 +3439,7 @@
    "registry_id": "E-020",
    "domain": "E",
    "title": "Economy Intelligence : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -3273,6 +3464,7 @@
    "registry_id": "E-021",
    "domain": "E",
    "title": "Information State Engine : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3299,6 +3491,7 @@
    "registry_id": "E-022",
    "domain": "E",
    "title": "Decision Intelligence : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -3326,6 +3519,7 @@
    "registry_id": "E-023",
    "domain": "E",
    "title": "Counterfactual Analysis : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3352,6 +3546,7 @@
    "registry_id": "E-024",
    "domain": "E",
    "title": "Death Cause Analysis : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3379,6 +3574,7 @@
    "registry_id": "E-025",
    "domain": "E",
    "title": "Adaptability Engine : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3405,6 +3601,7 @@
    "registry_id": "E-026",
    "domain": "E",
    "title": "Teamplay Intelligence : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3431,6 +3628,7 @@
    "registry_id": "E-027",
    "domain": "E",
    "title": "Learning Engine : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -3457,6 +3655,7 @@
    "registry_id": "E-028",
    "domain": "E",
    "title": "Technical Performance Engine : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -3479,6 +3678,7 @@
    "registry_id": "E-029",
    "domain": "E",
    "title": "Query Planner : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -3503,6 +3703,7 @@
    "registry_id": "E-030",
    "domain": "E",
    "title": "Normalisation contextuelle : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3529,6 +3730,7 @@
    "registry_id": "E-031",
    "domain": "E",
    "title": "Intervalles d'incertitude : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -3554,6 +3756,7 @@
    "registry_id": "E-032",
    "domain": "E",
    "title": "Calibration : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -3581,6 +3784,7 @@
    "registry_id": "E-033",
    "domain": "E",
    "title": "Reprocessing historique : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -3607,6 +3811,7 @@
    "registry_id": "E-034",
    "domain": "E",
    "title": "Gestion du cold start : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3634,6 +3839,7 @@
    "registry_id": "E-035",
    "domain": "E",
    "title": "Détection des dérives : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3660,6 +3866,7 @@
    "registry_id": "E-036",
    "domain": "E",
    "title": "Protection contre le farming : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3686,6 +3893,7 @@
    "registry_id": "F-001",
    "domain": "F",
    "title": "S-Rating : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3714,6 +3922,7 @@
    "registry_id": "F-002",
    "domain": "F",
    "title": "S-Aim : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3741,6 +3950,7 @@
    "registry_id": "F-003",
    "domain": "F",
    "title": "S-Movement : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3768,6 +3978,7 @@
    "registry_id": "F-004",
    "domain": "F",
    "title": "S-Position : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3795,6 +4006,7 @@
    "registry_id": "F-005",
    "domain": "F",
    "title": "S-Impact : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3822,6 +4034,7 @@
    "registry_id": "F-006",
    "domain": "F",
    "title": "S-Decision : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3849,6 +4062,7 @@
    "registry_id": "F-007",
    "domain": "F",
    "title": "S-Space : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3876,6 +4090,7 @@
    "registry_id": "F-008",
    "domain": "F",
    "title": "S-Team : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3903,6 +4118,7 @@
    "registry_id": "F-009",
    "domain": "F",
    "title": "S-Awareness : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3930,6 +4146,7 @@
    "registry_id": "F-010",
    "domain": "F",
    "title": "S-Utility : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3957,6 +4174,7 @@
    "registry_id": "F-011",
    "domain": "F",
    "title": "S-Economy : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -3984,6 +4202,7 @@
    "registry_id": "F-012",
    "domain": "F",
    "title": "S-Adapt : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -4011,6 +4230,7 @@
    "registry_id": "F-013",
    "domain": "F",
    "title": "S-Consistency : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -4037,6 +4257,7 @@
    "registry_id": "F-014",
    "domain": "F",
    "title": "S-Growth : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -4063,6 +4284,7 @@
    "registry_id": "F-015",
    "domain": "F",
    "title": "Expected Duel — xD : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -4089,6 +4311,7 @@
    "registry_id": "F-016",
    "domain": "F",
    "title": "Expected Round — xR : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -4116,6 +4339,7 @@
    "registry_id": "F-017",
    "domain": "F",
    "title": "Expected Clutch — xC : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -4142,6 +4366,7 @@
    "registry_id": "F-018",
    "domain": "F",
    "title": "Win Probability Added — WPA : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -4169,6 +4394,7 @@
    "registry_id": "F-019",
    "domain": "F",
    "title": "Duel Above Expected — DAE : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -4195,6 +4421,7 @@
    "registry_id": "F-020",
    "domain": "F",
    "title": "Teammate Interference Score — TIS : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -4222,6 +4449,7 @@
    "registry_id": "F-021",
    "domain": "F",
    "title": "Decision Regret — DR : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -4249,6 +4477,7 @@
    "registry_id": "F-022",
    "domain": "F",
    "title": "Death Cause Analysis — DCA : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -4276,6 +4505,7 @@
    "registry_id": "G-001",
    "domain": "G",
    "title": "Profils publics : FRONTEND_READY → suivant",
+   "state": "open",
    "types": [
     "not_deployed_with_data"
    ],
@@ -4302,6 +4532,7 @@
    "registry_id": "G-002",
    "domain": "G",
    "title": "Profils privés (espace joueur) : FRONTEND_READY → suivant",
+   "state": "open",
    "types": [
     "not_deployed_with_data"
    ],
@@ -4328,6 +4559,7 @@
    "registry_id": "G-003",
    "domain": "G",
    "title": "Historique des matchs : FRONTEND_READY → suivant",
+   "state": "open",
    "types": [
     "not_deployed_with_data"
    ],
@@ -4353,6 +4585,7 @@
    "registry_id": "G-004",
    "domain": "G",
    "title": "Comparaison des joueurs : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4380,6 +4613,7 @@
    "registry_id": "G-005",
    "domain": "G",
    "title": "Radar de compétences : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4407,6 +4641,7 @@
    "registry_id": "G-006",
    "domain": "G",
    "title": "Progression : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4434,6 +4669,7 @@
    "registry_id": "G-007",
    "domain": "G",
    "title": "Records : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4461,6 +4697,7 @@
    "registry_id": "G-008",
    "domain": "G",
    "title": "Scoreboards personnalisables : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -4486,6 +4723,7 @@
    "registry_id": "G-009",
    "domain": "G",
    "title": "Statistiques par round : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4512,6 +4750,7 @@
    "registry_id": "G-010",
    "domain": "G",
    "title": "Timeline : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4540,6 +4779,7 @@
    "registry_id": "G-011",
    "domain": "G",
    "title": "Heatmaps : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -4568,6 +4808,7 @@
    "registry_id": "G-012",
    "domain": "G",
    "title": "Matrice des duels : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4596,6 +4837,7 @@
    "registry_id": "G-013",
    "domain": "G",
    "title": "Probabilité de victoire : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -4624,6 +4866,7 @@
    "registry_id": "G-014",
    "domain": "G",
    "title": "Analyses détaillées : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4650,6 +4893,7 @@
    "registry_id": "G-015",
    "domain": "G",
    "title": "Diagnostics (coach) : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4676,6 +4920,7 @@
    "registry_id": "G-016",
    "domain": "G",
    "title": "Highlights : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4702,6 +4947,7 @@
    "registry_id": "G-017",
    "domain": "G",
    "title": "Liens vers les événements sources : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -4727,6 +4973,7 @@
    "registry_id": "G-018",
    "domain": "G",
    "title": "Page de match publique (vitrine) : FRONTEND_READY → suivant",
+   "state": "open",
    "types": [
     "not_deployed_with_data"
    ],
@@ -4752,6 +4999,7 @@
    "registry_id": "H-001",
    "domain": "H",
    "title": "Enregistrement automatique : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -4776,6 +5024,7 @@
    "registry_id": "H-002",
    "domain": "H",
    "title": "Format natif versionné (.psrp) : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -4798,6 +5047,7 @@
    "registry_id": "H-003",
    "domain": "H",
    "title": "Snapshots (état) : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -4819,6 +5069,7 @@
    "registry_id": "H-004",
    "domain": "H",
    "title": "Keyframes : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -4840,6 +5091,7 @@
    "registry_id": "H-006",
    "domain": "H",
    "title": "Compression : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -4861,6 +5113,7 @@
    "registry_id": "H-007",
    "domain": "H",
    "title": "Index temporels : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -4880,6 +5133,7 @@
    "registry_id": "H-008",
    "domain": "H",
    "title": "Replay 2D : FRONTEND_READY → suivant",
+   "state": "open",
    "types": [
     "not_deployed_with_data"
    ],
@@ -4904,6 +5158,7 @@
    "registry_id": "H-009",
    "domain": "H",
    "title": "Replay 3D texturé : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -4925,6 +5180,7 @@
    "registry_id": "H-010",
    "domain": "H",
    "title": "Vue première personne : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -4944,6 +5200,7 @@
    "registry_id": "H-011",
    "domain": "H",
    "title": "Vue troisième personne : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -4966,6 +5223,7 @@
    "registry_id": "H-012",
    "domain": "H",
    "title": "Caméra libre : FRONTEND_READY → suivant",
+   "state": "open",
    "types": [
     "not_deployed_with_data"
    ],
@@ -4987,6 +5245,7 @@
    "registry_id": "H-013",
    "domain": "H",
    "title": "Vue aérienne : FRONTEND_READY → suivant",
+   "state": "open",
    "types": [
     "not_deployed_with_data"
    ],
@@ -5008,6 +5267,7 @@
    "registry_id": "H-014",
    "domain": "H",
    "title": "Suivi des joueurs : FRONTEND_READY → suivant",
+   "state": "open",
    "types": [
     "not_deployed_with_data"
    ],
@@ -5029,6 +5289,7 @@
    "registry_id": "H-015",
    "domain": "H",
    "title": "Suivi des équipements : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -5051,6 +5312,7 @@
    "registry_id": "H-016",
    "domain": "H",
    "title": "Trajectoires : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -5073,6 +5335,7 @@
    "registry_id": "H-017",
    "domain": "H",
    "title": "Impacts : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5092,6 +5355,7 @@
    "registry_id": "H-018",
    "domain": "H",
    "title": "Hitboxes (replay) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5111,6 +5375,7 @@
    "registry_id": "H-019",
    "domain": "H",
    "title": "Dégâts (replay) : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -5133,6 +5398,7 @@
    "registry_id": "H-020",
    "domain": "H",
    "title": "Cônes de vision : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -5155,6 +5421,7 @@
    "registry_id": "H-021",
    "domain": "H",
    "title": "Timeline commune 2D/3D : FRONTEND_READY → suivant",
+   "state": "open",
    "types": [
     "not_deployed_with_data"
    ],
@@ -5176,6 +5443,7 @@
    "registry_id": "H-022",
    "domain": "H",
    "title": "Sélection des rounds : FRONTEND_READY → suivant",
+   "state": "open",
    "types": [
     "not_deployed_with_data"
    ],
@@ -5197,6 +5465,7 @@
    "registry_id": "H-023",
    "domain": "H",
    "title": "Sélection des événements : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -5219,6 +5488,7 @@
    "registry_id": "H-024",
    "domain": "H",
    "title": "Annotations : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5238,6 +5508,7 @@
    "registry_id": "H-025",
    "domain": "H",
    "title": "Notes (replay) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5257,6 +5528,7 @@
    "registry_id": "H-026",
    "domain": "H",
    "title": "Marqueurs : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5276,6 +5548,7 @@
    "registry_id": "H-027",
    "domain": "H",
    "title": "Favoris (replay) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5295,6 +5568,7 @@
    "registry_id": "H-028",
    "domain": "H",
    "title": "Collections (replay) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5314,6 +5588,7 @@
    "registry_id": "H-029",
    "domain": "H",
    "title": "Playlists : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5333,6 +5608,7 @@
    "registry_id": "H-030",
    "domain": "H",
    "title": "Clips : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5352,6 +5628,7 @@
    "registry_id": "H-031",
    "domain": "H",
    "title": "Highlights automatiques : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -5373,6 +5650,7 @@
    "registry_id": "H-032",
    "domain": "H",
    "title": "Export vidéo : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5392,6 +5670,7 @@
    "registry_id": "H-033",
    "domain": "H",
    "title": "Partage (replay) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5411,6 +5690,7 @@
    "registry_id": "H-034",
    "domain": "H",
    "title": "Rétention : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5432,6 +5712,7 @@
    "registry_id": "H-035",
    "domain": "H",
    "title": "Lecteur de replay dans le client : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5453,6 +5734,7 @@
    "registry_id": "I-001",
    "domain": "I",
    "title": "Reprise d'une situation réelle : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -5478,6 +5760,7 @@
    "registry_id": "I-002",
    "domain": "I",
    "title": "Restauration d'un état jouable : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -5503,6 +5786,7 @@
    "registry_id": "I-003",
    "domain": "I",
    "title": "Checkpoints : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -5527,6 +5811,7 @@
    "registry_id": "I-004",
    "domain": "I",
    "title": "Branching Replay Engine : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -5551,6 +5836,7 @@
    "registry_id": "I-005",
    "domain": "I",
    "title": "Ghost Replay : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5573,6 +5859,7 @@
    "registry_id": "I-006",
    "domain": "I",
    "title": "Reactive Bots : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5595,6 +5882,7 @@
    "registry_id": "I-007",
    "domain": "I",
    "title": "Behaviour Simulation : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5617,6 +5905,7 @@
    "registry_id": "I-008",
    "domain": "I",
    "title": "Scenario Variations : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5639,6 +5928,7 @@
    "registry_id": "I-009",
    "domain": "I",
    "title": "Comparaison des alternatives : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -5664,6 +5954,7 @@
    "registry_id": "I-010",
    "domain": "I",
    "title": "Lancement depuis le site : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5686,6 +5977,7 @@
    "registry_id": "I-011",
    "domain": "I",
    "title": "Lancement depuis le jeu : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5710,6 +6002,7 @@
    "registry_id": "I-012",
    "domain": "I",
    "title": "Transformation en exercice : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5732,6 +6025,7 @@
    "registry_id": "I-013",
    "domain": "I",
    "title": "Isolation des statistiques compétitives : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -5758,6 +6052,7 @@
    "registry_id": "J-001",
    "domain": "J",
    "title": "Rapports post-match : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -5783,6 +6078,7 @@
    "registry_id": "J-002",
    "domain": "J",
    "title": "Forces et faiblesses : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -5808,6 +6104,7 @@
    "registry_id": "J-003",
    "domain": "J",
    "title": "Erreurs récurrentes : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5830,6 +6127,7 @@
    "registry_id": "J-004",
    "domain": "J",
    "title": "Causes des morts : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5852,6 +6150,7 @@
    "registry_id": "J-005",
    "domain": "J",
    "title": "Analyse des décisions : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5874,6 +6173,7 @@
    "registry_id": "J-006",
    "domain": "J",
    "title": "Recommandations contextualisées : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -5898,6 +6198,7 @@
    "registry_id": "J-007",
    "domain": "J",
    "title": "Replays associés : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -5923,6 +6224,7 @@
    "registry_id": "J-008",
    "domain": "J",
    "title": "Rapports périodiques : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5945,6 +6247,7 @@
    "registry_id": "J-009",
    "domain": "J",
    "title": "Objectifs : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -5969,6 +6272,7 @@
    "registry_id": "J-010",
    "domain": "J",
    "title": "Programmes d'entraînement : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -5991,6 +6295,7 @@
    "registry_id": "J-011",
    "domain": "J",
    "title": "Détection des régressions : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6013,6 +6318,7 @@
    "registry_id": "J-012",
    "domain": "J",
    "title": "Assistant analytique personnel : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6035,6 +6341,7 @@
    "registry_id": "J-013",
    "domain": "J",
    "title": "Interrogation des statistiques en langage naturel : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6057,6 +6364,7 @@
    "registry_id": "J-014",
    "domain": "J",
    "title": "Génération de dashboards personnalisés : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -6081,6 +6389,7 @@
    "registry_id": "K-001",
    "domain": "K",
    "title": "Aim Trainer web : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6100,6 +6409,7 @@
    "registry_id": "K-002",
    "domain": "K",
    "title": "Aim Trainer natif : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -6122,6 +6432,7 @@
    "registry_id": "K-003",
    "domain": "K",
    "title": "Flick Trainer : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6141,6 +6452,7 @@
    "registry_id": "K-004",
    "domain": "K",
    "title": "Tracking Trainer : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6160,6 +6472,7 @@
    "registry_id": "K-005",
    "domain": "K",
    "title": "Recoil Simulator : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -6181,6 +6494,7 @@
    "registry_id": "K-006",
    "domain": "K",
    "title": "Movement Trainer : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6200,6 +6514,7 @@
    "registry_id": "K-007",
    "domain": "K",
    "title": "Counter-strafe Trainer : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6219,6 +6534,7 @@
    "registry_id": "K-008",
    "domain": "K",
    "title": "Crosshair Generator : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6238,6 +6554,7 @@
    "registry_id": "K-009",
    "domain": "K",
    "title": "Map Explorer 2D : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -6259,6 +6576,7 @@
    "registry_id": "K-010",
    "domain": "K",
    "title": "Map Explorer 3D : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6278,6 +6596,7 @@
    "registry_id": "K-011",
    "domain": "K",
    "title": "Scenario Generator : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6297,6 +6616,7 @@
    "registry_id": "K-012",
    "domain": "K",
    "title": "Entraînements générés depuis les erreurs : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -6318,6 +6638,7 @@
    "registry_id": "K-013",
    "domain": "K",
    "title": "Difficulté adaptative : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6337,6 +6658,7 @@
    "registry_id": "K-014",
    "domain": "K",
    "title": "Répétition espacée : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6356,6 +6678,7 @@
    "registry_id": "K-015",
    "domain": "K",
    "title": "Classements (Academy) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6375,6 +6698,7 @@
    "registry_id": "K-016",
    "domain": "K",
    "title": "Records (Academy) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6394,6 +6718,7 @@
    "registry_id": "K-017",
    "domain": "K",
    "title": "Mesure du transfert vers les matchs réels : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -6415,6 +6740,7 @@
    "registry_id": "L-001",
    "domain": "L",
    "title": "Comparaison des sensibilités : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6438,6 +6764,7 @@
    "registry_id": "L-002",
    "domain": "L",
    "title": "Comparaison des crosshairs : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6461,6 +6788,7 @@
    "registry_id": "L-003",
    "domain": "L",
    "title": "Comparaison des résolutions : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6484,6 +6812,7 @@
    "registry_id": "L-004",
    "domain": "L",
    "title": "Comparaison des configurations : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6507,6 +6836,7 @@
    "registry_id": "L-005",
    "domain": "L",
    "title": "Comparaison des routines : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6530,6 +6860,7 @@
    "registry_id": "L-006",
    "domain": "L",
    "title": "Expériences A/B : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -6555,6 +6886,7 @@
    "registry_id": "L-007",
    "domain": "L",
    "title": "Tests croisés (ABBA) : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -6580,6 +6912,7 @@
    "registry_id": "L-008",
    "domain": "L",
    "title": "Randomisation : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -6605,6 +6938,7 @@
    "registry_id": "L-009",
    "domain": "L",
    "title": "Historique des expériences : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6628,6 +6962,7 @@
    "registry_id": "L-010",
    "domain": "L",
    "title": "Mesure de progression (Lab) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6651,6 +6986,7 @@
    "registry_id": "L-011",
    "domain": "L",
    "title": "Incertitude (Lab) : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -6676,6 +7012,7 @@
    "registry_id": "L-012",
    "domain": "L",
    "title": "Comparaison avant/après : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -6702,6 +7039,7 @@
    "registry_id": "M-001",
    "domain": "M",
    "title": "Signature comportementale : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -6727,6 +7065,7 @@
    "registry_id": "M-002",
    "domain": "M",
    "title": "Styles de jeu : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -6751,6 +7090,7 @@
    "registry_id": "M-003",
    "domain": "M",
    "title": "Profils mixtes : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6773,6 +7113,7 @@
    "registry_id": "M-004",
    "domain": "M",
    "title": "Clustering : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6795,6 +7136,7 @@
    "registry_id": "M-005",
    "domain": "M",
    "title": "Compatibilité entre joueurs : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -6819,6 +7161,7 @@
    "registry_id": "M-006",
    "domain": "M",
    "title": "Synergie : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6841,6 +7184,7 @@
    "registry_id": "M-007",
    "domain": "M",
    "title": "Détection dynamique des rôles : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -6866,6 +7210,7 @@
    "registry_id": "M-008",
    "domain": "M",
    "title": "Détection par action, round et match : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -6890,6 +7235,7 @@
    "registry_id": "M-009",
    "domain": "M",
    "title": "Comparaison contextualisée par rôle : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6912,6 +7258,7 @@
    "registry_id": "M-010",
    "domain": "M",
    "title": "Arbre de compétences (moteur) : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -6936,6 +7283,7 @@
    "registry_id": "M-011",
    "domain": "M",
    "title": "Compétences mécaniques : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6958,6 +7306,7 @@
    "registry_id": "M-012",
    "domain": "M",
    "title": "Compétences tactiques : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -6980,6 +7329,7 @@
    "registry_id": "M-013",
    "domain": "M",
    "title": "Compétences collectives : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -7002,6 +7352,7 @@
    "registry_id": "M-014",
    "domain": "M",
    "title": "Progression réelle : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -7025,6 +7376,7 @@
    "registry_id": "M-015",
    "domain": "M",
    "title": "Exercices associés : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -7049,6 +7401,7 @@
    "registry_id": "M-016",
    "domain": "M",
    "title": "Replays associés (skill tree) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -7071,6 +7424,7 @@
    "registry_id": "M-017",
    "domain": "M",
    "title": "Niveaux de maîtrise : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -7096,6 +7450,7 @@
    "registry_id": "M-018",
    "domain": "M",
    "title": "Niveaux de confiance : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -7120,6 +7475,7 @@
    "registry_id": "N-001",
    "domain": "N",
    "title": "Pages multiples : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7146,6 +7502,7 @@
    "registry_id": "N-002",
    "domain": "N",
    "title": "Création de pages : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7171,6 +7528,7 @@
    "registry_id": "N-003",
    "domain": "N",
    "title": "Suppression de pages : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7196,6 +7554,7 @@
    "registry_id": "N-004",
    "domain": "N",
    "title": "Duplication de pages : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7221,6 +7580,7 @@
    "registry_id": "N-005",
    "domain": "N",
    "title": "Réorganisation des pages : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7246,6 +7606,7 @@
    "registry_id": "N-006",
    "domain": "N",
    "title": "Drag and drop des widgets : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7271,6 +7632,7 @@
    "registry_id": "N-007",
    "domain": "N",
    "title": "Redimensionnement : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7296,6 +7658,7 @@
    "registry_id": "N-008",
    "domain": "N",
    "title": "Sections : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -7321,6 +7684,7 @@
    "registry_id": "N-009",
    "domain": "N",
    "title": "Colonnes : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -7346,6 +7710,7 @@
    "registry_id": "N-010",
    "domain": "N",
    "title": "Onglets : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -7371,6 +7736,7 @@
    "registry_id": "N-011",
    "domain": "N",
    "title": "Groupes : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -7396,6 +7762,7 @@
    "registry_id": "N-012",
    "domain": "N",
    "title": "Grille responsive : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7421,6 +7788,7 @@
    "registry_id": "N-013",
    "domain": "N",
    "title": "Mode édition : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7446,6 +7814,7 @@
    "registry_id": "N-014",
    "domain": "N",
    "title": "Mode consultation : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7471,6 +7840,7 @@
    "registry_id": "N-015",
    "domain": "N",
    "title": "Historique (annuler / rétablir) : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7496,6 +7866,7 @@
    "registry_id": "N-016",
    "domain": "N",
    "title": "Restauration (révisions) : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7521,6 +7892,7 @@
    "registry_id": "N-017",
    "domain": "N",
    "title": "Sauvegarde automatique : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7546,6 +7918,7 @@
    "registry_id": "N-018",
    "domain": "N",
    "title": "Widgets génériques : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7571,6 +7944,7 @@
    "registry_id": "N-019",
    "domain": "N",
    "title": "Bibliothèque de widgets : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7596,6 +7970,7 @@
    "registry_id": "N-020",
    "domain": "N",
    "title": "Recherche de widgets : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7621,6 +7996,7 @@
    "registry_id": "N-021",
    "domain": "N",
    "title": "Configuration des métriques : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7646,6 +8022,7 @@
    "registry_id": "N-022",
    "domain": "N",
    "title": "Configuration des graphiques : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -7671,6 +8048,7 @@
    "registry_id": "N-023",
    "domain": "N",
    "title": "Filtres globaux : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7696,6 +8074,7 @@
    "registry_id": "N-024",
    "domain": "N",
    "title": "Filtres locaux : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7721,6 +8100,7 @@
    "registry_id": "N-025",
    "domain": "N",
    "title": "Comparaisons : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7746,6 +8126,7 @@
    "registry_id": "N-026",
    "domain": "N",
    "title": "Objectifs : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7771,6 +8152,7 @@
    "registry_id": "N-027",
    "domain": "N",
    "title": "Notes : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7796,6 +8178,7 @@
    "registry_id": "N-028",
    "domain": "N",
    "title": "Favoris : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -7819,6 +8202,7 @@
    "registry_id": "N-029",
    "domain": "N",
    "title": "Métriques personnalisées : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -7842,6 +8226,7 @@
    "registry_id": "N-030",
    "domain": "N",
    "title": "Explorateur statistique : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -7867,6 +8252,7 @@
    "registry_id": "N-031",
    "domain": "N",
    "title": "Requêtes sauvegardées : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -7893,6 +8279,7 @@
    "registry_id": "N-032",
    "domain": "N",
    "title": "Drill-down : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -7916,6 +8303,7 @@
    "registry_id": "N-033",
    "domain": "N",
    "title": "Import : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7941,6 +8329,7 @@
    "registry_id": "N-034",
    "domain": "N",
    "title": "Export : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -7966,6 +8355,7 @@
    "registry_id": "N-035",
    "domain": "N",
    "title": "Partage : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -7989,6 +8379,7 @@
    "registry_id": "N-036",
    "domain": "N",
    "title": "Galerie communautaire : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -8012,6 +8403,7 @@
    "registry_id": "N-037",
    "domain": "N",
    "title": "Confidentialité : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8037,6 +8429,7 @@
    "registry_id": "N-038",
    "domain": "N",
    "title": "Profil Essential : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8062,6 +8455,7 @@
    "registry_id": "N-039",
    "domain": "N",
    "title": "Profil Competitive : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8087,6 +8481,7 @@
    "registry_id": "N-040",
    "domain": "N",
    "title": "Profil Aim Specialist : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8112,6 +8507,7 @@
    "registry_id": "N-041",
    "domain": "N",
    "title": "Profil Tactical Player : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8137,6 +8533,7 @@
    "registry_id": "N-042",
    "domain": "N",
    "title": "Profil Entry Player : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8162,6 +8559,7 @@
    "registry_id": "N-043",
    "domain": "N",
    "title": "Profil Support Player : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8187,6 +8585,7 @@
    "registry_id": "N-044",
    "domain": "N",
    "title": "Profil Sniper : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8212,6 +8611,7 @@
    "registry_id": "N-045",
    "domain": "N",
    "title": "Profil IGL : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8237,6 +8637,7 @@
    "registry_id": "N-046",
    "domain": "N",
    "title": "Profil Coach : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8262,6 +8663,7 @@
    "registry_id": "N-047",
    "domain": "N",
    "title": "Profil Analyst : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8287,6 +8689,7 @@
    "registry_id": "N-048",
    "domain": "N",
    "title": "Profil Improvement : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8312,6 +8715,7 @@
    "registry_id": "N-049",
    "domain": "N",
    "title": "Profil Technical : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8337,6 +8741,7 @@
    "registry_id": "N-050",
    "domain": "N",
    "title": "Profil Content Creator : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8362,6 +8767,7 @@
    "registry_id": "N-051",
    "domain": "N",
    "title": "Profil Minimalist : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8387,6 +8793,7 @@
    "registry_id": "N-052",
    "domain": "N",
    "title": "Profil Ultimate : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8412,6 +8819,7 @@
    "registry_id": "N-053",
    "domain": "N",
    "title": "Profil Blank Canvas : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8437,6 +8845,7 @@
    "registry_id": "N-054",
    "domain": "N",
    "title": "Profil Utility Specialist : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8464,6 +8873,7 @@
    "registry_id": "O-001",
    "domain": "O",
    "title": "Statistiques globales : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8494,6 +8904,7 @@
    "registry_id": "O-002",
    "domain": "O",
    "title": "Statistiques des armes : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8523,6 +8934,7 @@
    "registry_id": "O-003",
    "domain": "O",
    "title": "Statistiques des maps : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8552,6 +8964,7 @@
    "registry_id": "O-004",
    "domain": "O",
    "title": "Statistiques des équipements : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8581,6 +8994,7 @@
    "registry_id": "O-005",
    "domain": "O",
    "title": "Statistiques des positions : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -8610,6 +9024,7 @@
    "registry_id": "O-006",
    "domain": "O",
    "title": "Statistiques des stratégies : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -8634,6 +9049,7 @@
    "registry_id": "O-007",
    "domain": "O",
    "title": "Statistiques par rang : BLOCKED → suivant",
+   "state": "open",
    "types": [
     "blocked"
    ],
@@ -8658,6 +9074,7 @@
    "registry_id": "O-008",
    "domain": "O",
    "title": "Statistiques par rôle : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8687,6 +9104,7 @@
    "registry_id": "O-009",
    "domain": "O",
    "title": "Statistiques par côté : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8716,6 +9134,7 @@
    "registry_id": "O-010",
    "domain": "O",
    "title": "Tendances : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8745,6 +9164,7 @@
    "registry_id": "O-011",
    "domain": "O",
    "title": "Comparaisons entre patchs : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8774,6 +9194,7 @@
    "registry_id": "O-012",
    "domain": "O",
    "title": "Comparaisons entre saisons : BLOCKED → suivant",
+   "state": "open",
    "types": [
     "blocked"
    ],
@@ -8798,6 +9219,7 @@
    "registry_id": "O-013",
    "domain": "O",
    "title": "Classements (meta) : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -8827,6 +9249,7 @@
    "registry_id": "O-014",
    "domain": "O",
    "title": "Heatmaps communautaires : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8856,6 +9279,7 @@
    "registry_id": "O-015",
    "domain": "O",
    "title": "Explorateur statistique avancé : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8885,6 +9309,7 @@
    "registry_id": "O-016",
    "domain": "O",
    "title": "Dashboard d'équilibrage pour les développeurs : EXPERIMENTAL → suivant",
+   "state": "open",
    "types": [
     "algorithm_calibration"
    ],
@@ -8914,6 +9339,7 @@
    "registry_id": "P-001",
    "domain": "P",
    "title": "Simulateur manuel : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -8940,6 +9366,7 @@
    "registry_id": "P-004",
    "domain": "P",
    "title": "Sélection depuis une map 3D : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -8962,6 +9389,7 @@
    "registry_id": "P-009",
    "domain": "P",
    "title": "Configuration du mouvement : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -8986,6 +9414,7 @@
    "registry_id": "P-010",
    "domain": "P",
    "title": "Configuration du timing : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9010,6 +9439,7 @@
    "registry_id": "P-012",
    "domain": "P",
    "title": "Collisions (lineups) : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -9034,6 +9464,7 @@
    "registry_id": "P-018",
    "domain": "P",
    "title": "Parité physique avec le moteur natif : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9059,6 +9490,7 @@
    "registry_id": "P-019",
    "domain": "P",
    "title": "Recherche automatique : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -9083,6 +9515,7 @@
    "registry_id": "P-021",
    "domain": "P",
    "title": "Recherche depuis une zone : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -9107,6 +9540,7 @@
    "registry_id": "P-022",
    "domain": "P",
    "title": "Recherche inverse : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9129,6 +9563,7 @@
    "registry_id": "P-023",
    "domain": "P",
    "title": "Recherche depuis un replay : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9151,6 +9586,7 @@
    "registry_id": "P-024",
    "domain": "P",
    "title": "Recherche multicritère : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9175,6 +9611,7 @@
    "registry_id": "P-026",
    "domain": "P",
    "title": "Raffinement : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9199,6 +9636,7 @@
    "registry_id": "P-027",
    "domain": "P",
    "title": "Optimisation : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9223,6 +9661,7 @@
    "registry_id": "P-028",
    "domain": "P",
    "title": "Validation native : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9247,6 +9686,7 @@
    "registry_id": "P-029",
    "domain": "P",
    "title": "Comparaison des solutions : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9271,6 +9711,7 @@
    "registry_id": "P-030",
    "domain": "P",
    "title": "Progression de recherche : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9296,6 +9737,7 @@
    "registry_id": "P-031",
    "domain": "P",
    "title": "Annulation : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9321,6 +9763,7 @@
    "registry_id": "P-032",
    "domain": "P",
    "title": "Cache : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9343,6 +9786,7 @@
    "registry_id": "P-033",
    "domain": "P",
    "title": "Budgets de calcul : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9367,6 +9811,7 @@
    "registry_id": "Q-001",
    "domain": "Q",
    "title": "Position Anchor Engine : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9391,6 +9836,7 @@
    "registry_id": "Q-002",
    "domain": "Q",
    "title": "Crosshair Anchor Engine : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9415,6 +9861,7 @@
    "registry_id": "Q-003",
    "domain": "Q",
    "title": "Détection des coins de murs : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9439,6 +9886,7 @@
    "registry_id": "Q-004",
    "domain": "Q",
    "title": "Intersections : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9463,6 +9911,7 @@
    "registry_id": "Q-005",
    "domain": "Q",
    "title": "Bordures : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9487,6 +9936,7 @@
    "registry_id": "Q-006",
    "domain": "Q",
    "title": "Renfoncements : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9511,6 +9961,7 @@
    "registry_id": "Q-007",
    "domain": "Q",
    "title": "Piliers : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9533,6 +9984,7 @@
    "registry_id": "Q-008",
    "domain": "Q",
    "title": "Caisses : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9555,6 +10007,7 @@
    "registry_id": "Q-009",
    "domain": "Q",
    "title": "Changements de textures : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9577,6 +10030,7 @@
    "registry_id": "Q-010",
    "domain": "Q",
    "title": "Transitions de matériaux : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9599,6 +10053,7 @@
    "registry_id": "Q-011",
    "domain": "Q",
    "title": "Décals statiques : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9621,6 +10076,7 @@
    "registry_id": "Q-012",
    "domain": "Q",
    "title": "Repères architecturaux : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9645,6 +10101,7 @@
    "registry_id": "Q-013",
    "domain": "Q",
    "title": "Positions de blocage naturelles : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9669,6 +10126,7 @@
    "registry_id": "Q-014",
    "domain": "Q",
    "title": "Validation de l'accessibilité : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9693,6 +10151,7 @@
    "registry_id": "Q-015",
    "domain": "Q",
    "title": "Détection de repères visibles : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9717,6 +10176,7 @@
    "registry_id": "Q-016",
    "domain": "Q",
    "title": "Analyse du contraste : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9739,6 +10199,7 @@
    "registry_id": "Q-017",
    "domain": "Q",
    "title": "Analyse de l'unicité : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9761,6 +10222,7 @@
    "registry_id": "Q-018",
    "domain": "Q",
    "title": "Analyse de la stabilité : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9783,6 +10245,7 @@
    "registry_id": "Q-019",
    "domain": "Q",
    "title": "Compatibilité multi-FOV : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9805,6 +10268,7 @@
    "registry_id": "Q-020",
    "domain": "Q",
    "title": "Compatibilité multi-résolution : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9827,6 +10291,7 @@
    "registry_id": "Q-021",
    "domain": "Q",
    "title": "Compatibilité multi-qualité graphique : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -9849,6 +10314,7 @@
    "registry_id": "Q-022",
    "domain": "Q",
    "title": "Recherche conjointe position/visée : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9873,6 +10339,7 @@
    "registry_id": "Q-023",
    "domain": "Q",
    "title": "Instructions automatiques : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9898,6 +10365,7 @@
    "registry_id": "Q-024",
    "domain": "Q",
    "title": "Classement selon la facilité de reproduction : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -9922,6 +10390,7 @@
    "registry_id": "R-001",
    "domain": "R",
    "title": "Simulation Monte Carlo : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9946,6 +10415,7 @@
    "registry_id": "R-002",
    "domain": "R",
    "title": "Variations de position : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9970,6 +10440,7 @@
    "registry_id": "R-003",
    "domain": "R",
    "title": "Variations de visée : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -9994,6 +10465,7 @@
    "registry_id": "R-004",
    "domain": "R",
    "title": "Variations de timing : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -10018,6 +10490,7 @@
    "registry_id": "R-005",
    "domain": "R",
    "title": "Variations de mouvement : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10040,6 +10513,7 @@
    "registry_id": "R-006",
    "domain": "R",
    "title": "Analyse de sensibilité : CODE_ONLY → suivant",
+   "state": "open",
    "types": [
     "badly_integrated",
     "tests_missing"
@@ -10065,6 +10539,7 @@
    "registry_id": "R-007",
    "domain": "R",
    "title": "Taux de réussite : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -10089,6 +10564,7 @@
    "registry_id": "R-008",
    "domain": "R",
    "title": "Incertitude : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -10113,6 +10589,7 @@
    "registry_id": "R-009",
    "domain": "R",
    "title": "Tolérance aux erreurs : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -10138,6 +10615,7 @@
    "registry_id": "R-010",
    "domain": "R",
    "title": "Difficulté : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10160,6 +10638,7 @@
    "registry_id": "R-011",
    "domain": "R",
    "title": "Mémorisation : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10182,6 +10661,7 @@
    "registry_id": "R-012",
    "domain": "R",
    "title": "Lineup Quality Score : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -10206,6 +10686,7 @@
    "registry_id": "R-013",
    "domain": "R",
    "title": "Classement multicritère : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -10230,6 +10711,7 @@
    "registry_id": "R-014",
    "domain": "R",
    "title": "Validation humaine : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -10253,6 +10735,7 @@
    "registry_id": "R-015",
    "domain": "R",
    "title": "Calibration (robustesse) : DATA_REQUIRED → suivant",
+   "state": "open",
    "types": [
     "data_missing"
    ],
@@ -10276,6 +10759,7 @@
    "registry_id": "S-001",
    "domain": "S",
    "title": "Véritable map texturée : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10298,6 +10782,7 @@
    "registry_id": "S-002",
    "domain": "S",
    "title": "Véritables matériaux : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10320,6 +10805,7 @@
    "registry_id": "S-003",
    "domain": "S",
    "title": "Véritables équipements : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10342,6 +10828,7 @@
    "registry_id": "S-004",
    "domain": "S",
    "title": "Vue première personne (vidéo) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10364,6 +10851,7 @@
    "registry_id": "S-005",
    "domain": "S",
    "title": "Position exacte du joueur : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10386,6 +10874,7 @@
    "registry_id": "S-006",
    "domain": "S",
    "title": "Orientation exacte : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10408,6 +10897,7 @@
    "registry_id": "S-007",
    "domain": "S",
    "title": "Crosshair (vidéo) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10430,6 +10920,7 @@
    "registry_id": "S-008",
    "domain": "S",
    "title": "Repère de placement : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10452,6 +10943,7 @@
    "registry_id": "S-009",
    "domain": "S",
    "title": "Repère de visée : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10474,6 +10966,7 @@
    "registry_id": "S-010",
    "domain": "S",
    "title": "Instructions (vidéo) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10496,6 +10989,7 @@
    "registry_id": "S-011",
    "domain": "S",
    "title": "Lancer : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10518,6 +11012,7 @@
    "registry_id": "S-012",
    "domain": "S",
    "title": "Trajectoire (vidéo) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10540,6 +11035,7 @@
    "registry_id": "S-013",
    "domain": "S",
    "title": "Collisions (vidéo) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10562,6 +11058,7 @@
    "registry_id": "S-014",
    "domain": "S",
    "title": "Rebonds (vidéo) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10584,6 +11081,7 @@
    "registry_id": "S-015",
    "domain": "S",
    "title": "Résultat final : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10606,6 +11104,7 @@
    "registry_id": "S-016",
    "domain": "S",
    "title": "Aperçu interactif : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -10631,6 +11130,7 @@
    "registry_id": "S-017",
    "domain": "S",
    "title": "Vidéo explicative : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10653,6 +11153,7 @@
    "registry_id": "S-018",
    "domain": "S",
    "title": "Vidéo courte : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10675,6 +11176,7 @@
    "registry_id": "S-019",
    "domain": "S",
    "title": "Captures : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -10701,6 +11203,7 @@
    "registry_id": "S-020",
    "domain": "S",
    "title": "Miniatures : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -10725,6 +11228,7 @@
    "registry_id": "S-021",
    "domain": "S",
    "title": "Encodage : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10747,6 +11251,7 @@
    "registry_id": "S-022",
    "domain": "S",
    "title": "Stockage (vidéos) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10769,6 +11274,7 @@
    "registry_id": "S-023",
    "domain": "S",
    "title": "Lecture depuis le site : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10791,6 +11297,7 @@
    "registry_id": "S-024",
    "domain": "S",
    "title": "Validation de la fidélité physique (vidéo) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10813,6 +11320,7 @@
    "registry_id": "T-001",
    "domain": "T",
    "title": "setpos : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -10841,6 +11349,7 @@
    "registry_id": "T-002",
    "domain": "T",
    "title": "getpos : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -10868,6 +11377,7 @@
    "registry_id": "T-003",
    "domain": "T",
    "title": "getpos_exact : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10891,6 +11401,7 @@
    "registry_id": "T-004",
    "domain": "T",
    "title": "setang : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -10918,6 +11429,7 @@
    "registry_id": "T-005",
    "domain": "T",
    "title": "getang : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10941,6 +11453,7 @@
    "registry_id": "T-006",
    "domain": "T",
    "title": "lookat : CODE_ONLY → suivant",
+   "state": "open",
    "types": [
     "badly_integrated"
    ],
@@ -10966,6 +11479,7 @@
    "registry_id": "T-007",
    "domain": "T",
    "title": "getlookat : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -10989,6 +11503,7 @@
    "registry_id": "T-008",
    "domain": "T",
    "title": "getstate : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11012,6 +11527,7 @@
    "registry_id": "T-009",
    "domain": "T",
    "title": "setstance : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -11039,6 +11555,7 @@
    "registry_id": "T-010",
    "domain": "T",
    "title": "setvelocity : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11062,6 +11579,7 @@
    "registry_id": "T-011",
    "domain": "T",
    "title": "give : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11085,6 +11603,7 @@
    "registry_id": "T-012",
    "domain": "T",
    "title": "reset_round : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11108,6 +11627,7 @@
    "registry_id": "T-013",
    "domain": "T",
    "title": "reset_position : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11131,6 +11651,7 @@
    "registry_id": "T-014",
    "domain": "T",
    "title": "lineup_load : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11154,6 +11675,7 @@
    "registry_id": "T-015",
    "domain": "T",
    "title": "lineup_preview : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11177,6 +11699,7 @@
    "registry_id": "T-016",
    "domain": "T",
    "title": "lineup_test : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11200,6 +11723,7 @@
    "registry_id": "T-017",
    "domain": "T",
    "title": "lineup_reset : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11223,6 +11747,7 @@
    "registry_id": "T-018",
    "domain": "T",
    "title": "lineup_capture : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11246,6 +11771,7 @@
    "registry_id": "T-020",
    "domain": "T",
    "title": "Import des coordonnées : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -11271,6 +11797,7 @@
    "registry_id": "T-021",
    "domain": "T",
    "title": "Chargement d'un stuff par identifiant : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11294,6 +11821,7 @@
    "registry_id": "T-022",
    "domain": "T",
    "title": "Deep links : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11317,6 +11845,7 @@
    "registry_id": "T-023",
    "domain": "T",
    "title": "Lancement des sessions d'entraînement : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -11342,6 +11871,7 @@
    "registry_id": "T-025",
    "domain": "T",
    "title": "Compatibilité des versions : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -11369,6 +11899,7 @@
    "registry_id": "T-026",
    "domain": "T",
    "title": "Restrictions côté serveur : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -11394,6 +11925,7 @@
    "registry_id": "T-027",
    "domain": "T",
    "title": "Blocage des commandes privilégiées en compétition : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -11420,6 +11952,7 @@
    "registry_id": "U-001",
    "domain": "U",
    "title": "Bibliothèque personnelle : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11444,6 +11977,7 @@
    "registry_id": "U-002",
    "domain": "U",
    "title": "Bibliothèque d'équipe : BLOCKED → suivant",
+   "state": "open",
    "types": [
     "blocked"
    ],
@@ -11468,6 +12002,7 @@
    "registry_id": "U-003",
    "domain": "U",
    "title": "Bibliothèque communautaire : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11492,6 +12027,7 @@
    "registry_id": "U-004",
    "domain": "U",
    "title": "Brouillons : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11516,6 +12052,7 @@
    "registry_id": "U-005",
    "domain": "U",
    "title": "Favoris (lineups) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11540,6 +12077,7 @@
    "registry_id": "U-006",
    "domain": "U",
    "title": "Collections (lineups) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11564,6 +12102,7 @@
    "registry_id": "U-007",
    "domain": "U",
    "title": "Publication volontaire : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11588,6 +12127,7 @@
    "registry_id": "U-008",
    "domain": "U",
    "title": "Partage (lineups) : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -11615,6 +12155,7 @@
    "registry_id": "U-009",
    "domain": "U",
    "title": "Tags : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11639,6 +12180,7 @@
    "registry_id": "U-010",
    "domain": "U",
    "title": "Recherche (lineups) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11663,6 +12205,7 @@
    "registry_id": "U-011",
    "domain": "U",
    "title": "Filtres (lineups) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11687,6 +12230,7 @@
    "registry_id": "U-012",
    "domain": "U",
    "title": "Vidéos (lineups) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11711,6 +12255,7 @@
    "registry_id": "U-014",
    "domain": "U",
    "title": "Détection des doublons : CODE_ONLY → suivant",
+   "state": "open",
    "types": [
     "badly_integrated"
    ],
@@ -11737,6 +12282,7 @@
    "registry_id": "U-015",
    "domain": "U",
    "title": "Variantes : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11761,6 +12307,7 @@
    "registry_id": "U-016",
    "domain": "U",
    "title": "Validation communautaire : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11785,6 +12332,7 @@
    "registry_id": "U-017",
    "domain": "U",
    "title": "Signalement : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11809,6 +12357,7 @@
    "registry_id": "U-018",
    "domain": "U",
    "title": "Versionnement (lineups) : CODE_ONLY → suivant",
+   "state": "open",
    "types": [
     "badly_integrated"
    ],
@@ -11835,6 +12384,7 @@
    "registry_id": "U-019",
    "domain": "U",
    "title": "Revalidation après patch : CODE_ONLY → suivant",
+   "state": "open",
    "types": [
     "badly_integrated"
    ],
@@ -11861,6 +12411,7 @@
    "registry_id": "U-020",
    "domain": "U",
    "title": "Régénération des vidéos : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11885,6 +12436,7 @@
    "registry_id": "U-021",
    "domain": "U",
    "title": "Proposition de remplacement : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11909,6 +12461,7 @@
    "registry_id": "U-022",
    "domain": "U",
    "title": "Prégénération de stuffs pour les nouvelles maps : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11933,6 +12486,7 @@
    "registry_id": "U-023",
    "domain": "U",
    "title": "Exercices d'apprentissage : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11957,6 +12511,7 @@
    "registry_id": "U-024",
    "domain": "U",
    "title": "Suivi des tentatives : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -11981,6 +12536,7 @@
    "registry_id": "U-025",
    "domain": "U",
    "title": "Taux de réussite (joueur) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12005,6 +12561,7 @@
    "registry_id": "U-026",
    "domain": "U",
    "title": "Erreurs de placement : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12029,6 +12586,7 @@
    "registry_id": "U-027",
    "domain": "U",
    "title": "Erreurs de visée : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12053,6 +12611,7 @@
    "registry_id": "U-028",
    "domain": "U",
    "title": "Progression (lineups) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12077,6 +12636,7 @@
    "registry_id": "U-029",
    "domain": "U",
    "title": "Maîtrise (lineups) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12101,6 +12661,7 @@
    "registry_id": "U-030",
    "domain": "U",
    "title": "Intégration au Skill Tree : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12125,6 +12686,7 @@
    "registry_id": "V-001",
    "domain": "V",
    "title": "Création d'équipes : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12147,6 +12709,7 @@
    "registry_id": "V-002",
    "domain": "V",
    "title": "Gestion des membres : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12169,6 +12732,7 @@
    "registry_id": "V-003",
    "domain": "V",
    "title": "Rôles (équipe) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12191,6 +12755,7 @@
    "registry_id": "V-004",
    "domain": "V",
    "title": "Permissions (équipe) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12213,6 +12778,7 @@
    "registry_id": "V-005",
    "domain": "V",
    "title": "Roster : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12235,6 +12801,7 @@
    "registry_id": "V-006",
    "domain": "V",
    "title": "Statistiques collectives : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12257,6 +12824,7 @@
    "registry_id": "V-007",
    "domain": "V",
    "title": "Comparaisons (équipes) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12279,6 +12847,7 @@
    "registry_id": "V-008",
    "domain": "V",
    "title": "Synergie (équipe) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12301,6 +12870,7 @@
    "registry_id": "V-009",
    "domain": "V",
    "title": "Scouting : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12323,6 +12893,7 @@
    "registry_id": "V-010",
    "domain": "V",
    "title": "Recrutement : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12345,6 +12916,7 @@
    "registry_id": "V-011",
    "domain": "V",
    "title": "Scrim Tracker : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12367,6 +12939,7 @@
    "registry_id": "V-012",
    "domain": "V",
    "title": "Playbooks : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12389,6 +12962,7 @@
    "registry_id": "V-013",
    "domain": "V",
    "title": "Map Planner : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12411,6 +12985,7 @@
    "registry_id": "V-014",
    "domain": "V",
    "title": "Bibliothèque d'utilitaires : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12433,6 +13008,7 @@
    "registry_id": "V-015",
    "domain": "V",
    "title": "Stuffs d'équipe : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12455,6 +13031,7 @@
    "registry_id": "V-016",
    "domain": "V",
    "title": "Annotations collectives : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12477,6 +13054,7 @@
    "registry_id": "V-017",
    "domain": "V",
    "title": "Analyse collective des replays : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12499,6 +13077,7 @@
    "registry_id": "V-018",
    "domain": "V",
    "title": "Coach Dashboard : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -12523,6 +13102,7 @@
    "registry_id": "V-019",
    "domain": "V",
    "title": "Tournament Hub : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12545,6 +13125,7 @@
    "registry_id": "V-020",
    "domain": "V",
    "title": "Tournois : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12567,6 +13148,7 @@
    "registry_id": "V-021",
    "domain": "V",
    "title": "Brackets : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12589,6 +13171,7 @@
    "registry_id": "V-022",
    "domain": "V",
    "title": "Calendrier : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12611,6 +13194,7 @@
    "registry_id": "V-023",
    "domain": "V",
    "title": "Classements (esport) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12633,6 +13217,7 @@
    "registry_id": "V-024",
    "domain": "V",
    "title": "Esport Database : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12655,6 +13240,7 @@
    "registry_id": "V-025",
    "domain": "V",
    "title": "Profils compétitifs : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12677,6 +13263,7 @@
    "registry_id": "V-026",
    "domain": "V",
    "title": "Challenges communautaires : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12699,6 +13286,7 @@
    "registry_id": "V-027",
    "domain": "V",
    "title": "Outils de création de contenu : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12721,6 +13309,7 @@
    "registry_id": "W-001",
    "domain": "W",
    "title": "Encyclopédie des armes : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -12747,6 +13336,7 @@
    "registry_id": "W-002",
    "domain": "W",
    "title": "Encyclopédie des équipements : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -12771,6 +13361,7 @@
    "registry_id": "W-003",
    "domain": "W",
    "title": "Encyclopédie des maps : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -12796,6 +13387,7 @@
    "registry_id": "W-006",
    "domain": "W",
    "title": "Callouts : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -12820,6 +13412,7 @@
    "registry_id": "W-007",
    "domain": "W",
    "title": "Documentation des mécaniques : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -12845,6 +13438,7 @@
    "registry_id": "W-008",
    "domain": "W",
    "title": "Documentation des statistiques : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -12870,6 +13464,7 @@
    "registry_id": "W-009",
    "domain": "W",
    "title": "Glossaire : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12894,6 +13489,7 @@
    "registry_id": "W-010",
    "domain": "W",
    "title": "Comparaison des versions : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12916,6 +13512,7 @@
    "registry_id": "W-011",
    "domain": "W",
    "title": "Recherche globale : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12938,6 +13535,7 @@
    "registry_id": "W-012",
    "domain": "W",
    "title": "Autocomplétion : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12960,6 +13558,7 @@
    "registry_id": "W-013",
    "domain": "W",
    "title": "Tolérance aux fautes : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -12982,6 +13581,7 @@
    "registry_id": "W-014",
    "domain": "W",
    "title": "Alias : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13004,6 +13604,7 @@
    "registry_id": "W-015",
    "domain": "W",
    "title": "Synonymes : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13026,6 +13627,7 @@
    "registry_id": "W-016",
    "domain": "W",
    "title": "Recherche multilingue : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13048,6 +13650,7 @@
    "registry_id": "W-017",
    "domain": "W",
    "title": "Actions rapides : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13070,6 +13673,7 @@
    "registry_id": "X-001",
    "domain": "X",
    "title": "API publique : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13093,6 +13697,7 @@
    "registry_id": "X-002",
    "domain": "X",
    "title": "Versionnement de l'API : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13115,6 +13720,7 @@
    "registry_id": "X-003",
    "domain": "X",
    "title": "Documentation OpenAPI : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13137,6 +13743,7 @@
    "registry_id": "X-004",
    "domain": "X",
    "title": "Authentification (API) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13159,6 +13766,7 @@
    "registry_id": "X-005",
    "domain": "X",
    "title": "Clés API : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13181,6 +13789,7 @@
    "registry_id": "X-006",
    "domain": "X",
    "title": "Scopes : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13203,6 +13812,7 @@
    "registry_id": "X-007",
    "domain": "X",
    "title": "Quotas : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13225,6 +13835,7 @@
    "registry_id": "X-008",
    "domain": "X",
    "title": "Rate limiting : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13249,6 +13860,7 @@
    "registry_id": "X-009",
    "domain": "X",
    "title": "SDK Rust : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13271,6 +13883,7 @@
    "registry_id": "X-010",
    "domain": "X",
    "title": "SDK TypeScript : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13293,6 +13906,7 @@
    "registry_id": "X-011",
    "domain": "X",
    "title": "SDK Python : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13315,6 +13929,7 @@
    "registry_id": "X-012",
    "domain": "X",
    "title": "Environnement de test (API) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13337,6 +13952,7 @@
    "registry_id": "X-013",
    "domain": "X",
    "title": "Exemples : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13359,6 +13975,7 @@
    "registry_id": "X-014",
    "domain": "X",
    "title": "Accès aux données autorisées : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13381,6 +13998,7 @@
    "registry_id": "Y-001",
    "domain": "Y",
    "title": "Blender : INTEGRATED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -13403,6 +14021,7 @@
    "registry_id": "Y-002",
    "domain": "Y",
    "title": "Meshy : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13424,6 +14043,7 @@
    "registry_id": "Y-003",
    "domain": "Y",
    "title": "Tripo : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13445,6 +14065,7 @@
    "registry_id": "Y-004",
    "domain": "Y",
    "title": "Microsoft TRELLIS2 : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13466,6 +14087,7 @@
    "registry_id": "Y-005",
    "domain": "Y",
    "title": "ArtCraft : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13487,6 +14109,7 @@
    "registry_id": "Y-006",
    "domain": "Y",
    "title": "MCP nécessaires : INTEGRATED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -13508,6 +14131,7 @@
    "registry_id": "Y-007",
    "domain": "Y",
    "title": "Skill Claude : INTEGRATED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -13529,6 +14153,7 @@
    "registry_id": "Y-008",
    "domain": "Y",
    "title": "Commande /process-create : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13550,6 +14175,7 @@
    "registry_id": "Y-009",
    "domain": "Y",
    "title": "Commande /process-stop : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13571,6 +14197,7 @@
    "registry_id": "Y-010",
    "domain": "Y",
    "title": "Supervision des services : INTEGRATED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -13592,6 +14219,7 @@
    "registry_id": "Y-011",
    "domain": "Y",
    "title": "Interface web : INTEGRATED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -13613,6 +14241,7 @@
    "registry_id": "Y-012",
    "domain": "Y",
    "title": "Gestion des rendus : INTEGRATED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -13634,6 +14263,7 @@
    "registry_id": "Y-013",
    "domain": "Y",
    "title": "Génération de modèles : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13655,6 +14285,7 @@
    "registry_id": "Y-014",
    "domain": "Y",
    "title": "Génération de textures : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13676,6 +14307,7 @@
    "registry_id": "Y-015",
    "domain": "Y",
    "title": "Création des maps : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13697,6 +14329,7 @@
    "registry_id": "Y-016",
    "domain": "Y",
    "title": "Validation des assets : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13719,6 +14352,7 @@
    "registry_id": "Y-017",
    "domain": "Y",
    "title": "Validation des collisions : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13741,6 +14375,7 @@
    "registry_id": "Y-018",
    "domain": "Y",
    "title": "Export vers le moteur : INTEGRATED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -13762,6 +14397,7 @@
    "registry_id": "Z-001",
    "domain": "Z",
    "title": "Organisation multi-dépôts : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -13783,6 +14419,7 @@
    "registry_id": "Z-002",
    "domain": "Z",
    "title": "Contrats versionnés : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13807,6 +14444,7 @@
    "registry_id": "Z-003",
    "domain": "Z",
    "title": "Mutualisation (une physique, un format, un moteur de stats) : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -13830,6 +14468,7 @@
    "registry_id": "Z-004",
    "domain": "Z",
    "title": "Instrumentation native : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -13852,6 +14491,7 @@
    "registry_id": "Z-005",
    "domain": "Z",
    "title": "Traitements asynchrones : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13873,6 +14513,7 @@
    "registry_id": "Z-006",
    "domain": "Z",
    "title": "Workers analytiques : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13894,6 +14535,7 @@
    "registry_id": "Z-007",
    "domain": "Z",
    "title": "Workers de rendu : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13913,6 +14555,7 @@
    "registry_id": "Z-008",
    "domain": "Z",
    "title": "Stockage des replays : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "tests_missing"
@@ -13935,6 +14578,7 @@
    "registry_id": "Z-011",
    "domain": "Z",
    "title": "Préagrégations : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13956,6 +14600,7 @@
    "registry_id": "Z-012",
    "domain": "Z",
    "title": "Reprocessing (pipeline) : ABSENT → suivant",
+   "state": "open",
    "types": [
     "absent"
    ],
@@ -13975,6 +14620,7 @@
    "registry_id": "Z-013",
    "domain": "Z",
    "title": "Migrations : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -13996,6 +14642,7 @@
    "registry_id": "Z-014",
    "domain": "Z",
    "title": "Sécurité : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial",
     "security"
@@ -14022,6 +14669,7 @@
    "registry_id": "Z-015",
    "domain": "Z",
    "title": "Permissions : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -14044,6 +14692,7 @@
    "registry_id": "Z-016",
    "domain": "Z",
    "title": "Confidentialité : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -14065,6 +14714,7 @@
    "registry_id": "Z-017",
    "domain": "Z",
    "title": "Tests unitaires : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -14086,6 +14736,7 @@
    "registry_id": "Z-018",
    "domain": "Z",
    "title": "Tests d'intégration : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -14108,6 +14759,7 @@
    "registry_id": "Z-019",
    "domain": "Z",
    "title": "Tests E2E : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -14130,6 +14782,7 @@
    "registry_id": "Z-020",
    "domain": "Z",
    "title": "Tests mathématiques : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -14152,6 +14805,7 @@
    "registry_id": "Z-021",
    "domain": "Z",
    "title": "Tests physiques : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -14173,6 +14827,7 @@
    "registry_id": "Z-022",
    "domain": "Z",
    "title": "Benchmarks : TESTED → suivant",
+   "state": "open",
    "types": [
     "not_deployed"
    ],
@@ -14196,6 +14851,7 @@
    "registry_id": "Z-023",
    "domain": "Z",
    "title": "Optimisation CI/CD : DEPLOYED → suivant",
+   "state": "open",
    "types": [
     "deployed_with_gap"
    ],
@@ -14217,6 +14873,7 @@
    "registry_id": "Z-024",
    "domain": "Z",
    "title": "Sauvegardes : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -14238,6 +14895,7 @@
    "registry_id": "Z-025",
    "domain": "Z",
    "title": "Rollback : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],
@@ -14259,6 +14917,7 @@
    "registry_id": "Z-026",
    "domain": "Z",
    "title": "Documentation : PARTIAL → suivant",
+   "state": "open",
    "types": [
     "partial"
    ],

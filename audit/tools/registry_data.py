@@ -32,10 +32,11 @@ FACTS = {
     "F4": "Workflow « Game content » du site en échec pour v0.1.0-alpha.9 et alpha.10 (issues #14, #15) : capture « redline-vue-fps : no usable image ». Le site reste sur le contenu 0.5.0 (de_kovna absente, /en/maps/de_kovna → 404).",
     "F5": "robots.txt de production : « Disallow: / » ; meta robots « noindex, follow » (SITE_INDEXABLE=false, config/site.php:31).",
     "F6": "Versions croisées : client et serveur sur simulation v0.5.0 ; analytics sur v0.4.0 ; lab sur v0.3.1 et serveur v0.2.0 ; .wasm du site compilé depuis 444ec40 (non taggé) avec le contenu 0.5.0.",
-    "F7": "Le Core (comptes, sessions, matchmaking, classement) n'existe pas : docs/planned/core.md. ps-core-protocol (446 lignes, 9 modules de types) n'a aucun consommateur hors de ses propres tests.",
+    "F7": "Audit du 07/12 (avant la phase 1) : le Core (comptes, sessions, matchmaking, classement) n'existe pas : docs/planned/core.md. ps-core-protocol (446 lignes, 9 modules de types) n'a aucun consommateur hors de ses propres tests.",
     "F8": "Aucun joueur humain, aucun match humain enregistré pour l'analyse : tous les tests et fixtures sont des matchs de bots.",
     "F9": "Registre de métriques (Project-s-analytics registry.rs, catalogue v3) : 170 métriques, 82 tested, 11 experimental, 77 planned.",
     "F10": "Phase 2 (mise à jour du 07/12/2026, PR brouillon non fusionnées : analytics#7, website#16, server#15, Project-S#40) : analyse v4, 251 métriques (82 tested, 113 experimental, 22 needs_data, 34 planned) ; moteurs aim.rs, duel.rs, winprob.rs, info.rs, tactics.rs, models.rs, meta.rs ; tests tests/advanced.rs ; ingestion de bout en bout et retraitement 24/24 sur 24 matchs de bots simulés ; modèles win/duel experimental (bots). Rien n'est déployé. Suite (même jour) : 312 métriques (283 calculées), feature store, coût par famille, scores par cohorte, TIS v2, xD/WPA complétés, pression, comparaison historique ; avant : 301 métriques (270 calculées), sous-scores S-* (scores.rs), timeline annotée, méta étendue (rôles, versions, équilibrage, explorateur, classement), profils (radar, records, S-Consistency, S-Growth, comparaison).",
+    "F11": "Phase 1 (07/12/2026, rien n'est fusionné ni déployé) : SforSkill/Project-s-core (privé, main 49d7f4d) : service HTTP ps-core-server, état journalisé JSONL, tickets Ed25519, crate ps-orchestrator ; 22 tests d'acceptance (crates/ps-core/tests/acceptance.rs), 4 tests HTTP, comparatif de classement (rating_compare.rs). Serveur de jeu : Project-s-server#17 (vérification des tickets, lien Core). Protocole : Project-s-protocol#5 (Allocation, PresenceReport). Smoke test Core <-> serveur : Project-s-docs tools/smoke_core_server.py, SMOKE OK. Aucun client ne parle encore au Core (Project-S#40 transmet seulement le ticket).",
 }
 
 # code: (domain name, default complexity, default priority, depends on domains, lines)
@@ -86,26 +87,26 @@ Lag compensation | DEPLOYED | 222R1 | sim,server | ps-hitreg (rembobinage borné
 Gestion du jitter | DEPLOYED | 211R1 | client,lab | ps-netclient ; Project-s-lab netlab | —
 Gestion des pertes de paquets | DEPLOYED | 211R1 | netcode,lab | ps-transport linksim.rs ; 60 exécutions du labo réseau | variantes B et C non départagées
 Échange sécurisé des clés (UDP chiffré) | DEPLOYED | 222R1 | netcode | ps-transport crypto.rs ; curve25519-dalek 5.1.0 (RUSTSEC-2026-0620 corrigé) | serveur non authentifié par clé longue durée : MITM possible (server docs/security.md) | M | P1
-Authentification des joueurs | ABSENT | 00000 | — | F7 ; Steam OpenID existe sur le site, sans lien avec le jeu | dépend du Core | XL | P1
-Sessions de jeu (tickets) | CODE_ONLY | 10100 | protocol | ps-core-protocol ticket.rs, tests/contracts.rs | aucun émetteur ni vérificateur (F7) | L | P1
-Reconnexion | PARTIAL | 111R0 | client | commandes reconnect/retry | pas de reprise de slot ni de verrou de match | M | P2
-Restauration des sessions | ABSENT | 00000 | — | F7 | — | L | P2
-Files d'attente | CODE_ONLY | 10100 | protocol | matchmaking.rs (QueueRequest, MatchmakingNotification) | aucun service (F7) | L | P1
-Matchmaking | ABSENT | 00000 | — | F7 ; seuls des types de messages existent | — | XL | P1
-Algorithme d'équilibrage des équipes | ABSENT | 00000 | — | 0 occurrence (glicko, trueskill, équilibrage) | — | M | P1
-MMR | ABSENT | 00000 | — | 0 occurrence | — | M | P1
-Elo | ABSENT | 00000 | — | 0 calcul Elo | — | M | P1
-Rangs | ABSENT | 00000 | — | — | — | M | P2
-Saisons | ABSENT | 00000 | — | 0 occurrence « season » | — | M | P3
-Classements | ABSENT | 00000 | — | 0 occurrence « leaderboard » | — | M | P2
-Groupes de joueurs (party) | CODE_ONLY | 10100 | protocol | ids.rs PartyId, events.rs | — | L | P2
-Premades | ABSENT | 00000 | — | — | — | M | P3
-Allocation des serveurs | PARTIAL | 10100 | infra | Project-s-infra kubernetes/agones, helm (lint/template en CI) | aucun orchestrateur (docs/planned/orchestrator.md) ; SDK Agones non intégré | L | P2
-Gestion des abandons | CODE_ONLY | 10100 | protocol | results.rs abandoned ; sanctions.rs | — | M | P2
-Annulation des matchs | CODE_ONLY | 10100 | protocol | events.rs MatchmakingCancelled | — | M | P2
-Validation des résultats | PARTIAL | 11100 | protocol,analytics | results.rs ; analytics validate.rs | pas de résultat officiel signé ni stocké | M | P1
-Protection contre le boosting | ABSENT | 00000 | — | 0 occurrence | — | L | P3
-Intégrité compétitive (anti-triche, sanctions) | PARTIAL | 10100 | server,protocol | autorité serveur ; ps-visibility ; sanctions.rs (types) | aucun anti-triche client (docs/planned/anticheat.md) | XL | P2
+Authentification des joueurs | API_READY | 21200 | core,server | F11 ; code d'appareil (jeu <-> navigateur), POST /v1/service/login pour le site (Steam OpenID), refresh tokens à rotation et détection de réutilisation ; tests device_flow_links_the_game_to_a_browser_session, stolen_refresh_token_revokes_the_session | le client ne s'authentifie pas encore auprès du Core ; site non relié | XL | P1
+Sessions de jeu (tickets) | API_READY | 21200 | core,server,protocol | F11 ; émis par le Core (Ed25519), vérifiés par le serveur (signature, serveur, match, équipe, expiration, ticket le plus récent seul) ; test official_match_follows_the_core_allocation | client : Project-S#40 non fusionnée ; aucune partie de bout en bout avec un vrai client | L | P1
+Reconnexion | API_READY | 21200 | core,server,client | F11 ; le Core garde la place du joueur et délivre un nouveau ticket ; le serveur signale départ et retour (PresenceReport) ; client : commandes reconnect/retry | le client ne redemande pas de ticket au Core | M | P2
+Restauration des sessions | API_READY | 21200 | core | F11 ; sessions et refresh tokens rejoués depuis le journal ; tests restart_replays_without_duplicates, refresh_reuse_revocation_survives_restart | pas de client | L | P2
+Files d'attente | API_READY | 21200 | core,protocol | F11 ; POST/DELETE /v1/queue, entrées bornées, refus INCOMPATIBLE_VERSION ; test queue_input_is_bounded ; smoke test | pas de client | L | P1
+Matchmaking | API_READY | 21200 | core | F11 ; matchmaking.rs (mode, région, ping, cartes communes, élargissement progressif), confirmation et ready check ; docs/matchmaking.md ; test full_player_journey | aucun joueur réel, paramètres non calibrés | XL | P1
+Algorithme d'équilibrage des équipes | API_READY | 21200 | core | F11 ; balance.rs (groupes indivisibles, écart minimal entre équipes) ; docs/matchmaking.md | non calibré sur des joueurs réels | M | P1
+MMR | API_READY | 21200 | core | F11 ; rating.rs Weng–Lin (μ, σ) ; docs/rating.md ; comparatif rating_compare.rs | pas de données réelles | M | P1
+Elo | NOT_APPLICABLE | 20200 | core | F11 ; Elo comparé puis écarté au profit de Weng–Lin (docs/rating.md, rating_compare.rs) | — | M | P1
+Rangs | API_READY | 21200 | core | F11 ; rating.rs (rang dérivé de l'estimation prudente) | pas d'affichage client ni site | M | P2
+Saisons | API_READY | 21200 | core | F11 ; saisons dans state.rs et l'API | invalidation d'un match d'une saison précédente non gérée | M | P3
+Classements | API_READY | 21200 | core | F11 ; GET /v1/leaderboard ; test invalidation_restores_ratings | pas de cache ; site non relié | M | P2
+Groupes de joueurs (party) | API_READY | 21200 | core,protocol | F11 ; invitations (16 au plus), chef de groupe ; test party_premade_queues_together | pas de client | L | P2
+Premades | API_READY | 21200 | core | F11 ; groupe mis en file ensemble, équipe indivisible ; test party_premade_queues_together | — | M | P3
+Allocation des serveurs | API_READY | 21200 | core,server,protocol | F11 ; ps-orchestrator (placement idempotent, compatibilité des versions), allocation dans la réponse au heartbeat ; tests outdated_server_is_never_allocated, lost_server_aborts_and_frees_players ; smoke test | Agones non intégré ; pas de démarrage d'instances | L | P2
+Gestion des abandons | API_READY | 21200 | core,server | F11 ; abandon signalé par le serveur, délai de pénalité, perte adoucie pour les coéquipiers ; test abandon_cooldown_and_softened_loss | — | M | P2
+Annulation des matchs | API_READY | 21200 | core | F11 ; refus ou ready check manqué : remise en file et pénalité ; serveur perdu : match interrompu ; tests ready_check_failure_requeues_and_penalizes, lost_server_aborts_and_frees_players | — | M | P2
+Validation des résultats | API_READY | 21200 | core,server,protocol | F11 ; résultat accepté seulement du serveur alloué, pour un match en cours, une seule fois ; test no_score_before_the_match_starts | résultat non signé par le serveur (secret partagé seulement) | M | P1
+Protection contre le boosting | PARTIAL | 21100 | core | F11 ; écart de niveau borné dans un groupe classé (matchmaking.rs), signal de rencontres répétées (state.rs) | ni revue automatique ni sanction | L | P3
+Intégrité compétitive (anti-triche, sanctions) | PARTIAL | 11200 | core,server,protocol | autorité serveur ; ps-visibility ; F11 sanctions hiérarchisées et journal d'audit (tests ban_revokes_sessions_and_blocks_tickets, moderator_cannot_sanction_staff_or_lift_admin_sanctions) | aucun anti-triche client (docs/planned/anticheat.md) | XL | P2
 Visibilité prédictive (anti-wallhack serveur) | DEPLOYED | 222R1 | server | crate ps-visibility | —
 API d'administration du serveur | DEPLOYED | 222P1 | server | /health, /metrics, /status, /command ; jeton Bearer temps constant ; tests 401 | —
 Liste de serveurs | ABSENT | 00000 | — | Project-S status.md, limite 6 | — | M | P2

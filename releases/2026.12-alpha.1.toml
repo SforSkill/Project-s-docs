@@ -1,0 +1,62 @@
+# Brouillon de la release de la phase 1 (Core, serveur officiel).
+# Rien n'est tagué ni publié : les PR listées attendent la revue du
+# propriétaire. Les tags seront ajoutés ici à la fusion de chaque PR.
+name = "2026.12-alpha.1"
+channel = "alpha"
+date = 2026-12-07
+status = "draft"
+
+[contracts]
+transport_version = 1        # ps-transport::TRANSPORT_VERSION
+game_protocol = 2            # ps-sim-net::proto::GAME_PROTOCOL
+protocol_version = "1.0"     # ps-types::PROTOCOL_VERSION
+ticket_version = 1           # ps-core-protocol::ticket::TICKET_VERSION
+envelope_version = 1         # ps-core-protocol::events::ENVELOPE_VERSION
+heartbeat_interval_ms = 5000 # ps-core-protocol::heartbeat::HEARTBEAT_INTERVAL_MS
+replay_format = 1            # ps-replay::FORMAT_VERSION
+content_manifest_format = 1
+data_fingerprint = "4b96914ac12abe50"
+
+[components.protocol]
+repo = "SforSkill/Project-s-protocol"
+tag = "v0.1.1"
+pending = true               # PR #5 (heartbeat : HeartbeatReply, Allocation, PresenceReport) -> v0.2.0
+
+[components.netcode]
+repo = "SforSkill/Project-s-netcode"
+tag = "v0.1.1"
+
+[components.simulation]
+repo = "SforSkill/Project-s-simulation"
+tag = "v0.5.0"
+pending = true               # ClientMsg::Authenticate (5327d81) sur main, pas encore tagué
+
+[components.engine]
+repo = "SforSkill/Project-s-engine"
+tag = "v0.2.0"
+
+[components.content]
+repo = "SforSkill/Project-s-content"
+tag = "v0.6.1"
+configs = "0.6.0"            # manifests/content.toml : version
+
+[components.server]
+repo = "SforSkill/Project-s-server"
+tag = "v0.3.0"
+pending = true               # PR #17 (tickets, lien Core) -> v0.4.0
+
+[components.core]
+repo = "SforSkill/Project-s-core"
+private = true
+pending = true               # main cfdaf0a, sans tag ; crate ps-orchestrator inclus
+
+[components.client]
+repo = "SforSkill/Project-s"
+tag = "v0.1.0-alpha.10"
+
+[components.docs]
+repo = "SforSkill/Project-s-docs"
+pending = true               # branche phase1/game-core-infra
+
+# Smoke test : tools/smoke_core_server.py, SMOKE OK le 2026-12-07
+# (core cfdaf0a, server PR #17, contenu v0.6.1).
