@@ -2,7 +2,16 @@
 
 S'applique à chaque dépôt de l'écosystème ; chaque dépôt a sa propre PR de release et ses propres tags.
 
-Modèle trunk-based : une seule branche permanente, `main`, toujours livrable. Pas de branche `dev`.
+Modèle trunk-based : une seule branche permanente de code, `main`, toujours livrable. Pas de branche `dev`. Seule exception : la branche `to-do` de ce dépôt (ci-dessous).
+
+## Branche `to-do` (travail restant)
+
+Tout le travail non fait de l'écosystème est consigné dans [`TODO.md`](https://github.com/SforSkill/Project-s-docs/blob/to-do/TODO.md), sur la branche permanente `to-do` de Project-s-docs. Il ne doit jamais rester seulement dans une conversation, un rapport final ou une description de PR.
+
+- **En fin de chantier** : ajouter ce qui reste, avec la raison (bloqué, en attente de données, de décision ou de fusion), ce qui le débloque et la source (PR, fichier, registre).
+- **Point terminé** : le retirer dans le même mouvement, avec le lien de la PR qui le livre.
+- **Commits** : directs sur `to-do` (`docs(todo): …`). Jamais de PR vers `main` ni de fusion dans `main`. Pour suivre les docs : `git merge origin/main` dans `to-do`.
+- **Contenu** : le dépôt est public, donc ni secret ni extrait de dépôt privé.
 
 ## Protection de `main` (ruleset GitHub)
 
