@@ -40,18 +40,18 @@ absent (F7), et l'analytics ne calcule que 93 métriques sur l'objectif de
 | A — Jeu et moteur | 33 | 32 | 24 | 33 | 33 | 0 | 0 |
 | B — Netcode et matchmaking | 31 | 10 | 8 | 19 | 11 | 0 | 12 |
 | C — Site officiel | 31 | 20 | 16 | 21 | 22 | 0 | 8 |
-| D — Ultimate Analytics Engine | 31 | 23 | 16 | 25 | 0 | 0 | 6 |
-| E — Algorithmes propriétaires | 36 | 26 | 14 | 29 | 0 | 0 | 7 |
-| F — Scores et modèles | 22 | 8 | 7 | 9 | 0 | 0 | 13 |
-| G — Profils et analyses des matchs | 18 | 11 | 10 | 15 | 0 | 0 | 2 |
+| D — Ultimate Analytics Engine | 31 | 26 | 17 | 29 | 0 | 0 | 2 |
+| E — Algorithmes propriétaires | 36 | 29 | 15 | 33 | 0 | 0 | 3 |
+| F — Scores et modèles | 22 | 21 | 20 | 22 | 0 | 0 | 0 |
+| G — Profils et analyses des matchs | 18 | 16 | 15 | 18 | 0 | 0 | 0 |
 | H — Replays | 34 | 11 | 6 | 11 | 3 | 0 | 17 |
 | I — Replay & Retry | 13 | 5 | 3 | 4 | 0 | 0 | 7 |
 | J — Coaching | 14 | 1 | 1 | 5 | 0 | 0 | 8 |
 | K — Academy | 17 | 0 | 0 | 4 | 3 | 0 | 12 |
 | L — Project S Lab | 12 | 4 | 0 | 4 | 0 | 0 | 7 |
 | M — Player DNA, Role Intelligence et Skill Tree | 18 | 3 | 0 | 8 | 0 | 0 | 8 |
-| N — Personal Hub | 54 | 44 | 38 | 45 | 0 | 0 | 8 |
-| O — Meta Analytics | 16 | 6 | 5 | 9 | 0 | 0 | 5 |
+| N — Personal Hub | 54 | 45 | 39 | 46 | 0 | 0 | 7 |
+| O — Meta Analytics | 16 | 13 | 11 | 13 | 0 | 0 | 1 |
 | P — Smart Lineup Engine | 33 | 26 | 24 | 28 | 28 | 0 | 5 |
 | Q — Smart Landmark Engine | 24 | 6 | 3 | 13 | 13 | 0 | 11 |
 | R — Robustness Engine | 15 | 9 | 5 | 9 | 9 | 0 | 3 |
@@ -63,7 +63,7 @@ absent (F7), et l'analytics ne calcule que 93 métriques sur l'objectif de
 | X — Developer Platform | 14 | 1 | 0 | 1 | 1 | 0 | 13 |
 | Y — Environnement créatif | 18 | 14 | 4 | 15 | 4 | 0 | 3 |
 | Z — Architecture et qualité technique | 26 | 17 | 12 | 20 | 21 | 0 | 5 |
-| **Total** | **635** | **294** | **209** | **354** | **172** | **0** | **255** |
+| **Total** | **635** | **326** | **236** | **383** | **172** | **0** | **227** |
 
 « Implémentées » = implémentation complète ; « Intégrées » = de bout en bout ;
 « Testées » = au moins un test automatique ; « Déployées » = dans une release
@@ -74,9 +74,9 @@ humains ou en production. Les exigences bloquées restent au dénominateur.
 
 | Taux | Valeur | Calcul |
 |---|---:|---|
-| Implémentation | 46,3 % | 294 / 635 (implémentation complète) |
-| Intégration | 32,9 % | 209 / 635 (intégration de bout en bout) |
-| Test | 55,7 % | 354 / 635 (au moins un test automatique) |
+| Implémentation | 51,3 % | 326 / 635 (implémentation complète) |
+| Intégration | 37,2 % | 236 / 635 (intégration de bout en bout) |
+| Test | 60,3 % | 383 / 635 (au moins un test automatique) |
 | Déploiement | 27,1 % | 172 / 635 (release publiée ou production avec données) |
 | Validation | 0,0 % | 0 / 635 (humains ou production) |
 
@@ -99,10 +99,10 @@ Taux calculés sur les exigences des cahiers (granularité section, moins fiable
 | Métriques uniques déclarées dans le catalogue | 170 |
 | Métriques réellement calculées (tested + experimental) | 93 |
 | Fonctionnalités accessibles aux joueurs (jeu publié ou site en production avec données) | 167 |
-| Fonctionnalités présentes uniquement dans le code | 15 |
-| Fonctionnalités développées et testées mais non déployées | 52 |
+| Fonctionnalités présentes uniquement dans le code | 11 |
+| Fonctionnalités développées et testées mais non déployées | 81 |
 | Fonctionnalités en production **sans données réelles** (vides ou démo) | 130 |
-| Fonctionnalités réellement absentes | 255 |
+| Fonctionnalités réellement absentes | 227 |
 | Fonctionnalités nécessitant des données supplémentaires (DATA_REQUIRED) | 24 |
 | Fonctionnalités bloquées par une dépendance | 4 |
 | Doublons confirmés | 7 |
@@ -113,14 +113,14 @@ Répartition des statuts de l'inventaire :
 
 | Statut | Exigences |
 |---|---:|
-| ABSENT | 255 |
-| PARTIAL | 96 |
+| ABSENT | 227 |
+| PARTIAL | 92 |
 | CODE_ONLY | 10 |
 | FRONTEND_READY | 10 |
 | INTEGRATED | 7 |
-| TESTED | 99 |
+| TESTED | 106 |
 | DEPLOYED | 94 |
-| EXPERIMENTAL | 36 |
+| EXPERIMENTAL | 61 |
 | DATA_REQUIRED | 24 |
 | BLOCKED | 4 |
 | NOT_APPLICABLE | 1 |

@@ -35,7 +35,7 @@ FACTS = {
     "F7": "Le Core (comptes, sessions, matchmaking, classement) n'existe pas : docs/planned/core.md. ps-core-protocol (446 lignes, 9 modules de types) n'a aucun consommateur hors de ses propres tests.",
     "F8": "Aucun joueur humain, aucun match humain enregistré pour l'analyse : tous les tests et fixtures sont des matchs de bots.",
     "F9": "Registre de métriques (Project-s-analytics registry.rs, catalogue v3) : 170 métriques, 82 tested, 11 experimental, 77 planned.",
-    "F10": "Phase 2 (mise à jour du 07/12/2026, PR brouillon non fusionnées : analytics#7, website#16, server#15, Project-S#40) : analyse v4, 251 métriques (82 tested, 113 experimental, 22 needs_data, 34 planned) ; moteurs aim.rs, duel.rs, winprob.rs, info.rs, tactics.rs, models.rs, meta.rs ; tests tests/advanced.rs ; ingestion de bout en bout et retraitement 24/24 sur 24 matchs de bots simulés ; modèles win/duel experimental (bots). Rien n'est déployé.",
+    "F10": "Phase 2 (mise à jour du 07/12/2026, PR brouillon non fusionnées : analytics#7, website#16, server#15, Project-S#40) : analyse v4, 251 métriques (82 tested, 113 experimental, 22 needs_data, 34 planned) ; moteurs aim.rs, duel.rs, winprob.rs, info.rs, tactics.rs, models.rs, meta.rs ; tests tests/advanced.rs ; ingestion de bout en bout et retraitement 24/24 sur 24 matchs de bots simulés ; modèles win/duel experimental (bots). Rien n'est déployé. Suite (même jour) : 301 métriques (270 calculées), sous-scores S-* (scores.rs), timeline annotée, méta étendue (rôles, versions, équilibrage, explorateur, classement), profils (radar, records, S-Consistency, S-Growth, comparaison).",
 }
 
 # code: (domain name, default complexity, default priority, depends on domains, lines)
@@ -154,7 +154,7 @@ Tracking | EXPERIMENTAL | 22201 | analytics | F10 ; aim::tracking (retard par d�
 Crosshair Placement | EXPERIMENTAL | 211F1 | analytics | crosshair : 4 tested, 3 experimental, 3 planned | pré-visée sans modèle de visibilité complet
 Recoil | EXPERIMENTAL | 222F1 | analytics | F10 ; aim::shot_errors, sprays : compensation, vertical/horizontal, surcompensation, transferts | — | M | P2
 Movement | TESTED | 221F1 | analytics | movement : 12 tested, 1 experimental, 4 planned | peek et routes non mesurés
-Positioning | ABSENT | 10000 | analytics | positioning : 6 planned | nécessite une représentation de carte (zones, navmesh) | L | P2
+Positioning | EXPERIMENTAL | 11101 | analytics | F10 ; isolement, exposition multiple, espacement (positioning.nearest_teammate_distance), hauteur | pas de zones nommées (navmesh) | L | P2
 Duel Efficiency | DATA_REQUIRED | 222F1 | analytics,website | F10 ; duel.rs (duels, matrice), xD/DAE avec modèle duel | modèle experimental : 200 matchs humains requis (F8)
 Opening | TESTED | 221F1 | analytics | opening/entry 4 tested | —
 Trading | EXPERIMENTAL | 222F1 | analytics | F10 ; réaction à l'échange censurée, faisabilité par ligne de vue | — | M | P2
@@ -168,15 +168,15 @@ Space Creation | EXPERIMENTAL | 11101 | analytics | F10 ; tactics::space (sans z
 Teamplay | EXPERIMENTAL | 22201 | analytics,website | F10 ; TIS (tactics::interference), non accusatoire | — | L | P2
 Communication | ABSENT | 00000 | — | teamplay/comms planned ; ni chat vocal ni ping dans le jeu | aucun canal instrumenté | L | P3
 Objectives | EXPERIMENTAL | 21201 | analytics | F10 ; poses, désamorçages, post-plant | — | S | P1
-Adaptability | ABSENT | 10000 | analytics | adaptability : 2 planned | — | M | P3
-Predictability | ABSENT | 10000 | analytics | adaptability/predictability planned | — | M | P3
+Adaptability | EXPERIMENTAL | 21201 | analytics | F10 ; KAST après défaite / victoire / série (formulas::kast_after_a_loss_a_win_and_a_losing_streak) | — | M | P3
+Predictability | EXPERIMENTAL | 21201 | analytics | F10 ; morts et kills au même endroit (indicateur indirect, 400 u) | navmesh pour des positions nommées | M | P3
 Consistency | TESTED | 221F1 | analytics | general/consistency 2 tested | —
 Win Impact | DATA_REQUIRED | 22201 | analytics,website | F10 ; WPA conservée (Shapley exact), test wpa_is_conserved_round_by_round | modèle win experimental (F8) | L | P2
 Technical Performance | ABSENT | 10000 | analytics | technical : 4 planned ; pas de télémétrie client dans le replay | — | M | P2
-Learning & Progression | ABSENT | 10000 | analytics | progression : 2 planned | — | M | P2
+Learning & Progression | EXPERIMENTAL | 22201 | website | F10 ; S-Growth (Theil–Sen + intervalle de Sen) côté serveur, PlayerScoresTest | — | M | P2
 Contexte des kills (distance, pénétration, fumée, flash) | TESTED | 221F1 | analytics | kills : 10 tested | —
 Usage des armes | TESTED | 221F1 | analytics | weapons/usage 2 tested | —
-Couverture 300–500 métriques | PARTIAL | 21100 | analytics | F10 : 217 calculées sur 251 déclarées, sans doublon | il manque au moins 49 déclarations ; zones de carte et télémétrie client nécessaires | XL | P1
+Couverture 300–500 métriques | PARTIAL | 21100 | analytics | F10 : 301 déclarées dont 270 calculées, sans doublon (catalogue généré, matrice de traçabilité) | 31 prévues bloquées (navmesh, télémétrie client, communications, données humaines) | XL | P1
 """)
 
 DOMAINS["E"] = ("Algorithmes propriétaires", "L", "P2", ["D", "H"], """
@@ -204,35 +204,35 @@ Information State Engine | EXPERIMENTAL | 21201 | analytics | F10 ; info.rs Info
 Decision Intelligence | DATA_REQUIRED | 11101 | analytics | F10 ; modèle win_limited (information de l'interface) | F8 | XL | P3
 Counterfactual Analysis | EXPERIMENTAL | 222F1 | sim,analytics,website | ps-sim-net branch.rs (divergence déterministe) ; whatif.rs ; « Et si ? » (website#13) | bots uniquement
 Death Cause Analysis | EXPERIMENTAL | 22201 | analytics,website | F10 ; tactics::death_causes, multi-facteurs avec preuves, « undetermined » sans preuve | confiance = force de règle, non calibrée | L | P2
-Adaptability Engine | ABSENT | 00000 | — | — | — | L | P3
+Adaptability Engine | EXPERIMENTAL | 21201 | analytics | F10 ; adapt.* (stats.rs, extra/adv) | — | L | P3
 Teamplay Intelligence | EXPERIMENTAL | 21201 | analytics | F10 ; TIS | — | L | P3
-Learning Engine | ABSENT | 00000 | — | — | — | L | P3
+Learning Engine | PARTIAL | 11101 | website | F10 ; S-Growth | pas de transfert entraînement → match | L | P3
 Technical Performance Engine | ABSENT | 00000 | — | pas de FPS, ping ni pertes dans le replay | — | M | P2
 Query Planner | TESTED | 221F1 | website | App\\Hub\\HubQuery ; useHubData (dédoublonnage) | agrégation PHP à la requête
-Normalisation contextuelle | ABSENT | 00000 | — | aucune normalisation par carte, rôle ou rang | — | M | P2
+Normalisation contextuelle | EXPERIMENTAL | 22201 | analytics | F10 ; sous-scores relatifs au lobby du match (scores.rs) | référence = population de la pool quand les données humaines existeront | M | P2
 Intervalles d'incertitude | TESTED | 221F1 | analytics,website | inference.rs ; App\\Stats\\Inference ; vecteurs partagés tests/vectors/inference.json | —
 Calibration | DATA_REQUIRED | 21101 | analytics | F10 ; Brier, log loss, AUC, pente/ordonnée, fiabilité, bootstrap par match (models.rs) | aucune donnée humaine (F8) | L | P2
 Reprocessing historique | TESTED | 22201 | analytics | F10 ; ps-analyze ingest reprocess --all (24/24) | non déployé | M | P2
-Gestion du cold start | ABSENT | 00000 | — | 0 occurrence | — | M | P3
+Gestion du cold start | EXPERIMENTAL | 21201 | analytics,website | F10 ; S-Rating 0.2 rétréci (a priori 10 rounds), minimums d'échantillon (5 matchs constance, 8 progression), fiabilité affichée | — | M | P3
 Détection des dérives | EXPERIMENTAL | 21101 | analytics | F10 ; models drift (PSI, Brier) | — | M | P3
 Protection contre le farming | EXPERIMENTAL | 21101 | analytics | F10 ; S-Rating 0.2 : kill de farm = 0,5 ; identité vérifiée requise pour l'officiel | — | M | P2
 """)
 
 DOMAINS["F"] = ("Scores et modèles", "L", "P2", ["D", "E"], """
 S-Rating | EXPERIMENTAL | 222F1 | analytics,website | F10 ; rating.rs 0.2-uncalibrated : borné, sans double comptage, anti-farm, rétréci (10 rounds) | poids non ajustés (F8) | M | P1
-S-Aim | ABSENT | 00000 | — | rating/components planned | — | M | P2
-S-Movement | ABSENT | 00000 | — | — | — | M | P2
-S-Position | ABSENT | 00000 | — | — | — | M | P3
-S-Impact | ABSENT | 00000 | — | — | — | M | P2
-S-Decision | ABSENT | 00000 | — | — | — | M | P3
-S-Space | ABSENT | 00000 | — | — | — | M | P3
-S-Team | ABSENT | 00000 | — | — | — | M | P3
-S-Awareness | ABSENT | 00000 | — | — | — | M | P3
-S-Utility | ABSENT | 00000 | — | — | — | M | P2
-S-Economy | ABSENT | 00000 | — | — | — | M | P3
-S-Adapt | ABSENT | 00000 | — | — | — | M | P3
-S-Consistency | ABSENT | 00000 | — | — | — | M | P3
-S-Growth | ABSENT | 00000 | — | — | — | M | P3
+S-Aim | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs (7 composantes, relatif au lobby), radar du profil | non calibré | M | P2
+S-Movement | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs | non calibré | M | P2
+S-Position | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs | sans navmesh | M | P3
+S-Impact | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs (sans modèle) | — | M | P2
+S-Decision | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs | — | M | P3
+S-Space | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs | — | M | P3
+S-Team | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs | — | M | P3
+S-Awareness | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs ; absent quand tout le lobby vaut 0 (bots) | — | M | P3
+S-Utility | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs | — | M | P2
+S-Economy | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs | — | M | P3
+S-Adapt | EXPERIMENTAL | 22201 | analytics,website | F10 ; scores.rs | — | M | P3
+S-Consistency | EXPERIMENTAL | 22201 | website | F10 ; 1 − MAD/médiane du S-Rating 0.2 par match (PlayerScores) | — | M | P3
+S-Growth | EXPERIMENTAL | 22201 | website | F10 ; pente de Theil–Sen pour 10 matchs, intervalle de Sen | — | M | P3
 Expected Duel — xD | DATA_REQUIRED | 22201 | analytics | F10 ; modèle duel (12 variables), xD symétrisé | experimental (bots) | L | P2
 Expected Round — xR | DATA_REQUIRED | 22201 | analytics,website | F10 ; modèle win (9 variables) | experimental (bots) | L | P2
 Expected Clutch — xC | DATA_REQUIRED | 22201 | analytics | F10 ; expected_clutches | experimental (bots) | L | P3
@@ -247,13 +247,13 @@ DOMAINS["G"] = ("Profils et analyses des matchs", "M", "P1", ["D", "N"], """
 Profils publics | FRONTEND_READY | 221F0 | website | /{locale}/players/{steamId} (opt-in) ; PlayerSpaceTest | aucune donnée liable (F3) | M | P0
 Profils privés (espace joueur) | FRONTEND_READY | 222F1 | website | /{locale}/app ; Steam OpenID (redirection vérifiée en production) ; mode démo (24 matchs de bots) | aucune donnée réelle (F3) | M | P0
 Historique des matchs | FRONTEND_READY | 221F1 | website | MatchList, /app/matches/{id} | idem
-Comparaison des joueurs | PARTIAL | 110F0 | website | widget compare (période vs période) | pas de comparaison entre deux joueurs | M | P2
-Radar de compétences | ABSENT | 00000 | website | 0 occurrence | — | S | P2
-Progression | PARTIAL | 111F1 | website | widget trend | — | S | P2
-Records | ABSENT | 00000 | — | — | — | S | P3
+Comparaison des joueurs | TESTED | 222F1 | website | F10 ; /players/{a}/vs/{b} (profils publics, radar superposé), PlayerSpaceTest | — | M | P2
+Radar de compétences | TESTED | 22201 | website | F10 ; PlayerScores::radar, composant Radar | — | S | P2
+Progression | TESTED | 222F1 | website | F10 ; S-Growth + widget trend | — | S | P2
+Records | TESTED | 22201 | website | F10 ; PlayerScores::records (échantillon minimal) | — | S | P3
 Scoreboards personnalisables | PARTIAL | 111F1 | website | scoreboard de la page match | colonnes fixes | S | P3
 Statistiques par round | TESTED | 221F1 | analytics,website | rounds[] de match.json | —
-Timeline | PARTIAL | 111F1 | website | timeline du lecteur (kills par round) | pas de timeline annotée (MP §15.2) | M | P2
+Timeline | TESTED | 222F1 | analytics,website | F10 ; timeline.rs, test advanced::timeline_states_facts_and_swings_need_a_model ; MatchAdvanced | — | M | P2
 Heatmaps | EXPERIMENTAL | 22201 | analytics,website | F10 ; cellules comptées par l'analyse, rendues en SVG (MatchAdvanced.tsx) | — | M | P2
 Matrice des duels | TESTED | 22201 | analytics,website | F10 ; adv::duel_matrix ; test advanced.rs | — | S | P2
 Probabilité de victoire | DATA_REQUIRED | 22201 | analytics,website | F10 ; courbe par round avec statut du modèle | experimental (bots) | L | P2
@@ -445,7 +445,7 @@ Profil Content Creator | TESTED | 221F1 | website | presets.json creator | —
 Profil Minimalist | TESTED | 221F1 | website | presets.json minimalist | —
 Profil Ultimate | TESTED | 221F1 | website | presets.json ultimate | —
 Profil Blank Canvas | TESTED | 221F1 | website | presets.json blank | —
-Profil Utility Specialist | ABSENT | 00000 | website | presets.json : 16 profils, pas d'utility | — | S | P2
+Profil Utility Specialist | TESTED | 22201 | website | F10 ; presets.json utility ; HubTest (17 profils) | — | S | P2
 """)
 
 DOMAINS["O"] = ("Meta Analytics", "L", "P2", ["D", "B"], """
@@ -453,18 +453,18 @@ Statistiques globales | EXPERIMENTAL | 22201 | analytics,website | F10 ; meta.js
 Statistiques des armes | EXPERIMENTAL | 22201 | analytics,website | F10 ; part des kills, HS, précision, dégâts par tir, avec intervalles groupés | — | M | P2
 Statistiques des maps | EXPERIMENTAL | 22201 | analytics,website | F10 ; victoires attaque, poses, post-plant par carte | — | M | P2
 Statistiques des équipements | EXPERIMENTAL | 22201 | analytics,website | F10 ; confrontations d'achats, courbe d'écart d'équipement | — | M | P3
-Statistiques des positions | PARTIAL | 11101 | analytics | F10 ; death_cells dans meta.json | non affiché ; pas de zones | L | P3
+Statistiques des positions | PARTIAL | 21101 | analytics,website | F10 ; heatmap communautaire des morts affichée sur /meta | pas de zones | L | P3
 Statistiques des stratégies | ABSENT | 00000 | — | — | — | XL | P3
 Statistiques par rang | BLOCKED | 00000 | — | pas de rangs (domaine B) | — | M | P3
-Statistiques par rôle | ABSENT | 00000 | — | — | — | M | P3
+Statistiques par rôle | EXPERIMENTAL | 22201 | analytics,website | F10 ; meta.roles | — | M | P3
 Statistiques par côté | EXPERIMENTAL | 22201 | analytics,website | F10 ; victoires de l'attaque par carte et global | — | S | P3
 Tendances | EXPERIMENTAL | 21201 | analytics,website | F10 ; volumes par mois | — | M | P3
-Comparaisons entre patchs | PARTIAL | 11101 | analytics,website | F10 ; volumes par version seulement | pas de taux par version | M | P3
+Comparaisons entre patchs | EXPERIMENTAL | 22201 | analytics,website | F10 ; meta.by_version (victoires de l'attaque, part des kills par arme) | — | M | P3
 Comparaisons entre saisons | BLOCKED | 00000 | — | pas de saisons (domaine B) | — | M | P3
-Classements (meta) | ABSENT | 00000 | — | — | — | M | P3
-Heatmaps communautaires | PARTIAL | 11101 | analytics | F10 ; death_cells agrégées | non affichées | L | P3
-Explorateur statistique avancé | ABSENT | 00000 | — | — | — | L | P3
-Dashboard d'équilibrage pour les développeurs | ABSENT | 00000 | — | — | — | M | P2
+Classements (meta) | TESTED | 22201 | analytics,website | F10 ; meta.leaderboard (pool officielle, comptes vérifiés, ≥ 200 rounds) ; nom seulement pour un profil public (MatchesTest) | aucun compte vérifié pour l'instant | M | P3
+Heatmaps communautaires | EXPERIMENTAL | 22201 | analytics,website | F10 ; death_cells affichées sur /meta | — | L | P3
+Explorateur statistique avancé | EXPERIMENTAL | 22201 | analytics,website | F10 ; meta.metrics (chaque métrique ratio/médiane, globale et par carte) | — | L | P3
+Dashboard d'équilibrage pour les développeurs | EXPERIMENTAL | 22201 | analytics,website | F10 ; meta.balance (intervalle qui exclut 50 %), kills par achat | — | M | P2
 """)
 
 DOMAINS["P"] = ("Smart Lineup Engine", "M", "P2", ["A"], """

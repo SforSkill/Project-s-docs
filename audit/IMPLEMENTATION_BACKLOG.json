@@ -2179,26 +2179,27 @@
    "id": "BL-080",
    "registry_id": "D-009",
    "domain": "D",
-   "title": "Positioning : ABSENT → suivant",
+   "title": "Positioning : EXPERIMENTAL → suivant",
    "types": [
-    "absent",
-    "tests_missing"
+    "algorithm_calibration"
    ],
    "priority": "P2",
    "complexity": "L",
    "repos": [
     "analytics"
    ],
-   "current_status": "ABSENT",
-   "current_levels": "10000",
-   "problem": "nécessite une représentation de carte (zones, navmesh)",
-   "evidence_now": "positioning : 6 planned",
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "11101",
+   "problem": "pas de zones nommées (navmesh)",
+   "evidence_now": "F10 ; isolement, exposition multiple, espacement (positioning.nearest_teammate_distance), hauteur",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Positioning » existe dans le dépôt responsable, est testé et atteignable par un joueur ; corriger : nécessite une représentation de carte (zones, navmesh)",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée ; corriger : pas de zones nommées (navmesh)",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-081",
@@ -2537,51 +2538,53 @@
    "id": "BL-094",
    "registry_id": "D-023",
    "domain": "D",
-   "title": "Adaptability : ABSENT → suivant",
+   "title": "Adaptability : EXPERIMENTAL → suivant",
    "types": [
-    "absent",
-    "tests_missing"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
    "repos": [
     "analytics"
    ],
-   "current_status": "ABSENT",
-   "current_levels": "10000",
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "21201",
    "problem": "—",
-   "evidence_now": "adaptability : 2 planned",
+   "evidence_now": "F10 ; KAST après défaite / victoire / série (formulas::kast_after_a_loss_a_win_and_a_losing_streak)",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Adaptability » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-095",
    "registry_id": "D-024",
    "domain": "D",
-   "title": "Predictability : ABSENT → suivant",
+   "title": "Predictability : EXPERIMENTAL → suivant",
    "types": [
-    "absent",
-    "tests_missing"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
    "repos": [
     "analytics"
    ],
-   "current_status": "ABSENT",
-   "current_levels": "10000",
-   "problem": "—",
-   "evidence_now": "adaptability/predictability planned",
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "21201",
+   "problem": "navmesh pour des positions nommées",
+   "evidence_now": "F10 ; morts et kills au même endroit (indicateur indirect, 400 u)",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Predictability » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée ; corriger : navmesh pour des positions nommées",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-096",
@@ -2664,26 +2667,27 @@
    "id": "BL-099",
    "registry_id": "D-028",
    "domain": "D",
-   "title": "Learning & Progression : ABSENT → suivant",
+   "title": "Learning & Progression : EXPERIMENTAL → suivant",
    "types": [
-    "absent",
-    "tests_missing"
+    "algorithm_calibration"
    ],
    "priority": "P2",
    "complexity": "M",
    "repos": [
-    "analytics"
+    "website"
    ],
-   "current_status": "ABSENT",
-   "current_levels": "10000",
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "progression : 2 planned",
+   "evidence_now": "F10 ; S-Growth (Theil–Sen + intervalle de Sen) côté serveur, PlayerScoresTest",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Learning & Progression » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-100",
@@ -2748,15 +2752,15 @@
    ],
    "current_status": "PARTIAL",
    "current_levels": "21100",
-   "problem": "il manque au moins 49 déclarations ; zones de carte et télémétrie client nécessaires",
-   "evidence_now": "F10 : 217 calculées sur 251 déclarées, sans doublon",
+   "problem": "31 prévues bloquées (navmesh, télémétrie client, communications, données humaines)",
+   "evidence_now": "F10 : 301 déclarées dont 270 calculées, sans doublon (catalogue généré, matrice de traçabilité)",
    "depends_on": [
     "X-P0-04",
     "X-P1-01",
     "FACT:F1",
     "FACT:F10"
    ],
-   "acceptance": "« Couverture 300–500 métriques » couvre toute l'exigence source, tests compris ; corriger : il manque au moins 49 déclarations ; zones de carte et télémétrie client nécessaires",
+   "acceptance": "« Couverture 300–500 métriques » couvre toute l'exigence source, tests compris ; corriger : 31 prévues bloquées (navmesh, télémétrie client, communications, données humaines)",
    "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
   },
   {
@@ -3370,23 +3374,27 @@
    "id": "BL-127",
    "registry_id": "E-025",
    "domain": "E",
-   "title": "Adaptability Engine : ABSENT → suivant",
+   "title": "Adaptability Engine : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "L",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "21201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; adapt.* (stats.rs, extra/adv)",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Adaptability Engine » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-128",
@@ -3418,23 +3426,27 @@
    "id": "BL-129",
    "registry_id": "E-027",
    "domain": "E",
-   "title": "Learning Engine : ABSENT → suivant",
+   "title": "Learning Engine : PARTIAL → suivant",
    "types": [
-    "absent"
+    "partial"
    ],
    "priority": "P3",
    "complexity": "L",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "—",
+   "repos": [
+    "website"
+   ],
+   "current_status": "PARTIAL",
+   "current_levels": "11101",
+   "problem": "pas de transfert entraînement → match",
+   "evidence_now": "F10 ; S-Growth",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Learning Engine » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "« Learning Engine » couvre toute l'exigence source, tests compris ; corriger : pas de transfert entraînement → match",
+   "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
   },
   {
    "id": "BL-130",
@@ -3486,23 +3498,27 @@
    "id": "BL-132",
    "registry_id": "E-030",
    "domain": "E",
-   "title": "Normalisation contextuelle : ABSENT → suivant",
+   "title": "Normalisation contextuelle : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P2",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "aucune normalisation par carte, rôle ou rang",
+   "repos": [
+    "analytics"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
+   "problem": "référence = population de la pool quand les données humaines existeront",
+   "evidence_now": "F10 ; sous-scores relatifs au lobby du match (scores.rs)",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Normalisation contextuelle » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée ; corriger : référence = population de la pool quand les données humaines existeront",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-133",
@@ -3586,23 +3602,28 @@
    "id": "BL-136",
    "registry_id": "E-034",
    "domain": "E",
-   "title": "Gestion du cold start : ABSENT → suivant",
+   "title": "Gestion du cold start : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "21201",
    "problem": "—",
-   "evidence_now": "0 occurrence",
+   "evidence_now": "F10 ; S-Rating 0.2 rétréci (a priori 10 rounds), minimums d'échantillon (5 matchs constance, 8 progression), fiabilité affichée",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Gestion du cold start » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-137",
@@ -3688,287 +3709,350 @@
    "id": "BL-140",
    "registry_id": "F-002",
    "domain": "F",
-   "title": "S-Aim : ABSENT → suivant",
+   "title": "S-Aim : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P2",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "rating/components planned",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
+   "problem": "non calibré",
+   "evidence_now": "F10 ; scores.rs (7 composantes, relatif au lobby), radar du profil",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Aim » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée ; corriger : non calibré",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-141",
    "registry_id": "F-003",
    "domain": "F",
-   "title": "S-Movement : ABSENT → suivant",
+   "title": "S-Movement : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P2",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "—",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
+   "problem": "non calibré",
+   "evidence_now": "F10 ; scores.rs",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Movement » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée ; corriger : non calibré",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-142",
    "registry_id": "F-004",
    "domain": "F",
-   "title": "S-Position : ABSENT → suivant",
+   "title": "S-Position : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "—",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
+   "problem": "sans navmesh",
+   "evidence_now": "F10 ; scores.rs",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Position » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée ; corriger : sans navmesh",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-143",
    "registry_id": "F-005",
    "domain": "F",
-   "title": "S-Impact : ABSENT → suivant",
+   "title": "S-Impact : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P2",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; scores.rs (sans modèle)",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Impact » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-144",
    "registry_id": "F-006",
    "domain": "F",
-   "title": "S-Decision : ABSENT → suivant",
+   "title": "S-Decision : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; scores.rs",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Decision » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-145",
    "registry_id": "F-007",
    "domain": "F",
-   "title": "S-Space : ABSENT → suivant",
+   "title": "S-Space : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; scores.rs",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Space » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-146",
    "registry_id": "F-008",
    "domain": "F",
-   "title": "S-Team : ABSENT → suivant",
+   "title": "S-Team : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; scores.rs",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Team » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-147",
    "registry_id": "F-009",
    "domain": "F",
-   "title": "S-Awareness : ABSENT → suivant",
+   "title": "S-Awareness : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; scores.rs ; absent quand tout le lobby vaut 0 (bots)",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Awareness » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-148",
    "registry_id": "F-010",
    "domain": "F",
-   "title": "S-Utility : ABSENT → suivant",
+   "title": "S-Utility : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P2",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; scores.rs",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Utility » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-149",
    "registry_id": "F-011",
    "domain": "F",
-   "title": "S-Economy : ABSENT → suivant",
+   "title": "S-Economy : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; scores.rs",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Economy » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-150",
    "registry_id": "F-012",
    "domain": "F",
-   "title": "S-Adapt : ABSENT → suivant",
+   "title": "S-Adapt : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; scores.rs",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Adapt » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-151",
    "registry_id": "F-013",
    "domain": "F",
-   "title": "S-Consistency : ABSENT → suivant",
+   "title": "S-Consistency : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; 1 − MAD/médiane du S-Rating 0.2 par match (PlayerScores)",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Consistency » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-152",
    "registry_id": "F-014",
    "domain": "F",
-   "title": "S-Growth : ABSENT → suivant",
+   "title": "S-Growth : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; pente de Theil–Sen pour 10 matchs, intervalle de Sen",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« S-Growth » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-153",
@@ -4264,100 +4348,109 @@
    "id": "BL-164",
    "registry_id": "G-004",
    "domain": "G",
-   "title": "Comparaison des joueurs : PARTIAL → suivant",
+   "title": "Comparaison des joueurs : TESTED → suivant",
    "types": [
-    "partial",
-    "tests_missing"
+    "not_deployed"
    ],
    "priority": "P2",
    "complexity": "M",
    "repos": [
     "website"
    ],
-   "current_status": "PARTIAL",
-   "current_levels": "110F0",
-   "problem": "pas de comparaison entre deux joueurs",
-   "evidence_now": "widget compare (période vs période)",
+   "current_status": "TESTED",
+   "current_levels": "222F1",
+   "problem": "—",
+   "evidence_now": "F10 ; /players/{a}/vs/{b} (profils publics, radar superposé), PlayerSpaceTest",
    "depends_on": [
     "X-P0-03",
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Comparaison des joueurs » couvre toute l'exigence source, tests compris ; corriger : pas de comparaison entre deux joueurs",
-   "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
+   "acceptance": "publié ou déployé, et observé en production",
+   "expected_evidence": "commit déployé (job deploy ou release) et vérification en production"
   },
   {
    "id": "BL-165",
    "registry_id": "G-005",
    "domain": "G",
-   "title": "Radar de compétences : ABSENT → suivant",
+   "title": "Radar de compétences : TESTED → suivant",
    "types": [
-    "absent"
+    "not_deployed"
    ],
    "priority": "P2",
    "complexity": "S",
    "repos": [
     "website"
    ],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "current_status": "TESTED",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "0 occurrence",
+   "evidence_now": "F10 ; PlayerScores::radar, composant Radar",
    "depends_on": [
     "X-P0-03",
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Radar de compétences » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "publié ou déployé, et observé en production",
+   "expected_evidence": "commit déployé (job deploy ou release) et vérification en production"
   },
   {
    "id": "BL-166",
    "registry_id": "G-006",
    "domain": "G",
-   "title": "Progression : PARTIAL → suivant",
+   "title": "Progression : TESTED → suivant",
    "types": [
-    "partial"
+    "not_deployed"
    ],
    "priority": "P2",
    "complexity": "S",
    "repos": [
     "website"
    ],
-   "current_status": "PARTIAL",
-   "current_levels": "111F1",
+   "current_status": "TESTED",
+   "current_levels": "222F1",
    "problem": "—",
-   "evidence_now": "widget trend",
+   "evidence_now": "F10 ; S-Growth + widget trend",
    "depends_on": [
     "X-P0-03",
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Progression » couvre toute l'exigence source, tests compris",
-   "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
+   "acceptance": "publié ou déployé, et observé en production",
+   "expected_evidence": "commit déployé (job deploy ou release) et vérification en production"
   },
   {
    "id": "BL-167",
    "registry_id": "G-007",
    "domain": "G",
-   "title": "Records : ABSENT → suivant",
+   "title": "Records : TESTED → suivant",
    "types": [
-    "absent"
+    "not_deployed"
    ],
    "priority": "P3",
    "complexity": "S",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "website"
+   ],
+   "current_status": "TESTED",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; PlayerScores::records (échantillon minimal)",
    "depends_on": [
     "X-P0-03",
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Records » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "publié ou déployé, et observé en production",
+   "expected_evidence": "commit déployé (job deploy ou release) et vérification en production"
   },
   {
    "id": "BL-168",
@@ -4414,26 +4507,29 @@
    "id": "BL-170",
    "registry_id": "G-010",
    "domain": "G",
-   "title": "Timeline : PARTIAL → suivant",
+   "title": "Timeline : TESTED → suivant",
    "types": [
-    "partial"
+    "not_deployed"
    ],
    "priority": "P2",
    "complexity": "M",
    "repos": [
+    "analytics",
     "website"
    ],
-   "current_status": "PARTIAL",
-   "current_levels": "111F1",
-   "problem": "pas de timeline annotée (MP §15.2)",
-   "evidence_now": "timeline du lecteur (kills par round)",
+   "current_status": "TESTED",
+   "current_levels": "222F1",
+   "problem": "—",
+   "evidence_now": "F10 ; timeline.rs, test advanced::timeline_states_facts_and_swings_need_a_model ; MatchAdvanced",
    "depends_on": [
     "X-P0-03",
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Timeline » couvre toute l'exigence source, tests compris ; corriger : pas de timeline annotée (MP §15.2)",
-   "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
+   "acceptance": "publié ou déployé, et observé en production",
+   "expected_evidence": "commit déployé (job deploy ou release) et vérification en production"
   },
   {
    "id": "BL-171",
@@ -8336,26 +8432,28 @@
    "id": "BL-340",
    "registry_id": "N-054",
    "domain": "N",
-   "title": "Profil Utility Specialist : ABSENT → suivant",
+   "title": "Profil Utility Specialist : TESTED → suivant",
    "types": [
-    "absent"
+    "not_deployed"
    ],
    "priority": "P2",
    "complexity": "S",
    "repos": [
     "website"
    ],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "current_status": "TESTED",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "presets.json : 16 profils, pas d'utility",
+   "evidence_now": "F10 ; presets.json utility ; HubTest (17 profils)",
    "depends_on": [
     "X-P0-03",
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Profil Utility Specialist » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "publié ou déployé, et observé en production",
+   "expected_evidence": "commit déployé (job deploy ou release) et vérification en production"
   },
   {
    "id": "BL-341",
@@ -8485,12 +8583,13 @@
    "priority": "P3",
    "complexity": "L",
    "repos": [
-    "analytics"
+    "analytics",
+    "website"
    ],
    "current_status": "PARTIAL",
-   "current_levels": "11101",
-   "problem": "non affiché ; pas de zones",
-   "evidence_now": "F10 ; death_cells dans meta.json",
+   "current_levels": "21101",
+   "problem": "pas de zones",
+   "evidence_now": "F10 ; heatmap communautaire des morts affichée sur /meta",
    "depends_on": [
     "X-P0-01",
     "X-P0-04",
@@ -8499,7 +8598,7 @@
     "FACT:F1",
     "FACT:F10"
    ],
-   "acceptance": "« Statistiques des positions » couvre toute l'exigence source, tests compris ; corriger : non affiché ; pas de zones",
+   "acceptance": "« Statistiques des positions » couvre toute l'exigence source, tests compris ; corriger : pas de zones",
    "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
   },
   {
@@ -8554,25 +8653,30 @@
    "id": "BL-348",
    "registry_id": "O-008",
    "domain": "O",
-   "title": "Statistiques par rôle : ABSENT → suivant",
+   "title": "Statistiques par rôle : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; meta.roles",
    "depends_on": [
     "X-P0-01",
     "X-P0-04",
     "X-P1-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Statistiques par rôle » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-349",
@@ -8636,9 +8740,9 @@
    "id": "BL-351",
    "registry_id": "O-011",
    "domain": "O",
-   "title": "Comparaisons entre patchs : PARTIAL → suivant",
+   "title": "Comparaisons entre patchs : EXPERIMENTAL → suivant",
    "types": [
-    "partial"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "M",
@@ -8646,10 +8750,10 @@
     "analytics",
     "website"
    ],
-   "current_status": "PARTIAL",
-   "current_levels": "11101",
-   "problem": "pas de taux par version",
-   "evidence_now": "F10 ; volumes par version seulement",
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
+   "problem": "—",
+   "evidence_now": "F10 ; meta.by_version (victoires de l'attaque, part des kills par arme)",
    "depends_on": [
     "X-P0-01",
     "X-P0-04",
@@ -8658,8 +8762,8 @@
     "FACT:F1",
     "FACT:F10"
    ],
-   "acceptance": "« Comparaisons entre patchs » couvre toute l'exigence source, tests compris ; corriger : pas de taux par version",
-   "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-352",
@@ -8689,43 +8793,20 @@
    "id": "BL-353",
    "registry_id": "O-013",
    "domain": "O",
-   "title": "Classements (meta) : ABSENT → suivant",
+   "title": "Classements (meta) : TESTED → suivant",
    "types": [
-    "absent"
+    "not_deployed"
    ],
    "priority": "P3",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "—",
-   "depends_on": [
-    "X-P0-01",
-    "X-P0-04",
-    "X-P1-01",
-    "X-P1-03"
-   ],
-   "acceptance": "« Classements (meta) » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
-  },
-  {
-   "id": "BL-354",
-   "registry_id": "O-014",
-   "domain": "O",
-   "title": "Heatmaps communautaires : PARTIAL → suivant",
-   "types": [
-    "partial"
-   ],
-   "priority": "P3",
-   "complexity": "L",
    "repos": [
-    "analytics"
+    "analytics",
+    "website"
    ],
-   "current_status": "PARTIAL",
-   "current_levels": "11101",
-   "problem": "non affichées",
-   "evidence_now": "F10 ; death_cells agrégées",
+   "current_status": "TESTED",
+   "current_levels": "22201",
+   "problem": "aucun compte vérifié pour l'instant",
+   "evidence_now": "F10 ; meta.leaderboard (pool officielle, comptes vérifiés, ≥ 200 rounds) ; nom seulement pour un profil public (MatchesTest)",
    "depends_on": [
     "X-P0-01",
     "X-P0-04",
@@ -8734,56 +8815,95 @@
     "FACT:F1",
     "FACT:F10"
    ],
-   "acceptance": "« Heatmaps communautaires » couvre toute l'exigence source, tests compris ; corriger : non affichées",
-   "expected_evidence": "PR fusionnée, tests couvrant le cas manquant"
+   "acceptance": "publié ou déployé, et observé en production ; corriger : aucun compte vérifié pour l'instant",
+   "expected_evidence": "commit déployé (job deploy ou release) et vérification en production"
+  },
+  {
+   "id": "BL-354",
+   "registry_id": "O-014",
+   "domain": "O",
+   "title": "Heatmaps communautaires : EXPERIMENTAL → suivant",
+   "types": [
+    "algorithm_calibration"
+   ],
+   "priority": "P3",
+   "complexity": "L",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
+   "problem": "—",
+   "evidence_now": "F10 ; death_cells affichées sur /meta",
+   "depends_on": [
+    "X-P0-01",
+    "X-P0-04",
+    "X-P1-01",
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F10"
+   ],
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-355",
    "registry_id": "O-015",
    "domain": "O",
-   "title": "Explorateur statistique avancé : ABSENT → suivant",
+   "title": "Explorateur statistique avancé : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P3",
    "complexity": "L",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; meta.metrics (chaque métrique ratio/médiane, globale et par carte)",
    "depends_on": [
     "X-P0-01",
     "X-P0-04",
     "X-P1-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Explorateur statistique avancé » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-356",
    "registry_id": "O-016",
    "domain": "O",
-   "title": "Dashboard d'équilibrage pour les développeurs : ABSENT → suivant",
+   "title": "Dashboard d'équilibrage pour les développeurs : EXPERIMENTAL → suivant",
    "types": [
-    "absent"
+    "algorithm_calibration"
    ],
    "priority": "P2",
    "complexity": "M",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
+   "repos": [
+    "analytics",
+    "website"
+   ],
+   "current_status": "EXPERIMENTAL",
+   "current_levels": "22201",
    "problem": "—",
-   "evidence_now": "—",
+   "evidence_now": "F10 ; meta.balance (intervalle qui exclut 50 %), kills par achat",
    "depends_on": [
     "X-P0-01",
     "X-P0-04",
     "X-P1-01",
-    "X-P1-03"
+    "X-P1-03",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Dashboard d'équilibrage pour les développeurs » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
    "id": "BL-357",
