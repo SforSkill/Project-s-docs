@@ -1,0 +1,1643 @@
+id;spec;section;section_title;requirement
+MP-00-001;MP;0;Mission principale;Counter-Strike : expérience de jeu compétitive.
+MP-00-002;MP;0;Mission principale;FACEIT : matchmaking, classement et compétition.
+MP-00-003;MP;0;Mission principale;Leetify : statistiques avancées et coaching.
+MP-00-004;MP;0;Mission principale;DPM.lol : exploration statistique et comparaison.
+MP-00-005;MP;0;Mission principale;Scope.gg : analyse visuelle des parties.
+MP-00-006;MP;0;Mission principale;CSStats : historique et profils joueurs.
+MP-00-007;MP;0;Mission principale;HLTV : statistiques compétitives et esport.
+MP-00-008;MP;0;Mission principale;Aim Lab : entraînement et progression.
+MP-00-009;MP;0;Mission principale;CStonx : analyse, scouting, interfaces statistiques, outils tactiques et expérience utilisateur.
+MP-01-001;MP;1;Audit initial de l'écosystème;project-s
+MP-01-002;MP;1;Audit initial de l'écosystème;project-s-engine
+MP-01-003;MP;1;Audit initial de l'écosystème;project-s-simulation
+MP-01-004;MP;1;Audit initial de l'écosystème;project-s-netcode
+MP-01-005;MP;1;Audit initial de l'écosystème;project-s-protocol
+MP-01-006;MP;1;Audit initial de l'écosystème;project-s-server
+MP-01-007;MP;1;Audit initial de l'écosystème;project-s-content
+MP-01-008;MP;1;Audit initial de l'écosystème;project-s-docs
+MP-01-009;MP;1;Audit initial de l'écosystème;project-s-lab
+MP-01-010;MP;1;Audit initial de l'écosystème;project-s-infra
+MP-01-011;MP;1;Audit initial de l'écosystème;Tout autre dépôt existant relatif au site, aux services, aux outils, à l'authentification, à l'administration ou aux futures fonctionnalités.
+MP-01-012;MP;1;Audit initial de l'écosystème;L'architecture actuelle.
+MP-01-013;MP;1;Audit initial de l'écosystème;Les dépendances inter-dépôts.
+MP-01-014;MP;1;Audit initial de l'écosystème;Les contrats réseau.
+MP-01-015;MP;1;Audit initial de l'écosystème;Les formats de données.
+MP-01-016;MP;1;Audit initial de l'écosystème;Les événements de simulation.
+MP-01-017;MP;1;Audit initial de l'écosystème;Les configurations des armes.
+MP-01-018;MP;1;Audit initial de l'écosystème;Les formats des maps.
+MP-01-019;MP;1;Audit initial de l'écosystème;Les modèles et animations.
+MP-01-020;MP;1;Audit initial de l'écosystème;Le système de replay existant, s'il existe.
+MP-01-021;MP;1;Audit initial de l'écosystème;Le fonctionnement des serveurs.
+MP-01-022;MP;1;Audit initial de l'écosystème;Le matchmaking et les comptes.
+MP-01-023;MP;1;Audit initial de l'écosystème;Le site officiel.
+MP-01-024;MP;1;Audit initial de l'écosystème;Les bases de données.
+MP-01-025;MP;1;Audit initial de l'écosystème;Les pipelines CI/CD.
+MP-01-026;MP;1;Audit initial de l'écosystème;Les tests.
+MP-01-027;MP;1;Audit initial de l'écosystème;Les performances.
+MP-01-028;MP;1;Audit initial de l'écosystème;La sécurité.
+MP-01-029;MP;1;Audit initial de l'écosystème;Les possibilités de mutualisation du code.
+MP-02-001;MP;2;Benchmark approfondi de CStonx;Page d'accueil.
+MP-02-002;MP;2;Benchmark approfondi de CStonx;Recherche globale.
+MP-02-003;MP;2;Benchmark approfondi de CStonx;Profils joueurs.
+MP-02-004;MP;2;Benchmark approfondi de CStonx;Statistiques individuelles.
+MP-02-005;MP;2;Benchmark approfondi de CStonx;Historique des matchs.
+MP-02-006;MP;2;Benchmark approfondi de CStonx;Analyse détaillée des matchs.
+MP-02-007;MP;2;Benchmark approfondi de CStonx;Comparaison des joueurs.
+MP-02-008;MP;2;Benchmark approfondi de CStonx;Scouting.
+MP-02-009;MP;2;Benchmark approfondi de CStonx;Statistiques par arme.
+MP-02-010;MP;2;Benchmark approfondi de CStonx;Statistiques par map.
+MP-02-011;MP;2;Benchmark approfondi de CStonx;Analyse des duels.
+MP-02-012;MP;2;Benchmark approfondi de CStonx;Économie.
+MP-02-013;MP;2;Benchmark approfondi de CStonx;Heatmaps.
+MP-02-014;MP;2;Benchmark approfondi de CStonx;Analyse des ouvertures.
+MP-02-015;MP;2;Benchmark approfondi de CStonx;Impact des joueurs.
+MP-02-016;MP;2;Benchmark approfondi de CStonx;Replays 2D.
+MP-02-017;MP;2;Benchmark approfondi de CStonx;Navigation temporelle.
+MP-02-018;MP;2;Benchmark approfondi de CStonx;Événements de partie.
+MP-02-019;MP;2;Benchmark approfondi de CStonx;Visualisation des trajectoires.
+MP-02-020;MP;2;Benchmark approfondi de CStonx;Analyse des grenades.
+MP-02-021;MP;2;Benchmark approfondi de CStonx;Nade solver.
+MP-02-022;MP;2;Benchmark approfondi de CStonx;Clips et highlights.
+MP-02-023;MP;2;Benchmark approfondi de CStonx;Espaces équipes.
+MP-02-024;MP;2;Benchmark approfondi de CStonx;Playbooks.
+MP-02-025;MP;2;Benchmark approfondi de CStonx;Filtres.
+MP-02-026;MP;2;Benchmark approfondi de CStonx;Composants graphiques.
+MP-02-027;MP;2;Benchmark approfondi de CStonx;Graphiques et visualisations.
+MP-02-028;MP;2;Benchmark approfondi de CStonx;Responsive design.
+MP-02-029;MP;2;Benchmark approfondi de CStonx;Navigation.
+MP-02-030;MP;2;Benchmark approfondi de CStonx;Guided tours.
+MP-02-031;MP;2;Benchmark approfondi de CStonx;Préférences utilisateur.
+MP-02-032;MP;2;Benchmark approfondi de CStonx;Performances.
+MP-02-033;MP;2;Benchmark approfondi de CStonx;SEO.
+MP-02-034;MP;2;Benchmark approfondi de CStonx;Son utilité pour Project S.
+MP-02-035;MP;2;Benchmark approfondi de CStonx;Les données nécessaires.
+MP-02-036;MP;2;Benchmark approfondi de CStonx;Les composants éventuellement réutilisables.
+MP-02-037;MP;2;Benchmark approfondi de CStonx;Les améliorations rendues possibles par le contrôle natif du moteur.
+MP-02-038;MP;2;Benchmark approfondi de CStonx;Les limites de l'implémentation actuelle.
+MP-02-039;MP;2;Benchmark approfondi de CStonx;La meilleure manière de l'intégrer à Project S.
+MP-03-001;MP;3;Benchmark des plateformes concurrentes;https://dpm.lol
+MP-03-002;MP;3;Benchmark des plateformes concurrentes;https://leetify.com
+MP-03-003;MP;3;Benchmark des plateformes concurrentes;https://scope.gg
+MP-03-004;MP;3;Benchmark des plateformes concurrentes;https://csstats.gg
+MP-03-005;MP;3;Benchmark des plateformes concurrentes;https://faceit.com
+MP-03-006;MP;3;Benchmark des plateformes concurrentes;https://hltv.org
+MP-03-007;MP;3;Benchmark des plateformes concurrentes;https://aimlabs.com
+MP-03-008;MP;3;Benchmark des plateformes concurrentes;https://playvalorant.com
+MP-03-009;MP;3;Benchmark des plateformes concurrentes;https://www.counter-strike.net
+MP-03-010;MP;3;Benchmark des plateformes concurrentes;https://www.reachthefinals.com
+MP-04-001;MP;4;Vision produit globale;Play.
+MP-04-002;MP;4;Vision produit globale;Insights.
+MP-04-003;MP;4;Vision produit globale;Coach.
+MP-04-004;MP;4;Vision produit globale;Meta.
+MP-04-005;MP;4;Vision produit globale;Academy.
+MP-04-006;MP;4;Vision produit globale;Replay.
+MP-04-007;MP;4;Vision produit globale;Competitive.
+MP-04-008;MP;4;Vision produit globale;Teams.
+MP-04-009;MP;4;Vision produit globale;Esports.
+MP-04-010;MP;4;Vision produit globale;Community.
+MP-04-011;MP;4;Vision produit globale;Game Intel.
+MP-04-012;MP;4;Vision produit globale;Development.
+MP-04-013;MP;4;Vision produit globale;Une authentification commune.
+MP-04-014;MP;4;Vision produit globale;Un profil utilisateur commun.
+MP-04-015;MP;4;Vision produit globale;Une recherche globale.
+MP-04-016;MP;4;Vision produit globale;Un design system commun.
+MP-04-017;MP;4;Vision produit globale;Une navigation cohérente.
+MP-04-018;MP;4;Vision produit globale;Des préférences synchronisées.
+MP-04-019;MP;4;Vision produit globale;Des données issues des mêmes sources autoritatives.
+MP-04-020;MP;4;Vision produit globale;Des liens contextuels entre fonctionnalités.
+MP-04-021;MP;4;Vision produit globale;Le site vitrine destiné à l'acquisition.
+MP-04-022;MP;4;Vision produit globale;Les statistiques publiques.
+MP-04-023;MP;4;Vision produit globale;L'espace personnel.
+MP-04-024;MP;4;Vision produit globale;Les outils d'entraînement.
+MP-04-025;MP;4;Vision produit globale;L'espace compétitif.
+MP-04-026;MP;4;Vision produit globale;L'administration interne.
+MP-05-001;MP;5;Page d'accueil;L'identité de Project S.
+MP-05-002;MP;5;Page d'accueil;Son gameplay compétitif.
+MP-05-003;MP;5;Page d'accueil;Sa direction artistique.
+MP-05-004;MP;5;Page d'accueil;Les personnages liquides.
+MP-05-005;MP;5;Page d'accueil;Ses mécaniques distinctives.
+MP-05-006;MP;5;Page d'accueil;La précision des armes.
+MP-05-007;MP;5;Page d'accueil;Le recoil déterministe.
+MP-05-008;MP;5;Page d'accueil;Le mouvement.
+MP-05-009;MP;5;Page d'accueil;Le netcode.
+MP-05-010;MP;5;Page d'accueil;Les maps.
+MP-05-011;MP;5;Page d'accueil;Le mode compétitif 5v5.
+MP-05-012;MP;5;Page d'accueil;L'alpha publique.
+MP-05-013;MP;5;Page d'accueil;Les statistiques intégrées.
+MP-05-014;MP;5;Page d'accueil;Les replays web.
+MP-05-015;MP;5;Page d'accueil;La communauté.
+MP-05-016;MP;5;Page d'accueil;Télécharger et jouer.
+MP-05-017;MP;5;Page d'accueil;Regarder du gameplay.
+MP-05-018;MP;5;Page d'accueil;Explorer les statistiques.
+MP-05-019;MP;5;Page d'accueil;Découvrir les outils d'entraînement.
+MP-05-020;MP;5;Design system;La densité d'information.
+MP-05-021;MP;5;Design system;La lisibilité.
+MP-05-022;MP;5;Design system;Les graphiques.
+MP-05-023;MP;5;Design system;Les tableaux.
+MP-05-024;MP;5;Design system;Les cartes statistiques.
+MP-05-025;MP;5;Design system;Les filtres.
+MP-05-026;MP;5;Design system;La recherche.
+MP-05-027;MP;5;Design system;Les pages joueurs.
+MP-05-028;MP;5;Design system;Les dashboards.
+MP-05-029;MP;5;Design system;Les interactions.
+MP-05-030;MP;5;Design system;Les interfaces génériques générées par IA.
+MP-05-031;MP;5;Design system;Les gradients excessifs.
+MP-05-032;MP;5;Design system;Les cartes inutilement volumineuses.
+MP-05-033;MP;5;Design system;Les espaces vides excessifs.
+MP-05-034;MP;5;Design system;Les animations gênantes.
+MP-05-035;MP;5;Design system;Les interfaces uniquement pensées pour desktop.
+MP-05-036;MP;5;Design system;Les incohérences entre pages.
+MP-05-037;MP;5;Design system;Thème sombre.
+MP-05-038;MP;5;Design system;Thème clair.
+MP-05-039;MP;5;Design system;Mode compact.
+MP-05-040;MP;5;Design system;Responsive design.
+MP-05-041;MP;5;Design system;Accessibilité.
+MP-05-042;MP;5;Design system;Navigation clavier.
+MP-05-043;MP;5;Design system;Préférences persistantes.
+MP-05-044;MP;5;Design system;Skeletons de chargement.
+MP-05-045;MP;5;Design system;États vides utiles.
+MP-05-046;MP;5;Design system;Gestion propre des erreurs.
+MP-05-047;MP;5;Téléchargement;Détection du système d'exploitation.
+MP-05-048;MP;5;Téléchargement;Téléchargement direct.
+MP-05-049;MP;5;Téléchargement;Sélection automatique de la bonne version.
+MP-05-050;MP;5;Téléchargement;Version stable et expérimentale si pertinentes.
+MP-05-051;MP;5;Téléchargement;Notes de version.
+MP-05-052;MP;5;Téléchargement;Vérification d'intégrité.
+MP-05-053;MP;5;Téléchargement;Instructions d'installation.
+MP-05-054;MP;5;Téléchargement;Configuration minimale et recommandée mesurée.
+MP-05-055;MP;5;Téléchargement;Historique des versions.
+MP-05-056;MP;5;Téléchargement;Installateur lorsque pertinent.
+MP-05-057;MP;5;Téléchargement;Mise à jour automatique ou launcher si l'architecture le permet.
+MP-05-058;MP;5;Téléchargement;État des serveurs.
+MP-05-059;MP;5;Téléchargement;Nombre de joueurs connectés lorsque disponible.
+MP-05-060;MP;5;Téléchargement;Guide de première connexion.
+MP-06-001;MP;6;SEO technique;Sitemap XML automatique.
+MP-06-002;MP;6;SEO technique;Sitemaps segmentés.
+MP-06-003;MP;6;SEO technique;Sitemap vidéo lorsque pertinent.
+MP-06-004;MP;6;SEO technique;Robots.txt.
+MP-06-005;MP;6;SEO technique;Canonical.
+MP-06-006;MP;6;SEO technique;Hreflang FR, EN et x-default.
+MP-06-007;MP;6;SEO technique;Balises title et description spécifiques.
+MP-06-008;MP;6;SEO technique;Open Graph.
+MP-06-009;MP;6;SEO technique;Twitter Cards.
+MP-06-010;MP;6;SEO technique;Données structurées valides et pertinentes.
+MP-06-011;MP;6;SEO technique;Breadcrumbs.
+MP-06-012;MP;6;SEO technique;Redirections.
+MP-06-013;MP;6;SEO technique;Gestion des erreurs 404.
+MP-06-014;MP;6;SEO technique;Indexation contrôlée.
+MP-06-015;MP;6;SEO technique;Maillage interne.
+MP-06-016;MP;6;SEO technique;Pagination.
+MP-06-017;MP;6;SEO technique;Core Web Vitals.
+MP-06-018;MP;6;SEO technique;Rendu serveur ou prérendu selon les besoins.
+MP-06-019;MP;6;SEO technique;Optimisation des images.
+MP-06-020;MP;6;SEO technique;Chargement différé des composants lourds.
+MP-06-021;MP;6;Pages à fort potentiel SEO;Open source tactical FPS.
+MP-06-022;MP;6;Pages à fort potentiel SEO;Free tactical FPS.
+MP-06-023;MP;6;Pages à fort potentiel SEO;Counter-Strike alternatives.
+MP-06-024;MP;6;Pages à fort potentiel SEO;Valorant alternatives.
+MP-06-025;MP;6;Pages à fort potentiel SEO;Competitive FPS in Rust.
+MP-06-026;MP;6;Pages à fort potentiel SEO;Linux tactical FPS, si la compatibilité est effective.
+MP-06-027;MP;6;Pages à fort potentiel SEO;128-tick FPS.
+MP-06-028;MP;6;Pages à fort potentiel SEO;Deterministic recoil.
+MP-06-029;MP;6;Pages à fort potentiel SEO;Online aim trainer.
+MP-06-030;MP;6;Pages à fort potentiel SEO;Recoil simulator.
+MP-06-031;MP;6;Pages à fort potentiel SEO;Crosshair generator.
+MP-06-032;MP;6;Pages à fort potentiel SEO;FPS movement trainer.
+MP-06-033;MP;6;Pages à fort potentiel SEO;Tactical map explorer.
+MP-06-034;MP;6;SEO programmatique qualitatif;Joueurs.
+MP-06-035;MP;6;SEO programmatique qualitatif;Équipes.
+MP-06-036;MP;6;SEO programmatique qualitatif;Armes.
+MP-06-037;MP;6;SEO programmatique qualitatif;Maps.
+MP-06-038;MP;6;SEO programmatique qualitatif;Classements.
+MP-06-039;MP;6;SEO programmatique qualitatif;Saisons.
+MP-06-040;MP;6;SEO programmatique qualitatif;Patchs.
+MP-06-041;MP;6;SEO programmatique qualitatif;Statistiques globales.
+MP-06-042;MP;6;SEO programmatique qualitatif;Matchs publics lorsque pertinents.
+MP-06-043;MP;6;SEO programmatique qualitatif;Tournois.
+MP-06-044;MP;6;SEO programmatique qualitatif;Guides.
+MP-06-045;MP;6;SEO programmatique qualitatif;Devlogs.
+MP-06-046;MP;6;Analytics du site;Visites.
+MP-06-047;MP;6;Analytics du site;Sources de trafic.
+MP-06-048;MP;6;Analytics du site;Pages consultées.
+MP-06-049;MP;6;Analytics du site;Recherches internes.
+MP-06-050;MP;6;Analytics du site;Clics de téléchargement.
+MP-06-051;MP;6;Analytics du site;Utilisation des outils.
+MP-06-052;MP;6;Analytics du site;Créations de comptes.
+MP-06-053;MP;6;Analytics du site;Consultations des profils.
+MP-06-054;MP;6;Analytics du site;Consultations des replays.
+MP-06-055;MP;6;Analytics du site;Partages.
+MP-06-056;MP;6;Analytics du site;Conversions.
+MP-06-057;MP;6;Analytics du site;Rétention.
+MP-06-058;MP;6;Acquisition et viralité;Un résultat de match.
+MP-06-059;MP;6;Acquisition et viralité;Un nouveau rang.
+MP-06-060;MP;6;Acquisition et viralité;Un record personnel.
+MP-06-061;MP;6;Acquisition et viralité;Une progression.
+MP-06-062;MP;6;Acquisition et viralité;Un clutch.
+MP-06-063;MP;6;Acquisition et viralité;Un highlight.
+MP-06-064;MP;6;Acquisition et viralité;Une comparaison.
+MP-06-065;MP;6;Acquisition et viralité;Une statistique exceptionnelle.
+MP-06-066;MP;6;Acquisition et viralité;Un résultat d'entraînement.
+MP-06-067;MP;6;Acquisition et viralité;Flux RSS.
+MP-06-068;MP;6;Acquisition et viralité;Publication automatisée des patch notes.
+MP-06-069;MP;6;Acquisition et viralité;Devlogs.
+MP-06-070;MP;6;Acquisition et viralité;Intégration Discord.
+MP-06-071;MP;6;Acquisition et viralité;Préparation d'une présence Steam.
+MP-06-072;MP;6;Acquisition et viralité;Intégration future des playtests Steam.
+MP-06-073;MP;6;Acquisition et viralité;Distribution sur les plateformes pertinentes.
+MP-06-074;MP;6;Acquisition et viralité;Exports destinés aux créateurs de contenu.
+MP-07-001;MP;7;Audit des données existantes;Identifie sa source.
+MP-07-002;MP;7;Audit des données existantes;Vérifie si les événements nécessaires existent.
+MP-07-003;MP;7;Audit des données existantes;Vérifie leur précision.
+MP-07-004;MP;7;Audit des données existantes;Vérifie leur fiabilité.
+MP-07-005;MP;7;Audit des données existantes;Vérifie leur caractère autoritatif.
+MP-07-006;MP;7;Audit des données existantes;Identifie les événements manquants.
+MP-07-007;MP;7;Audit des données existantes;Identifie les problèmes de synchronisation.
+MP-07-008;MP;7;Audit des données existantes;Détermine le coût de collecte.
+MP-07-009;MP;7;Audit des données existantes;Détermine les données devant être enregistrées ou dérivées.
+MP-07-010;MP;7;Événements de match;MatchCreated.
+MP-07-011;MP;7;Événements de match;MatchStarted.
+MP-07-012;MP;7;Événements de match;MatchFinished.
+MP-07-013;MP;7;Événements de match;MatchCancelled.
+MP-07-014;MP;7;Événements de match;PlayerJoined.
+MP-07-015;MP;7;Événements de match;PlayerDisconnected.
+MP-07-016;MP;7;Événements de match;PlayerReconnected.
+MP-07-017;MP;7;Événements de match;PlayerSpawned.
+MP-07-018;MP;7;Événements de match;PlayerDied.
+MP-07-019;MP;7;Événements de match;RoundStarted.
+MP-07-020;MP;7;Événements de match;RoundFinished.
+MP-07-021;MP;7;Événements de match;RoundPhaseChanged.
+MP-07-022;MP;7;Événements de match;TeamSwitched.
+MP-07-023;MP;7;Événements de match;ObjectiveStateChanged.
+MP-07-024;MP;7;Événements de match;MatchResultConfirmed.
+MP-07-025;MP;7;Événements de match;OvertimeStarted.
+MP-07-026;MP;7;Événements de match;Match.
+MP-07-027;MP;7;Événements de match;Serveur.
+MP-07-028;MP;7;Événements de match;Session.
+MP-07-029;MP;7;Événements de match;Joueur.
+MP-07-030;MP;7;Événements de match;Équipe.
+MP-07-031;MP;7;Événements de match;Round.
+MP-07-032;MP;7;Événements de match;Saison.
+MP-07-033;MP;7;Événements de match;Version du jeu.
+MP-07-034;MP;7;Événements de match;Version de simulation.
+MP-07-035;MP;7;Événements de match;Version de map.
+MP-07-036;MP;7;Événements de match;Version du protocole.
+MP-07-037;MP;7;Télémétrie de mouvement et position;Position.
+MP-07-038;MP;7;Télémétrie de mouvement et position;Orientation.
+MP-07-039;MP;7;Télémétrie de mouvement et position;Direction du regard.
+MP-07-040;MP;7;Télémétrie de mouvement et position;Vélocité.
+MP-07-041;MP;7;Télémétrie de mouvement et position;Accélération.
+MP-07-042;MP;7;Télémétrie de mouvement et position;État de déplacement.
+MP-07-043;MP;7;Télémétrie de mouvement et position;Position debout ou accroupie.
+MP-07-044;MP;7;Télémétrie de mouvement et position;Saut.
+MP-07-045;MP;7;Télémétrie de mouvement et position;Atterrissage.
+MP-07-046;MP;7;Télémétrie de mouvement et position;Changements de direction.
+MP-07-047;MP;7;Télémétrie de mouvement et position;Arrêts.
+MP-07-048;MP;7;Télémétrie de mouvement et position;Counter-strafe.
+MP-07-049;MP;7;Télémétrie de mouvement et position;État de collision.
+MP-07-050;MP;7;Télémétrie de mouvement et position;Animation.
+MP-07-051;MP;7;Télémétrie de mouvement et position;Positions des hitboxes nécessaires.
+MP-07-052;MP;7;Télémétrie de mouvement et position;Position relative aux alliés.
+MP-07-053;MP;7;Télémétrie de mouvement et position;Position relative aux objectifs.
+MP-07-054;MP;7;Télémétrie de mouvement et position;État de couverture.
+MP-07-055;MP;7;Télémétrie de mouvement et position;Angles d'exposition.
+MP-07-056;MP;7;Télémétrie des armes et des tirs;Arme équipée.
+MP-07-057;MP;7;Télémétrie des armes et des tirs;Configuration de l'arme.
+MP-07-058;MP;7;Télémétrie des armes et des tirs;État du chargeur.
+MP-07-059;MP;7;Télémétrie des armes et des tirs;Tir.
+MP-07-060;MP;7;Télémétrie des armes et des tirs;Début et fin de spray.
+MP-07-061;MP;7;Télémétrie des armes et des tirs;Rechargement.
+MP-07-062;MP;7;Télémétrie des armes et des tirs;Changement d'arme.
+MP-07-063;MP;7;Télémétrie des armes et des tirs;Direction de visée.
+MP-07-064;MP;7;Télémétrie des armes et des tirs;Recoil.
+MP-07-065;MP;7;Télémétrie des armes et des tirs;Dispersion.
+MP-07-066;MP;7;Télémétrie des armes et des tirs;Vélocité au moment du tir.
+MP-07-067;MP;7;Télémétrie des armes et des tirs;État de précision.
+MP-07-068;MP;7;Télémétrie des armes et des tirs;Trajectoire simulée.
+MP-07-069;MP;7;Télémétrie des armes et des tirs;Impact.
+MP-07-070;MP;7;Télémétrie des armes et des tirs;Hitbox touchée.
+MP-07-071;MP;7;Télémétrie des armes et des tirs;Dégâts.
+MP-07-072;MP;7;Télémétrie des armes et des tirs;Distance du duel.
+MP-07-073;MP;7;Télémétrie des armes et des tirs;Pénétration de surface si applicable.
+MP-07-074;MP;7;Télémétrie des armes et des tirs;État de la cible.
+MP-07-075;MP;7;Télémétrie des armes et des tirs;Élimination.
+MP-07-076;MP;7;Télémétrie des armes et des tirs;Assistance.
+MP-07-077;MP;7;Télémétrie des armes et des tirs;Dégâts alliés.
+MP-07-078;MP;7;Visibilité et contexte tactique;Les adversaires potentiellement visibles.
+MP-07-079;MP;7;Visibilité et contexte tactique;Les adversaires effectivement visibles selon les règles de simulation.
+MP-07-080;MP;7;Visibilité et contexte tactique;Les obstacles.
+MP-07-081;MP;7;Visibilité et contexte tactique;Les occlusions.
+MP-07-082;MP;7;Visibilité et contexte tactique;Les smokes.
+MP-07-083;MP;7;Visibilité et contexte tactique;Les angles.
+MP-07-084;MP;7;Visibilité et contexte tactique;Les distances.
+MP-07-085;MP;7;Visibilité et contexte tactique;Les lignes de vision.
+MP-07-086;MP;7;Visibilité et contexte tactique;Les positions accessibles.
+MP-07-087;MP;7;Visibilité et contexte tactique;Les zones contrôlées.
+MP-07-088;MP;7;Visibilité et contexte tactique;Les possibilités de trade.
+MP-07-089;MP;7;Visibilité et contexte tactique;Les informations réellement disponibles pour un joueur.
+MP-07-090;MP;7;Grenades et équipements;Achat.
+MP-07-091;MP;7;Grenades et équipements;Équipement.
+MP-07-092;MP;7;Grenades et équipements;Lancer.
+MP-07-093;MP;7;Grenades et équipements;Origine.
+MP-07-094;MP;7;Grenades et équipements;Direction.
+MP-07-095;MP;7;Grenades et équipements;Trajectoire.
+MP-07-096;MP;7;Grenades et équipements;Rebond.
+MP-07-097;MP;7;Grenades et équipements;Collision.
+MP-07-098;MP;7;Grenades et équipements;Activation.
+MP-07-099;MP;7;Grenades et équipements;Zone d'effet.
+MP-07-100;MP;7;Grenades et équipements;Durée.
+MP-07-101;MP;7;Grenades et équipements;Fin d'effet.
+MP-07-102;MP;7;Grenades et équipements;Dégâts.
+MP-07-103;MP;7;Grenades et équipements;Aveuglement.
+MP-07-104;MP;7;Grenades et équipements;Assistance.
+MP-07-105;MP;7;Grenades et équipements;Effets sur les déplacements.
+MP-07-106;MP;7;Grenades et équipements;Effets sur les lignes de vision.
+MP-07-107;MP;7;Grenades et équipements;Effets sur les alliés et adversaires.
+MP-07-108;MP;7;Économie;Argent disponible.
+MP-07-109;MP;7;Économie;Achats.
+MP-07-110;MP;7;Économie;Ventes si applicables.
+MP-07-111;MP;7;Économie;Équipement acheté.
+MP-07-112;MP;7;Économie;Équipement récupéré.
+MP-07-113;MP;7;Économie;Équipement perdu.
+MP-07-114;MP;7;Économie;Drops.
+MP-07-115;MP;7;Économie;Valeur d'équipement.
+MP-07-116;MP;7;Économie;Récompenses.
+MP-07-117;MP;7;Économie;Économie individuelle.
+MP-07-118;MP;7;Économie;Économie collective.
+MP-07-119;MP;7;Économie;Type d'achat.
+MP-07-120;MP;7;Économie;Résultat du round.
+MP-07-121;MP;7;Objectifs;Prise de zone.
+MP-07-122;MP;7;Objectifs;Entrée sur site.
+MP-07-123;MP;7;Objectifs;Plant.
+MP-07-124;MP;7;Objectifs;Defuse.
+MP-07-125;MP;7;Objectifs;Tentative interrompue.
+MP-07-126;MP;7;Objectifs;Protection de l'objectif.
+MP-07-127;MP;7;Objectifs;Retake.
+MP-07-128;MP;7;Objectifs;Post-plant.
+MP-07-129;MP;7;Objectifs;Temps restant.
+MP-07-130;MP;7;Objectifs;État de victoire du round.
+MP-07-131;MP;7;Télémétrie réseau et performances;Ping.
+MP-07-132;MP;7;Télémétrie réseau et performances;Latence.
+MP-07-133;MP;7;Télémétrie réseau et performances;Jitter.
+MP-07-134;MP;7;Télémétrie réseau et performances;Pertes de paquets.
+MP-07-135;MP;7;Télémétrie réseau et performances;Corrections de prédiction.
+MP-07-136;MP;7;Télémétrie réseau et performances;Désynchronisations.
+MP-07-137;MP;7;Télémétrie réseau et performances;Frametime client.
+MP-07-138;MP;7;Télémétrie réseau et performances;FPS.
+MP-07-139;MP;7;Télémétrie réseau et performances;Temps de simulation.
+MP-07-140;MP;7;Télémétrie réseau et performances;Temps de traitement serveur.
+MP-07-141;MP;7;Télémétrie réseau et performances;Dégradation du tickrate.
+MP-07-142;MP;7;Télémétrie réseau et performances;Erreurs réseau.
+MP-08-001;MP;8;Contraintes;Aucun appel HTTP synchrone dans la boucle de simulation.
+MP-08-002;MP;8;Contraintes;Aucun accès bloquant à une base de données pendant un tick.
+MP-08-003;MP;8;Contraintes;Aucun calcul analytique lourd pendant les matchs.
+MP-08-004;MP;8;Contraintes;Aucune allocation inutile par événement.
+MP-08-005;MP;8;Contraintes;Aucune sérialisation JSON massive dans le chemin critique.
+MP-08-006;MP;8;Contraintes;Aucun verrou global fortement contentieux.
+MP-08-007;MP;8;Contraintes;Aucun traitement analytique pouvant compromettre la stabilité du serveur.
+MP-08-008;MP;8;Système de collecte;Buffers bornés.
+MP-08-009;MP;8;Système de collecte;Ring buffers.
+MP-08-010;MP;8;Système de collecte;Queues asynchrones.
+MP-08-011;MP;8;Système de collecte;Batching.
+MP-08-012;MP;8;Système de collecte;Préallocation.
+MP-08-013;MP;8;Système de collecte;Sérialisation binaire.
+MP-08-014;MP;8;Système de collecte;Delta encoding.
+MP-08-015;MP;8;Système de collecte;Quantification contrôlée.
+MP-08-016;MP;8;Système de collecte;Compression.
+MP-08-017;MP;8;Système de collecte;Écriture séquentielle.
+MP-08-018;MP;8;Système de collecte;Spooling local durable.
+MP-08-019;MP;8;Système de collecte;Priorisation des événements.
+MP-08-020;MP;8;Système de collecte;Backpressure.
+MP-08-021;MP;8;Système de collecte;Reprise après interruption.
+MP-08-022;MP;8;Niveaux de télémétrie;Événements autoritatifs critiques.
+MP-08-023;MP;8;Niveaux de télémétrie;États nécessaires aux replays.
+MP-08-024;MP;8;Niveaux de télémétrie;Données analytiques dérivables.
+MP-08-025;MP;8;Niveaux de télémétrie;Diagnostics techniques.
+MP-08-026;MP;8;Niveaux de télémétrie;Télémétrie optionnelle.
+MP-08-027;MP;8;Benchmarks;Temps moyen par tick.
+MP-08-028;MP;8;Benchmarks;P95 et P99.
+MP-08-029;MP;8;Benchmarks;Pire temps observé.
+MP-08-030;MP;8;Benchmarks;Utilisation CPU.
+MP-08-031;MP;8;Benchmarks;Utilisation RAM.
+MP-08-032;MP;8;Benchmarks;Allocations.
+MP-08-033;MP;8;Benchmarks;Débit d'écriture.
+MP-08-034;MP;8;Benchmarks;Taille des données par match.
+MP-08-035;MP;8;Benchmarks;Bande passante.
+MP-08-036;MP;8;Benchmarks;Impact de la collecte sur le netcode.
+MP-08-037;MP;8;Benchmarks;Impact sur la stabilité.
+MP-09-001;MP;9;Format de replay natif Project S;Le jeu.
+MP-09-002;MP;9;Format de replay natif Project S;Le site web.
+MP-09-003;MP;9;Format de replay natif Project S;Les outils de statistiques.
+MP-09-004;MP;9;Format de replay natif Project S;Le coaching.
+MP-09-005;MP;9;Format de replay natif Project S;Les outils d'administration autorisés.
+MP-09-006;MP;9;Format de replay natif Project S;Les futures fonctionnalités esport.
+MP-09-007;MP;9;Format de replay natif Project S;Les outils de création de clips.
+MP-09-008;MP;9;Format;Magic number.
+MP-09-009;MP;9;Format;Version du format.
+MP-09-010;MP;9;Format;Identifiant du match.
+MP-09-011;MP;9;Format;Métadonnées.
+MP-09-012;MP;9;Format;Version du jeu.
+MP-09-013;MP;9;Format;Version de simulation.
+MP-09-014;MP;9;Format;Version de map.
+MP-09-015;MP;9;Format;Hash des assets nécessaires.
+MP-09-016;MP;9;Format;Tickrate.
+MP-09-017;MP;9;Format;Joueurs.
+MP-09-018;MP;9;Format;Équipes.
+MP-09-019;MP;9;Format;Configuration du match.
+MP-09-020;MP;9;Format;États initiaux.
+MP-09-021;MP;9;Format;Keyframes.
+MP-09-022;MP;9;Format;Snapshots.
+MP-09-023;MP;9;Format;Deltas.
+MP-09-024;MP;9;Format;Événements.
+MP-09-025;MP;9;Format;Index temporel.
+MP-09-026;MP;9;Format;Index des rounds.
+MP-09-027;MP;9;Format;Index des événements importants.
+MP-09-028;MP;9;Format;Intégrité.
+MP-09-029;MP;9;Format;Compression.
+MP-09-030;MP;9;Reconstruction;Replay déterministe à partir des événements et inputs.
+MP-09-031;MP;9;Reconstruction;Replay à partir des snapshots autoritatifs.
+MP-09-032;MP;9;Reconstruction;Approche hybride.
+MP-09-033;MP;9;Reconstruction;Lecture fidèle.
+MP-09-034;MP;9;Reconstruction;Recherche temporelle rapide.
+MP-09-035;MP;9;Reconstruction;Compatibilité avec les anciennes versions.
+MP-09-036;MP;9;Reconstruction;Reconstruction après interruption.
+MP-09-037;MP;9;Reconstruction;Validation de l'intégrité.
+MP-09-038;MP;9;Reconstruction;Relecture indépendante du serveur ayant hébergé le match.
+MP-09-039;MP;9;Compatibilité historique;Versionnement du replay.
+MP-09-040;MP;9;Compatibilité historique;Versionnement des armes.
+MP-09-041;MP;9;Compatibilité historique;Versionnement des maps.
+MP-09-042;MP;9;Compatibilité historique;Versionnement des modèles.
+MP-09-043;MP;9;Compatibilité historique;Manifestes d'assets.
+MP-09-044;MP;9;Compatibilité historique;Hashes de contenu.
+MP-09-045;MP;9;Compatibilité historique;Adaptateurs de formats.
+MP-09-046;MP;9;Compatibilité historique;Politique de compatibilité.
+MP-09-047;MP;9;Compatibilité historique;Conservation des versions nécessaires.
+MP-09-048;MP;9;Validation;Intégrité.
+MP-09-049;MP;9;Validation;Ordre des événements.
+MP-09-050;MP;9;Validation;Continuité temporelle.
+MP-09-051;MP;9;Validation;Cohérence des positions.
+MP-09-052;MP;9;Validation;Cohérence des scores.
+MP-09-053;MP;9;Validation;Cohérence des tirs.
+MP-09-054;MP;9;Validation;Cohérence des dégâts.
+MP-09-055;MP;9;Validation;Cohérence des objectifs.
+MP-09-056;MP;9;Validation;Cohérence des résultats.
+MP-10-001;MP;10;Fonctionnalités;Carte radar.
+MP-10-002;MP;10;Fonctionnalités;Affichage des étages.
+MP-10-003;MP;10;Fonctionnalités;Positions des joueurs.
+MP-10-004;MP;10;Fonctionnalités;Orientation.
+MP-10-005;MP;10;Fonctionnalités;Pseudo.
+MP-10-006;MP;10;Fonctionnalités;Équipe.
+MP-10-007;MP;10;Fonctionnalités;État de vie.
+MP-10-008;MP;10;Fonctionnalités;Santé.
+MP-10-009;MP;10;Fonctionnalités;Arme équipée.
+MP-10-010;MP;10;Fonctionnalités;Équipement.
+MP-10-011;MP;10;Fonctionnalités;Trajectoires de déplacement.
+MP-10-012;MP;10;Fonctionnalités;Cônes de vision.
+MP-10-013;MP;10;Fonctionnalités;Tirs.
+MP-10-014;MP;10;Fonctionnalités;Impacts.
+MP-10-015;MP;10;Fonctionnalités;Dégâts.
+MP-10-016;MP;10;Fonctionnalités;Kills.
+MP-10-017;MP;10;Fonctionnalités;Grenades.
+MP-10-018;MP;10;Fonctionnalités;Smokes.
+MP-10-019;MP;10;Fonctionnalités;Effets de zone.
+MP-10-020;MP;10;Fonctionnalités;Objectifs.
+MP-10-021;MP;10;Fonctionnalités;Bombes.
+MP-10-022;MP;10;Fonctionnalités;Plant et defuse.
+MP-10-023;MP;10;Fonctionnalités;Score.
+MP-10-024;MP;10;Fonctionnalités;Temps restant.
+MP-10-025;MP;10;Fonctionnalités;État du round.
+MP-10-026;MP;10;Contrôles de lecture;Lecture et pause.
+MP-10-027;MP;10;Contrôles de lecture;Avance rapide.
+MP-10-028;MP;10;Contrôles de lecture;Ralenti.
+MP-10-029;MP;10;Contrôles de lecture;Lecture image par image ou tick par tick lorsque pertinent.
+MP-10-030;MP;10;Contrôles de lecture;Recherche temporelle.
+MP-10-031;MP;10;Contrôles de lecture;Timeline.
+MP-10-032;MP;10;Contrôles de lecture;Sélection du round.
+MP-10-033;MP;10;Contrôles de lecture;Round précédent et suivant.
+MP-10-034;MP;10;Contrôles de lecture;Sélection d'un joueur.
+MP-10-035;MP;10;Contrôles de lecture;Suivi automatique.
+MP-10-036;MP;10;Contrôles de lecture;Zoom.
+MP-10-037;MP;10;Contrôles de lecture;Déplacement.
+MP-10-038;MP;10;Contrôles de lecture;Plein écran.
+MP-10-039;MP;10;Contrôles de lecture;Raccourcis clavier.
+MP-10-040;MP;10;Contrôles de lecture;Marqueurs d'événements.
+MP-10-041;MP;10;Contrôles de lecture;Filtres d'affichage.
+MP-10-042;MP;10;Contrôles de lecture;Préférences persistantes.
+MP-10-043;MP;10;Modes d'observation;Vue globale.
+MP-10-044;MP;10;Modes d'observation;Vue équipe.
+MP-10-045;MP;10;Modes d'observation;Vue joueur.
+MP-10-046;MP;10;Modes d'observation;Vue des informations accessibles à un joueur.
+MP-10-047;MP;10;Modes d'observation;Vue des duels.
+MP-10-048;MP;10;Modes d'observation;Vue des grenades.
+MP-10-049;MP;10;Modes d'observation;Vue des déplacements.
+MP-10-050;MP;10;Modes d'observation;Vue des objectifs.
+MP-10-051;MP;10;Options avancées;Dégâts.
+MP-10-052;MP;10;Options avancées;Impacts.
+MP-10-053;MP;10;Options avancées;Cônes de vision.
+MP-10-054;MP;10;Options avancées;Lignes de tir.
+MP-10-055;MP;10;Options avancées;Trajectoires.
+MP-10-056;MP;10;Options avancées;Positions précédentes.
+MP-10-057;MP;10;Options avancées;Zones dangereuses.
+MP-10-058;MP;10;Options avancées;Zones contrôlées.
+MP-10-059;MP;10;Options avancées;Heatmaps.
+MP-10-060;MP;10;Options avancées;Informations économiques.
+MP-10-061;MP;10;Options avancées;Portées des équipements.
+MP-11-001;MP;11;Architecture;Compilation WebAssembly de modules Rust réutilisables.
+MP-11-002;MP;11;Architecture;wgpu avec les backends web appropriés.
+MP-11-003;MP;11;Architecture;WebGPU.
+MP-11-004;MP;11;Architecture;WebGL2.
+MP-11-005;MP;11;Architecture;Three.js.
+MP-11-006;MP;11;Architecture;Babylon.js.
+MP-11-007;MP;11;Architecture;Autre solution objectivement plus adaptée.
+MP-11-008;MP;11;Reconstruction de la scène;Géométrie des maps.
+MP-11-009;MP;11;Reconstruction de la scène;Textures.
+MP-11-010;MP;11;Reconstruction de la scène;Matériaux.
+MP-11-011;MP;11;Reconstruction de la scène;Modèles des joueurs.
+MP-11-012;MP;11;Reconstruction de la scène;Direction artistique liquide.
+MP-11-013;MP;11;Reconstruction de la scène;Modèles d'armes.
+MP-11-014;MP;11;Reconstruction de la scène;Animations.
+MP-11-015;MP;11;Reconstruction de la scène;Grenades.
+MP-11-016;MP;11;Reconstruction de la scène;Objets interactifs.
+MP-11-017;MP;11;Reconstruction de la scène;Effets visuels.
+MP-11-018;MP;11;Reconstruction de la scène;Éclairage adapté au web.
+MP-11-019;MP;11;Modes de caméra;Première personne.
+MP-11-020;MP;11;Modes de caméra;Troisième personne.
+MP-11-021;MP;11;Modes de caméra;Caméra libre.
+MP-11-022;MP;11;Modes de caméra;Caméra spectateur.
+MP-11-023;MP;11;Modes de caméra;Caméra suivant un joueur.
+MP-11-024;MP;11;Modes de caméra;Caméra suivant une grenade.
+MP-11-025;MP;11;Modes de caméra;Vue tactique aérienne.
+MP-11-026;MP;11;Modes de caméra;Vue cinématique.
+MP-11-027;MP;11;Modes de caméra;Caméra centrée sur un événement.
+MP-11-028;MP;11;Fonctionnalités visuelles;Déplacements.
+MP-11-029;MP;11;Fonctionnalités visuelles;Orientations.
+MP-11-030;MP;11;Fonctionnalités visuelles;Animations.
+MP-11-031;MP;11;Fonctionnalités visuelles;Tirs.
+MP-11-032;MP;11;Fonctionnalités visuelles;Recul.
+MP-11-033;MP;11;Fonctionnalités visuelles;Trajectoires pertinentes.
+MP-11-034;MP;11;Fonctionnalités visuelles;Impacts.
+MP-11-035;MP;11;Fonctionnalités visuelles;Dégâts.
+MP-11-036;MP;11;Fonctionnalités visuelles;Éliminations.
+MP-11-037;MP;11;Fonctionnalités visuelles;Changements d'arme.
+MP-11-038;MP;11;Fonctionnalités visuelles;Rechargements.
+MP-11-039;MP;11;Fonctionnalités visuelles;Grenades.
+MP-11-040;MP;11;Fonctionnalités visuelles;Smokes.
+MP-11-041;MP;11;Fonctionnalités visuelles;Effets de zone.
+MP-11-042;MP;11;Fonctionnalités visuelles;Objectifs.
+MP-11-043;MP;11;Fonctionnalités visuelles;Plant et defuse.
+MP-11-044;MP;11;Fonctionnalités visuelles;État des éléments dynamiques de la map.
+MP-11-045;MP;11;Fonctionnalités visuelles;Hitboxes.
+MP-11-046;MP;11;Fonctionnalités visuelles;Rayons de visée.
+MP-11-047;MP;11;Fonctionnalités visuelles;Cônes de vision.
+MP-11-048;MP;11;Fonctionnalités visuelles;Lignes de tir.
+MP-11-049;MP;11;Fonctionnalités visuelles;Dégâts.
+MP-11-050;MP;11;Fonctionnalités visuelles;Positions précédentes.
+MP-11-051;MP;11;Fonctionnalités visuelles;Trajectoires.
+MP-11-052;MP;11;Fonctionnalités visuelles;Informations accessibles au joueur.
+MP-11-053;MP;11;Fonctionnalités visuelles;Zones de visibilité.
+MP-11-054;MP;11;Fonctionnalités visuelles;Affichage des adversaires selon le mode d'observation.
+MP-11-055;MP;11;Synchronisation 2D et 3D;Le même match.
+MP-11-056;MP;11;Synchronisation 2D et 3D;Le même round.
+MP-11-057;MP;11;Synchronisation 2D et 3D;Le même tick.
+MP-11-058;MP;11;Synchronisation 2D et 3D;Les mêmes événements.
+MP-11-059;MP;11;Synchronisation 2D et 3D;La même timeline.
+MP-11-060;MP;11;Synchronisation 2D et 3D;Les mêmes identifiants.
+MP-11-061;MP;11;Synchronisation 2D et 3D;Les mêmes données autoritatives.
+MP-11-062;MP;11;Synchronisation 2D et 3D;Sa position temporelle.
+MP-11-063;MP;11;Synchronisation 2D et 3D;Le joueur sélectionné.
+MP-11-064;MP;11;Synchronisation 2D et 3D;La vitesse de lecture.
+MP-11-065;MP;11;Synchronisation 2D et 3D;Le round.
+MP-11-066;MP;11;Synchronisation 2D et 3D;L'événement sélectionné.
+MP-11-067;MP;11;Synchronisation 2D et 3D;Les préférences compatibles.
+MP-11-068;MP;11;Optimisation;Chargement progressif.
+MP-11-069;MP;11;Optimisation;Streaming des assets.
+MP-11-070;MP;11;Optimisation;CDN ou cache HTTP.
+MP-11-071;MP;11;Optimisation;LOD.
+MP-11-072;MP;11;Optimisation;Instancing.
+MP-11-073;MP;11;Optimisation;Frustum culling.
+MP-11-074;MP;11;Optimisation;Occlusion culling lorsque pertinent.
+MP-11-075;MP;11;Optimisation;Compression des textures.
+MP-11-076;MP;11;Optimisation;Décompression asynchrone.
+MP-11-077;MP;11;Optimisation;Interpolation des snapshots.
+MP-11-078;MP;11;Optimisation;Gestion des ressources GPU.
+MP-11-079;MP;11;Optimisation;Qualité graphique adaptative.
+MP-11-080;MP;11;Optimisation;Réutilisation des assets en cache.
+MP-12-001;MP;12;Replay Studio et système de highlights;Retrouver tous leurs matchs.
+MP-12-002;MP;12;Replay Studio et système de highlights;Ouvrir un replay.
+MP-12-003;MP;12;Replay Studio et système de highlights;Sélectionner des rounds.
+MP-12-004;MP;12;Replay Studio et système de highlights;Sélectionner un joueur.
+MP-12-005;MP;12;Replay Studio et système de highlights;Créer des marqueurs.
+MP-12-006;MP;12;Replay Studio et système de highlights;Ajouter des annotations.
+MP-12-007;MP;12;Replay Studio et système de highlights;Sélectionner une période.
+MP-12-008;MP;12;Replay Studio et système de highlights;Créer un clip.
+MP-12-009;MP;12;Replay Studio et système de highlights;Partager un lien vers un moment précis.
+MP-12-010;MP;12;Replay Studio et système de highlights;Exporter une séquence lorsque les capacités techniques le permettent.
+MP-12-011;MP;12;Replay Studio et système de highlights;Choisir une vue 2D, POV ou 3D.
+MP-12-012;MP;12;Replay Studio et système de highlights;Personnaliser certains éléments d'affichage.
+MP-12-013;MP;12;Highlights automatiques;Ace.
+MP-12-014;MP;12;Highlights automatiques;Multi-kill.
+MP-12-015;MP;12;Highlights automatiques;Clutch.
+MP-12-016;MP;12;Highlights automatiques;Opening décisif.
+MP-12-017;MP;12;Highlights automatiques;Retake.
+MP-12-018;MP;12;Highlights automatiques;Flick remarquable.
+MP-12-019;MP;12;Highlights automatiques;Spray efficace.
+MP-12-020;MP;12;Highlights automatiques;Sauvetage d'un round.
+MP-12-021;MP;12;Highlights automatiques;Performance exceptionnelle.
+MP-12-022;MP;12;Highlights automatiques;Action collective.
+MP-12-023;MP;12;Highlights automatiques;Grenade particulièrement efficace.
+MP-12-024;MP;12;Partage;Identifiant du match.
+MP-12-025;MP;12;Partage;Round.
+MP-12-026;MP;12;Partage;Timestamp.
+MP-12-027;MP;12;Partage;Joueur.
+MP-12-028;MP;12;Partage;Mode de caméra.
+MP-12-029;MP;12;Partage;Intervalle de lecture.
+MP-12-030;MP;12;Export vidéo;Capture côté navigateur.
+MP-12-031;MP;12;Export vidéo;WebCodecs.
+MP-12-032;MP;12;Export vidéo;MediaRecorder.
+MP-12-033;MP;12;Export vidéo;Rendu automatisé côté worker lorsque nécessaire.
+MP-12-034;MP;12;Export vidéo;File d'attente de génération.
+MP-13-001;MP;13;Profil joueur;Avatar.
+MP-13-002;MP;13;Profil joueur;Pseudo.
+MP-13-003;MP;13;Profil joueur;Identifiant stable.
+MP-13-004;MP;13;Profil joueur;Informations publiques autorisées.
+MP-13-005;MP;13;Profil joueur;Rang.
+MP-13-006;MP;13;Profil joueur;Elo.
+MP-13-007;MP;13;Profil joueur;Classement mondial.
+MP-13-008;MP;13;Profil joueur;Classement régional lorsque pertinent.
+MP-13-009;MP;13;Profil joueur;Saison.
+MP-13-010;MP;13;Profil joueur;Historique.
+MP-13-011;MP;13;Profil joueur;Nombre de matchs.
+MP-13-012;MP;13;Profil joueur;Temps de jeu.
+MP-13-013;MP;13;Profil joueur;Winrate.
+MP-13-014;MP;13;Profil joueur;Progression.
+MP-13-015;MP;13;Profil joueur;Records.
+MP-13-016;MP;13;Profil joueur;Performances récentes.
+MP-13-017;MP;13;Profil joueur;Statistiques détaillées.
+MP-13-018;MP;13;Profil joueur;Comparaison avec son rang.
+MP-13-019;MP;13;Profil joueur;Forces et faiblesses.
+MP-13-020;MP;13;Profil joueur;Historique des changements de rang.
+MP-13-021;MP;13;Statistiques générales;Kills.
+MP-13-022;MP;13;Statistiques générales;Deaths.
+MP-13-023;MP;13;Statistiques générales;Assists.
+MP-13-024;MP;13;Statistiques générales;K/D.
+MP-13-025;MP;13;Statistiques générales;KDA.
+MP-13-026;MP;13;Statistiques générales;ADR.
+MP-13-027;MP;13;Statistiques générales;KAST.
+MP-13-028;MP;13;Statistiques générales;Headshot percentage.
+MP-13-029;MP;13;Statistiques générales;MVP.
+MP-13-030;MP;13;Statistiques générales;Winrate.
+MP-13-031;MP;13;Statistiques générales;Rounds joués.
+MP-13-032;MP;13;Statistiques générales;Rounds gagnés.
+MP-13-033;MP;13;Statistiques générales;Damage dealt.
+MP-13-034;MP;13;Statistiques générales;Damage received.
+MP-13-035;MP;13;Statistiques générales;Dégâts par round.
+MP-13-036;MP;13;Statistiques générales;Survival rate.
+MP-13-037;MP;13;Statistiques générales;Multi-kills.
+MP-13-038;MP;13;Statistiques générales;Impact.
+MP-13-039;MP;13;Statistiques générales;Régularité.
+MP-13-040;MP;13;Aim Analytics;Précision générale.
+MP-13-041;MP;13;Aim Analytics;Précision par arme.
+MP-13-042;MP;13;Aim Analytics;Précision par distance.
+MP-13-043;MP;13;Aim Analytics;Précision par état de mouvement.
+MP-13-044;MP;13;Aim Analytics;Temps d'acquisition de cible.
+MP-13-045;MP;13;Aim Analytics;Temps entre visibilité et premier tir.
+MP-13-046;MP;13;Aim Analytics;Temps entre visibilité et premier dégât.
+MP-13-047;MP;13;Aim Analytics;Temps avant élimination.
+MP-13-048;MP;13;Aim Analytics;First bullet accuracy.
+MP-13-049;MP;13;Aim Analytics;Headshot accuracy.
+MP-13-050;MP;13;Aim Analytics;Tracking.
+MP-13-051;MP;13;Aim Analytics;Flick accuracy.
+MP-13-052;MP;13;Aim Analytics;Overshoot.
+MP-13-053;MP;13;Aim Analytics;Undershoot.
+MP-13-054;MP;13;Aim Analytics;Correction de visée.
+MP-13-055;MP;13;Aim Analytics;Crosshair placement.
+MP-13-056;MP;13;Aim Analytics;Distance angulaire à la cible.
+MP-13-057;MP;13;Aim Analytics;Préaim.
+MP-13-058;MP;13;Aim Analytics;Contrôle vertical.
+MP-13-059;MP;13;Aim Analytics;Contrôle horizontal.
+MP-13-060;MP;13;Aim Analytics;Spray accuracy.
+MP-13-061;MP;13;Aim Analytics;Spray transfer.
+MP-13-062;MP;13;Aim Analytics;Burst efficiency.
+MP-13-063;MP;13;Aim Analytics;Gestion du recoil.
+MP-13-064;MP;13;Aim Analytics;Régularité de l'aim.
+MP-13-065;MP;13;Movement Analytics;Counter-strafe.
+MP-13-066;MP;13;Movement Analytics;Vélocité au tir.
+MP-13-067;MP;13;Movement Analytics;Précision en mouvement.
+MP-13-068;MP;13;Movement Analytics;Arrêt avant tir.
+MP-13-069;MP;13;Movement Analytics;Repositionnement.
+MP-13-070;MP;13;Movement Analytics;Strafing.
+MP-13-071;MP;13;Movement Analytics;Changements de direction.
+MP-13-072;MP;13;Movement Analytics;Peek.
+MP-13-073;MP;13;Movement Analytics;Exposition pendant déplacement.
+MP-13-074;MP;13;Movement Analytics;Utilisation des couvertures.
+MP-13-075;MP;13;Movement Analytics;Efficacité des mouvements.
+MP-13-076;MP;13;Movement Analytics;Déplacements inutiles.
+MP-13-077;MP;13;Movement Analytics;Temps passé à découvert.
+MP-13-078;MP;13;Positioning Analytics;Position au moment du duel.
+MP-13-079;MP;13;Positioning Analytics;Exposition aux angles adverses.
+MP-13-080;MP;13;Positioning Analytics;Utilisation de couverture.
+MP-13-081;MP;13;Positioning Analytics;Isolation.
+MP-13-082;MP;13;Positioning Analytics;Spacing.
+MP-13-083;MP;13;Positioning Analytics;Distance aux alliés.
+MP-13-084;MP;13;Positioning Analytics;Positions tradables.
+MP-13-085;MP;13;Positioning Analytics;Positions non tradables.
+MP-13-086;MP;13;Positioning Analytics;Angles simultanés.
+MP-13-087;MP;13;Positioning Analytics;Repositionnement après élimination.
+MP-13-088;MP;13;Positioning Analytics;Défense des sites.
+MP-13-089;MP;13;Positioning Analytics;Rotations.
+MP-13-090;MP;13;Positioning Analytics;Contrôle territorial.
+MP-13-091;MP;13;Positioning Analytics;Positionnement offensif.
+MP-13-092;MP;13;Positioning Analytics;Positionnement défensif.
+MP-13-093;MP;13;Positioning Analytics;Post-plant.
+MP-13-094;MP;13;Positioning Analytics;Retake.
+MP-13-095;MP;13;Trading et support;Opportunités de trade.
+MP-13-096;MP;13;Trading et support;Trades tentés.
+MP-13-097;MP;13;Trading et support;Trades réussis.
+MP-13-098;MP;13;Trading et support;Morts tradables.
+MP-13-099;MP;13;Trading et support;Morts non tradables.
+MP-13-100;MP;13;Trading et support;Temps de réaction au trade.
+MP-13-101;MP;13;Trading et support;Distance entre alliés.
+MP-13-102;MP;13;Trading et support;Couverture mutuelle.
+MP-13-103;MP;13;Trading et support;Assistance.
+MP-13-104;MP;13;Trading et support;Création d'espace.
+MP-13-105;MP;13;Trading et support;Soutien aux objectifs.
+MP-13-106;MP;13;Trading et support;Contribution collective.
+MP-13-107;MP;13;Trading et support;Joueur réellement impactant.
+MP-13-108;MP;13;Trading et support;Joueur passif.
+MP-13-109;MP;13;Trading et support;Joueur prenant des risques utiles.
+MP-13-110;MP;13;Trading et support;Joueur accumulant des kills tardifs peu déterminants.
+MP-13-111;MP;13;Trading et support;Joueur créant de l'espace sans obtenir beaucoup de kills.
+MP-13-112;MP;13;Opening et duels;First kill.
+MP-13-113;MP;13;Opening et duels;First death.
+MP-13-114;MP;13;Opening et duels;Opening attempts.
+MP-13-115;MP;13;Opening et duels;Opening success rate.
+MP-13-116;MP;13;Opening et duels;Opening impact.
+MP-13-117;MP;13;Opening et duels;Duels gagnés.
+MP-13-118;MP;13;Opening et duels;Duels perdus.
+MP-13-119;MP;13;Opening et duels;Matchups.
+MP-13-120;MP;13;Opening et duels;Duels par arme.
+MP-13-121;MP;13;Opening et duels;Duels par distance.
+MP-13-122;MP;13;Opening et duels;Duels par position.
+MP-13-123;MP;13;Opening et duels;Duels par état de mouvement.
+MP-13-124;MP;13;Opening et duels;Duels avec avantage ou désavantage contextuel.
+MP-13-125;MP;13;Utility Analytics;Dégâts utilitaires.
+MP-13-126;MP;13;Utility Analytics;Flash assists.
+MP-13-127;MP;13;Utility Analytics;Durée d'aveuglement utile.
+MP-13-128;MP;13;Utility Analytics;Aveuglement allié.
+MP-13-129;MP;13;Utility Analytics;Smoke efficiency.
+MP-13-130;MP;13;Utility Analytics;Blocage des lignes de vision.
+MP-13-131;MP;13;Utility Analytics;Contrôle territorial.
+MP-13-132;MP;13;Utility Analytics;Grenades inutilisées.
+MP-13-133;MP;13;Utility Analytics;Grenades perdues.
+MP-13-134;MP;13;Utility Analytics;Timing.
+MP-13-135;MP;13;Utility Analytics;Impact sur les objectifs.
+MP-13-136;MP;13;Utility Analytics;Rentabilité économique.
+MP-13-137;MP;13;Économie;Économies réalisées.
+MP-13-138;MP;13;Économie;Rentabilité des achats.
+MP-13-139;MP;13;Économie;Équipement perdu.
+MP-13-140;MP;13;Économie;Équipement conservé.
+MP-13-141;MP;13;Économie;Contribution des drops.
+MP-13-142;MP;13;Économie;Eco rounds.
+MP-13-143;MP;13;Économie;Force buys.
+MP-13-144;MP;13;Économie;Full buys.
+MP-13-145;MP;13;Économie;Victoires en désavantage économique.
+MP-13-146;MP;13;Économie;Défaites en avantage économique.
+MP-13-147;MP;13;Économie;Gestion collective.
+MP-13-148;MP;13;Clutches;1v1.
+MP-13-149;MP;13;Clutches;1v2.
+MP-13-150;MP;13;Clutches;1v3.
+MP-13-151;MP;13;Clutches;1v4.
+MP-13-152;MP;13;Clutches;1v5.
+MP-13-153;MP;13;Clutches;Tentatives.
+MP-13-154;MP;13;Clutches;Réussites.
+MP-13-155;MP;13;Clutches;Taux de réussite.
+MP-13-156;MP;13;Clutches;Conditions initiales.
+MP-13-157;MP;13;Clutches;Temps restant.
+MP-13-158;MP;13;Clutches;Équipement.
+MP-13-159;MP;13;Clutches;Contexte de l'objectif.
+MP-13-160;MP;13;Game sense;Timing.
+MP-13-161;MP;13;Game sense;Rotations.
+MP-13-162;MP;13;Game sense;Gestion des informations.
+MP-13-163;MP;13;Game sense;Choix des duels.
+MP-13-164;MP;13;Game sense;Gestion des objectifs.
+MP-13-165;MP;13;Game sense;Prise de risques.
+MP-13-166;MP;13;Game sense;Adaptation.
+MP-13-167;MP;13;Game sense;Décisions sous pression.
+MP-13-168;MP;13;Filtres universels;Période.
+MP-13-169;MP;13;Filtres universels;Derniers matchs.
+MP-13-170;MP;13;Filtres universels;Saison.
+MP-13-171;MP;13;Filtres universels;Patch.
+MP-13-172;MP;13;Filtres universels;Map.
+MP-13-173;MP;13;Filtres universels;Arme.
+MP-13-174;MP;13;Filtres universels;Côté.
+MP-13-175;MP;13;Filtres universels;Rang.
+MP-13-176;MP;13;Filtres universels;Mode de jeu.
+MP-13-177;MP;13;Filtres universels;Région.
+MP-13-178;MP;13;Filtres universels;Solo.
+MP-13-179;MP;13;Filtres universels;Duo.
+MP-13-180;MP;13;Filtres universels;Groupe.
+MP-13-181;MP;13;Filtres universels;Équipe.
+MP-13-182;MP;13;Filtres universels;Type de round.
+MP-13-183;MP;13;Filtres universels;Type d'achat.
+MP-13-184;MP;13;Filtres universels;Résultat.
+MP-14-001;MP;14;S-Rating — Rating natif Project S;Rating classique.
+MP-14-002;MP;14;S-Rating — Rating natif Project S;Impact individuel.
+MP-14-003;MP;14;S-Rating — Rating natif Project S;Contribution aux rounds.
+MP-14-004;MP;14;S-Rating — Rating natif Project S;Variation de probabilité de victoire.
+MP-14-005;MP;14;S-Rating — Rating natif Project S;Contribution aux objectifs.
+MP-14-006;MP;14;S-Rating — Rating natif Project S;Impact économique.
+MP-14-007;MP;14;S-Rating — Rating natif Project S;Trading.
+MP-14-008;MP;14;S-Rating — Rating natif Project S;Création d'espace.
+MP-14-009;MP;14;S-Rating — Rating natif Project S;Support.
+MP-14-010;MP;14;S-Rating — Rating natif Project S;Régularité.
+MP-14-011;MP;14;S-Rating — Rating natif Project S;Contexte des duels.
+MP-14-012;MP;14;S-Rating — Rating natif Project S;Impact sur les rounds : 30 %.
+MP-14-013;MP;14;S-Rating — Rating natif Project S;Efficacité des duels : 20 %.
+MP-14-014;MP;14;S-Rating — Rating natif Project S;Contribution collective : 15 %.
+MP-14-015;MP;14;S-Rating — Rating natif Project S;Placement et trading : 15 %.
+MP-14-016;MP;14;S-Rating — Rating natif Project S;Objectifs : 10 %.
+MP-14-017;MP;14;S-Rating — Rating natif Project S;Utilitaires et économie : 10 %.
+MP-14-018;MP;14;S-Rating — Rating natif Project S;Rating par match.
+MP-14-019;MP;14;S-Rating — Rating natif Project S;Rating par round.
+MP-14-020;MP;14;S-Rating — Rating natif Project S;Rating par map.
+MP-14-021;MP;14;S-Rating — Rating natif Project S;Rating par rôle lorsque pertinent.
+MP-14-022;MP;14;S-Rating — Rating natif Project S;Rating par saison.
+MP-14-023;MP;14;S-Rating — Rating natif Project S;Historique.
+MP-14-024;MP;14;S-Rating — Rating natif Project S;Comparaison.
+MP-14-025;MP;14;S-Rating — Rating natif Project S;Décomposition.
+MP-14-026;MP;14;S-Rating — Rating natif Project S;Explication.
+MP-14-027;MP;14;S-Rating — Rating natif Project S;Versionnement.
+MP-15-001;MP;15;Analyse complète des matchs;Overview.
+MP-15-002;MP;15;Analyse complète des matchs;Scoreboard.
+MP-15-003;MP;15;Analyse complète des matchs;Timeline.
+MP-15-004;MP;15;Analyse complète des matchs;Aim.
+MP-15-005;MP;15;Analyse complète des matchs;Movement.
+MP-15-006;MP;15;Analyse complète des matchs;Positioning.
+MP-15-007;MP;15;Analyse complète des matchs;Utility.
+MP-15-008;MP;15;Analyse complète des matchs;Economy.
+MP-15-009;MP;15;Analyse complète des matchs;Duels.
+MP-15-010;MP;15;Analyse complète des matchs;Objectives.
+MP-15-011;MP;15;Analyse complète des matchs;Heatmaps.
+MP-15-012;MP;15;Analyse complète des matchs;Replay.
+MP-15-013;MP;15;Analyse complète des matchs;Highlights.
+MP-15-014;MP;15;Analyse complète des matchs;Coaching.
+MP-15-015;MP;15;Scoreboard enrichi;Joueurs.
+MP-15-016;MP;15;Scoreboard enrichi;Kills.
+MP-15-017;MP;15;Scoreboard enrichi;Deaths.
+MP-15-018;MP;15;Scoreboard enrichi;Assists.
+MP-15-019;MP;15;Scoreboard enrichi;ADR.
+MP-15-020;MP;15;Scoreboard enrichi;KAST.
+MP-15-021;MP;15;Scoreboard enrichi;HS%.
+MP-15-022;MP;15;Scoreboard enrichi;S-Rating.
+MP-15-023;MP;15;Scoreboard enrichi;Opening.
+MP-15-024;MP;15;Scoreboard enrichi;Trades.
+MP-15-025;MP;15;Scoreboard enrichi;Utility.
+MP-15-026;MP;15;Scoreboard enrichi;Objectifs.
+MP-15-027;MP;15;Scoreboard enrichi;Impact.
+MP-15-028;MP;15;Timeline intelligente;Kills.
+MP-15-029;MP;15;Timeline intelligente;Opening.
+MP-15-030;MP;15;Timeline intelligente;Trade.
+MP-15-031;MP;15;Timeline intelligente;Clutch.
+MP-15-032;MP;15;Timeline intelligente;Multi-kill.
+MP-15-033;MP;15;Timeline intelligente;Grenades.
+MP-15-034;MP;15;Timeline intelligente;Objectifs.
+MP-15-035;MP;15;Timeline intelligente;Erreurs détectées.
+MP-15-036;MP;15;Timeline intelligente;Changements d'avantage.
+MP-15-037;MP;15;Timeline intelligente;Actions décisives.
+MP-15-038;MP;15;Matrice des duels;Kills.
+MP-15-039;MP;15;Matrice des duels;Deaths.
+MP-15-040;MP;15;Matrice des duels;Dégâts.
+MP-15-041;MP;15;Matrice des duels;Nombre de duels.
+MP-15-042;MP;15;Matrice des duels;Armes utilisées.
+MP-15-043;MP;15;Matrice des duels;Positions.
+MP-15-044;MP;15;Matrice des duels;Résultats.
+MP-15-045;MP;15;Matrice des duels;Replays correspondants.
+MP-15-046;MP;15;Heatmaps;Kills.
+MP-15-047;MP;15;Heatmaps;Deaths.
+MP-15-048;MP;15;Heatmaps;Tirs.
+MP-15-049;MP;15;Heatmaps;Dégâts.
+MP-15-050;MP;15;Heatmaps;Déplacements.
+MP-15-051;MP;15;Heatmaps;Positions.
+MP-15-052;MP;15;Heatmaps;Grenades.
+MP-15-053;MP;15;Heatmaps;Zones contrôlées.
+MP-15-054;MP;15;Heatmaps;Ouvertures.
+MP-15-055;MP;15;Heatmaps;Clutches.
+MP-15-056;MP;15;Heatmaps;Objectifs.
+MP-15-057;MP;15;Analyse comparative;Deux joueurs.
+MP-15-058;MP;15;Analyse comparative;Deux équipes.
+MP-15-059;MP;15;Analyse comparative;Deux matchs.
+MP-15-060;MP;15;Analyse comparative;Deux périodes.
+MP-15-061;MP;15;Analyse comparative;Deux patchs.
+MP-15-062;MP;15;Analyse comparative;Les performances du joueur par rapport à son rang.
+MP-16-001;MP;16;Analyse post-match;Points forts.
+MP-16-002;MP;16;Analyse post-match;Faiblesses.
+MP-16-003;MP;16;Analyse post-match;Erreurs répétées.
+MP-16-004;MP;16;Analyse post-match;Mauvaises habitudes.
+MP-16-005;MP;16;Analyse post-match;Progression.
+MP-16-006;MP;16;Analyse post-match;Régressions.
+MP-16-007;MP;16;Analyse post-match;Difficultés par map.
+MP-16-008;MP;16;Analyse post-match;Difficultés par arme.
+MP-16-009;MP;16;Analyse post-match;Difficultés par situation.
+MP-16-010;MP;16;Analyse post-match;Une explication.
+MP-16-011;MP;16;Analyse post-match;Les données utilisées.
+MP-16-012;MP;16;Analyse post-match;Le niveau de confiance.
+MP-16-013;MP;16;Analyse post-match;Un ou plusieurs exemples réels.
+MP-16-014;MP;16;Analyse post-match;Un lien vers le replay.
+MP-16-015;MP;16;Analyse post-match;Une suggestion d'amélioration.
+MP-16-016;MP;16;Analyse post-match;Un exercice associé lorsque disponible.
+MP-16-017;MP;16;Exemples;Identifie les situations.
+MP-16-018;MP;16;Exemples;Montre les tirs concernés.
+MP-16-019;MP;16;Exemples;Compare avec ses performances habituelles.
+MP-16-020;MP;16;Exemples;Propose un exercice de movement.
+MP-16-021;MP;16;Exemples;Identifie les situations.
+MP-16-022;MP;16;Exemples;Analyse les positions des alliés.
+MP-16-023;MP;16;Exemples;Vérifie les possibilités de trade.
+MP-16-024;MP;16;Exemples;Affiche les replays.
+MP-16-025;MP;16;Exemples;Propose des alternatives raisonnables.
+MP-16-026;MP;16;Rapports;Rapport de match.
+MP-16-027;MP;16;Rapports;Rapport quotidien.
+MP-16-028;MP;16;Rapports;Rapport hebdomadaire.
+MP-16-029;MP;16;Rapports;Rapport mensuel.
+MP-16-030;MP;16;Rapports;Rapport de saison.
+MP-16-031;MP;16;Architecture du coaching;Règles déterministes.
+MP-16-032;MP;16;Architecture du coaching;Modèles statistiques.
+MP-16-033;MP;16;Architecture du coaching;Analyse contextuelle.
+MP-16-034;MP;16;Architecture du coaching;Algorithmes reproductibles.
+MP-16-035;MP;16;Architecture du coaching;Explicabilité.
+MP-17-001;MP;17;Statistiques des armes;Popularité.
+MP-17-002;MP;17;Statistiques des armes;Nombre d'achats.
+MP-17-003;MP;17;Statistiques des armes;Fréquence d'utilisation.
+MP-17-004;MP;17;Statistiques des armes;Kills.
+MP-17-005;MP;17;Statistiques des armes;Dégâts.
+MP-17-006;MP;17;Statistiques des armes;Précision.
+MP-17-007;MP;17;Statistiques des armes;Headshots.
+MP-17-008;MP;17;Statistiques des armes;Efficacité par distance.
+MP-17-009;MP;17;Statistiques des armes;Efficacité économique.
+MP-17-010;MP;17;Statistiques des armes;Duels gagnés.
+MP-17-011;MP;17;Statistiques des armes;Performance par rang.
+MP-17-012;MP;17;Statistiques des armes;Performance par map.
+MP-17-013;MP;17;Statistiques des armes;Performance par côté.
+MP-17-014;MP;17;Statistiques des armes;Évolution par patch.
+MP-17-015;MP;17;Statistiques des armes;Comparaison entre armes.
+MP-17-016;MP;17;Statistiques des maps;Popularité.
+MP-17-017;MP;17;Statistiques des maps;Nombre de matchs.
+MP-17-018;MP;17;Statistiques des maps;Winrate par côté.
+MP-17-019;MP;17;Statistiques des maps;Durée moyenne.
+MP-17-020;MP;17;Statistiques des maps;Sites privilégiés.
+MP-17-021;MP;17;Statistiques des maps;Zones contestées.
+MP-17-022;MP;17;Statistiques des maps;Opening duels.
+MP-17-023;MP;17;Statistiques des maps;Heatmaps globales.
+MP-17-024;MP;17;Statistiques des maps;Retake success rate.
+MP-17-025;MP;17;Statistiques des maps;Post-plant success rate.
+MP-17-026;MP;17;Statistiques des maps;Efficacité des équipements.
+MP-17-027;MP;17;Statistiques des maps;Performance par rang.
+MP-17-028;MP;17;Statistiques des maps;Évolution par patch.
+MP-17-029;MP;17;Statistiques globales;Distribution des rangs.
+MP-17-030;MP;17;Statistiques globales;Population active.
+MP-17-031;MP;17;Statistiques globales;Nombre de matchs.
+MP-17-032;MP;17;Statistiques globales;Nombre de rounds.
+MP-17-033;MP;17;Statistiques globales;Temps de jeu.
+MP-17-034;MP;17;Statistiques globales;Répartition des modes.
+MP-17-035;MP;17;Statistiques globales;Évolution des performances.
+MP-17-036;MP;17;Statistiques globales;Records.
+MP-17-037;MP;17;Statistiques globales;Tendances.
+MP-17-038;MP;17;Statistiques globales;Statistiques par région lorsque les volumes le permettent.
+MP-17-039;MP;17;Statistiques globales;Évolution entre saisons.
+MP-17-040;MP;17;Fiabilité statistique;Taille de l'échantillon.
+MP-17-041;MP;17;Fiabilité statistique;Période.
+MP-17-042;MP;17;Fiabilité statistique;Patch.
+MP-17-043;MP;17;Fiabilité statistique;Filtres.
+MP-17-044;MP;17;Fiabilité statistique;Niveau de confiance lorsque pertinent.
+MP-17-045;MP;17;Équilibrage interne;Armes dominantes.
+MP-17-046;MP;17;Équilibrage interne;Maps déséquilibrées.
+MP-17-047;MP;17;Équilibrage interne;Variations anormales.
+MP-17-048;MP;17;Équilibrage interne;Effets des patchs.
+MP-17-049;MP;17;Équilibrage interne;Régressions du mouvement.
+MP-17-050;MP;17;Équilibrage interne;Régressions du gunplay.
+MP-17-051;MP;17;Équilibrage interne;Régressions du netcode.
+MP-17-052;MP;17;Équilibrage interne;Problèmes économiques.
+MP-17-053;MP;17;Équilibrage interne;Écarts entre rangs.
+MP-18-001;MP;18;Aim Trainer;Static targets.
+MP-18-002;MP;18;Aim Trainer;Dynamic targets.
+MP-18-003;MP;18;Aim Trainer;Flick training.
+MP-18-004;MP;18;Aim Trainer;Tracking.
+MP-18-005;MP;18;Aim Trainer;Micro-adjustments.
+MP-18-006;MP;18;Aim Trainer;Target switching.
+MP-18-007;MP;18;Aim Trainer;Précision.
+MP-18-008;MP;18;Aim Trainer;Vitesse.
+MP-18-009;MP;18;Aim Trainer;Régularité.
+MP-18-010;MP;18;Aim Trainer;Historique.
+MP-18-011;MP;18;Aim Trainer;Records.
+MP-18-012;MP;18;Aim Trainer;Classements.
+MP-18-013;MP;18;Recoil Simulator;Sélection de l'arme.
+MP-18-014;MP;18;Recoil Simulator;Visualisation du pattern.
+MP-18-015;MP;18;Recoil Simulator;Simulation.
+MP-18-016;MP;18;Recoil Simulator;Contrôle interactif.
+MP-18-017;MP;18;Recoil Simulator;Comparaison du résultat.
+MP-18-018;MP;18;Recoil Simulator;Analyse par balle.
+MP-18-019;MP;18;Recoil Simulator;Exercices.
+MP-18-020;MP;18;Recoil Simulator;Progression.
+MP-18-021;MP;18;Recoil Simulator;Export des résultats.
+MP-18-022;MP;18;Movement Trainer;Counter-strafe.
+MP-18-023;MP;18;Movement Trainer;Arrêt avant tir.
+MP-18-024;MP;18;Movement Trainer;Strafing.
+MP-18-025;MP;18;Movement Trainer;Timing.
+MP-18-026;MP;18;Movement Trainer;Coordination mouvement et tir.
+MP-18-027;MP;18;Crosshair Generator;Personnalisation.
+MP-18-028;MP;18;Crosshair Generator;Prévisualisation.
+MP-18-029;MP;18;Crosshair Generator;Test dynamique.
+MP-18-030;MP;18;Crosshair Generator;Import.
+MP-18-031;MP;18;Crosshair Generator;Export.
+MP-18-032;MP;18;Crosshair Generator;Partage par URL.
+MP-18-033;MP;18;Crosshair Generator;Synchronisation avec le compte lorsque possible.
+MP-18-034;MP;18;Crosshair Generator;Presets.
+MP-18-035;MP;18;Map Explorer;Navigation.
+MP-18-036;MP;18;Map Explorer;Callouts.
+MP-18-037;MP;18;Map Explorer;Étages.
+MP-18-038;MP;18;Map Explorer;Positions.
+MP-18-039;MP;18;Map Explorer;Distances.
+MP-18-040;MP;18;Map Explorer;Lignes de vision.
+MP-18-041;MP;18;Map Explorer;Trajectoires d'équipement.
+MP-18-042;MP;18;Map Explorer;Annotations.
+MP-18-043;MP;18;Map Explorer;Planification.
+MP-18-044;MP;18;Map Explorer;Heatmaps publiques.
+MP-18-045;MP;18;Nade Solver;Recherche de trajectoires.
+MP-18-046;MP;18;Nade Solver;Sélection du point de départ.
+MP-18-047;MP;18;Nade Solver;Sélection de la cible.
+MP-18-048;MP;18;Nade Solver;Obstacles.
+MP-18-049;MP;18;Nade Solver;Rebonds.
+MP-18-050;MP;18;Nade Solver;Prévisualisation 2D.
+MP-18-051;MP;18;Nade Solver;Prévisualisation 3D.
+MP-18-052;MP;18;Nade Solver;Bibliothèque.
+MP-18-053;MP;18;Nade Solver;Partage.
+MP-18-054;MP;18;Nade Solver;Validation dans la simulation native.
+MP-19-001;MP;19;Recherche globale;Joueurs.
+MP-19-002;MP;19;Recherche globale;Équipes.
+MP-19-003;MP;19;Recherche globale;Matchs.
+MP-19-004;MP;19;Recherche globale;Armes.
+MP-19-005;MP;19;Recherche globale;Maps.
+MP-19-006;MP;19;Recherche globale;Tournois.
+MP-19-007;MP;19;Recherche globale;Guides.
+MP-19-008;MP;19;Recherche globale;Patchs.
+MP-19-009;MP;19;Recherche globale;Replays.
+MP-19-010;MP;19;Recherche globale;Outils.
+MP-19-011;MP;19;Recherche globale;Statistiques.
+MP-19-012;MP;19;Recherche globale;Autocomplétion.
+MP-19-013;MP;19;Recherche globale;Tolérance aux fautes.
+MP-19-014;MP;19;Recherche globale;Recherche par identifiant.
+MP-19-015;MP;19;Recherche globale;Suggestions.
+MP-19-016;MP;19;Recherche globale;Historique.
+MP-19-017;MP;19;Recherche globale;Navigation clavier.
+MP-19-018;MP;19;Recherche globale;Filtres.
+MP-19-019;MP;19;Recherche globale;Raccourcis.
+MP-19-020;MP;19;Recherche globale;Résultats catégorisés.
+MP-20-001;MP;20;Project S Competitive;Elo/MMR.
+MP-20-002;MP;20;Project S Competitive;Rangs.
+MP-20-003;MP;20;Project S Competitive;Saisons.
+MP-20-004;MP;20;Project S Competitive;Leaderboards.
+MP-20-005;MP;20;Project S Competitive;Classement mondial.
+MP-20-006;MP;20;Project S Competitive;Classement régional.
+MP-20-007;MP;20;Project S Competitive;Historique.
+MP-20-008;MP;20;Project S Competitive;Records.
+MP-20-009;MP;20;Project S Competitive;Placement initial.
+MP-20-010;MP;20;Project S Competitive;Matchmaking.
+MP-20-011;MP;20;Project S Competitive;Gestion des groupes.
+MP-20-012;MP;20;Project S Competitive;Historique compétitif.
+MP-20-013;MP;20;Project S Competitive;Matchs de qualification.
+MP-20-014;MP;20;Project S Competitive;Progression.
+MP-20-015;MP;20;Project S Competitive;Statistiques par rang.
+MP-20-016;MP;20;Project S Competitive;Gestion des abandons.
+MP-20-017;MP;20;Project S Competitive;Invalidation des matchs.
+MP-20-018;MP;20;Project S Competitive;Corrections de classement auditées.
+MP-20-019;MP;20;Project S Competitive;Manipulation des résultats.
+MP-20-020;MP;20;Project S Competitive;Boosting.
+MP-20-021;MP;20;Project S Competitive;Win trading.
+MP-20-022;MP;20;Project S Competitive;Abus des matchs privés.
+MP-20-023;MP;20;Project S Competitive;Manipulation de statistiques.
+MP-20-024;MP;20;Project S Competitive;Modification client du score.
+MP-21-001;MP;21;Teams et outils tactiques;Gestion des équipes.
+MP-21-002;MP;21;Teams et outils tactiques;Roster.
+MP-21-003;MP;21;Teams et outils tactiques;Rôles.
+MP-21-004;MP;21;Teams et outils tactiques;Permissions.
+MP-21-005;MP;21;Teams et outils tactiques;Invitations.
+MP-21-006;MP;21;Teams et outils tactiques;Historique.
+MP-21-007;MP;21;Teams et outils tactiques;Statistiques collectives.
+MP-21-008;MP;21;Teams et outils tactiques;Statistiques individuelles.
+MP-21-009;MP;21;Teams et outils tactiques;Comparaison.
+MP-21-010;MP;21;Teams et outils tactiques;Scouting.
+MP-21-011;MP;21;Teams et outils tactiques;Scrim tracker.
+MP-21-012;MP;21;Teams et outils tactiques;Calendrier.
+MP-21-013;MP;21;Teams et outils tactiques;Objectifs.
+MP-21-014;MP;21;Teams et outils tactiques;Playbooks.
+MP-21-015;MP;21;Teams et outils tactiques;Map planner.
+MP-21-016;MP;21;Teams et outils tactiques;Utility book.
+MP-21-017;MP;21;Teams et outils tactiques;Annotations.
+MP-21-018;MP;21;Teams et outils tactiques;Bibliothèque de stratégies.
+MP-21-019;MP;21;Teams et outils tactiques;Partage interne.
+MP-21-020;MP;21;Teams et outils tactiques;Dashboard coach.
+MP-21-021;MP;21;Teams et outils tactiques;Revue de matchs collective.
+MP-21-022;MP;21;Teams et outils tactiques;Synergie.
+MP-21-023;MP;21;Teams et outils tactiques;Trading collectif.
+MP-21-024;MP;21;Teams et outils tactiques;Occupation des zones.
+MP-21-025;MP;21;Teams et outils tactiques;Répartition des rôles.
+MP-21-026;MP;21;Teams et outils tactiques;Rotations.
+MP-21-027;MP;21;Teams et outils tactiques;Économie collective.
+MP-21-028;MP;21;Teams et outils tactiques;Exécution des objectifs.
+MP-21-029;MP;21;Teams et outils tactiques;Efficacité des stratégies.
+MP-22-001;MP;22;Esport et communauté;Tournois.
+MP-22-002;MP;22;Esport et communauté;Événements.
+MP-22-003;MP;22;Esport et communauté;Inscriptions.
+MP-22-004;MP;22;Esport et communauté;Brackets.
+MP-22-005;MP;22;Esport et communauté;Calendriers.
+MP-22-006;MP;22;Esport et communauté;Résultats.
+MP-22-007;MP;22;Esport et communauté;Équipes.
+MP-22-008;MP;22;Esport et communauté;Joueurs professionnels.
+MP-22-009;MP;22;Esport et communauté;Historique compétitif.
+MP-22-010;MP;22;Esport et communauté;Matchs diffusés.
+MP-22-011;MP;22;Esport et communauté;Replays publics.
+MP-22-012;MP;22;Esport et communauté;Statistiques esport.
+MP-22-013;MP;22;Esport et communauté;Classements.
+MP-22-014;MP;22;Esport et communauté;Recherche de joueurs.
+MP-22-015;MP;22;Esport et communauté;Recrutement.
+MP-22-016;MP;22;Esport et communauté;Créateurs de contenu.
+MP-22-017;MP;22;Esport et communauté;Playtests communautaires.
+MP-22-018;MP;22;Esport et communauté;Challenges.
+MP-22-019;MP;22;Esport et communauté;Événements saisonniers.
+MP-23-001;MP;23;Game Intel — Encyclopédie du jeu;Armes.
+MP-23-002;MP;23;Game Intel — Encyclopédie du jeu;Équipements.
+MP-23-003;MP;23;Game Intel — Encyclopédie du jeu;Maps.
+MP-23-004;MP;23;Game Intel — Encyclopédie du jeu;Modes.
+MP-23-005;MP;23;Game Intel — Encyclopédie du jeu;Mécaniques.
+MP-23-006;MP;23;Game Intel — Encyclopédie du jeu;Économie.
+MP-23-007;MP;23;Game Intel — Encyclopédie du jeu;Mouvement.
+MP-23-008;MP;23;Game Intel — Encyclopédie du jeu;Recoil.
+MP-23-009;MP;23;Game Intel — Encyclopédie du jeu;Dégâts.
+MP-23-010;MP;23;Game Intel — Encyclopédie du jeu;Guides.
+MP-23-011;MP;23;Game Intel — Encyclopédie du jeu;Callouts.
+MP-23-012;MP;23;Game Intel — Encyclopédie du jeu;Patch notes.
+MP-23-013;MP;23;Game Intel — Encyclopédie du jeu;Configurations.
+MP-23-014;MP;23;Game Intel — Encyclopédie du jeu;Statistiques globales.
+MP-23-015;MP;23;Game Intel — Encyclopédie du jeu;Caractéristiques.
+MP-23-016;MP;23;Game Intel — Encyclopédie du jeu;Statistiques globales.
+MP-23-017;MP;23;Game Intel — Encyclopédie du jeu;Pattern de recoil.
+MP-23-018;MP;23;Game Intel — Encyclopédie du jeu;Comparatifs.
+MP-23-019;MP;23;Game Intel — Encyclopédie du jeu;Évolution par patch.
+MP-23-020;MP;23;Game Intel — Encyclopédie du jeu;Exercices.
+MP-23-021;MP;23;Game Intel — Encyclopédie du jeu;Visualisation.
+MP-23-022;MP;23;Game Intel — Encyclopédie du jeu;Guides.
+MP-23-023;MP;23;Game Intel — Encyclopédie du jeu;Présentation.
+MP-23-024;MP;23;Game Intel — Encyclopédie du jeu;Radar.
+MP-23-025;MP;23;Game Intel — Encyclopédie du jeu;Vue 3D.
+MP-23-026;MP;23;Game Intel — Encyclopédie du jeu;Callouts.
+MP-23-027;MP;23;Game Intel — Encyclopédie du jeu;Statistiques.
+MP-23-028;MP;23;Game Intel — Encyclopédie du jeu;Heatmaps.
+MP-23-029;MP;23;Game Intel — Encyclopédie du jeu;Grenades.
+MP-23-030;MP;23;Game Intel — Encyclopédie du jeu;Stratégies publiques.
+MP-23-031;MP;23;Game Intel — Encyclopédie du jeu;Historique des versions.
+MP-24-001;MP;24;Responsabilités;Ingestion.
+MP-24-002;MP;24;Responsabilités;Validation.
+MP-24-003;MP;24;Responsabilités;Déduplication.
+MP-24-004;MP;24;Responsabilités;Normalisation.
+MP-24-005;MP;24;Responsabilités;Décodage des replays.
+MP-24-006;MP;24;Responsabilités;Calcul des statistiques.
+MP-24-007;MP;24;Responsabilités;Agrégations.
+MP-24-008;MP;24;Responsabilités;Analyse contextuelle.
+MP-24-009;MP;24;Responsabilités;Coaching.
+MP-24-010;MP;24;Responsabilités;Calcul du rating.
+MP-24-011;MP;24;Responsabilités;Génération des highlights.
+MP-24-012;MP;24;Responsabilités;Exposition API.
+MP-24-013;MP;24;Responsabilités;Reprocessing.
+MP-24-014;MP;24;Responsabilités;Monitoring.
+MP-24-015;MP;24;Stockage;PostgreSQL pour les données relationnelles, profils, matchs et agrégations.
+MP-24-016;MP;24;Stockage;Stockage objet compatible S3 pour les replays, chunks et assets.
+MP-24-017;MP;24;Stockage;Cache lorsque les mesures démontrent son utilité.
+MP-24-018;MP;24;Pipeline post-match;Le serveur clôture le match.
+MP-24-019;MP;24;Pipeline post-match;Les données autoritatives sont finalisées.
+MP-24-020;MP;24;Pipeline post-match;Le replay est enregistré.
+MP-24-021;MP;24;Pipeline post-match;Son intégrité est vérifiée.
+MP-24-022;MP;24;Pipeline post-match;Les données sont transférées.
+MP-24-023;MP;24;Pipeline post-match;Un job d'analyse est créé.
+MP-24-024;MP;24;Pipeline post-match;Le worker calcule les statistiques.
+MP-24-025;MP;24;Pipeline post-match;Le worker détecte les événements importants.
+MP-24-026;MP;24;Pipeline post-match;Le rating est calculé.
+MP-24-027;MP;24;Pipeline post-match;Les agrégations sont mises à jour.
+MP-24-028;MP;24;Pipeline post-match;Les profils sont actualisés.
+MP-24-029;MP;24;Pipeline post-match;Le replay est rendu disponible.
+MP-24-030;MP;24;Pipeline post-match;Le coach génère son analyse.
+MP-24-031;MP;24;Pipeline post-match;Le joueur peut consulter son match.
+MP-24-032;MP;24;Pipeline post-match;En attente.
+MP-24-033;MP;24;Pipeline post-match;Enregistrement.
+MP-24-034;MP;24;Pipeline post-match;Transfert.
+MP-24-035;MP;24;Pipeline post-match;Analyse.
+MP-24-036;MP;24;Pipeline post-match;Replay disponible.
+MP-24-037;MP;24;Pipeline post-match;Analyse complète.
+MP-24-038;MP;24;Pipeline post-match;Analyse partielle.
+MP-24-039;MP;24;Pipeline post-match;Échec.
+MP-24-040;MP;24;Pipeline post-match;Nouvelle tentative.
+MP-24-041;MP;24;Fiabilité;Idempotence.
+MP-24-042;MP;24;Fiabilité;Déduplication.
+MP-24-043;MP;24;Fiabilité;Transactions appropriées.
+MP-24-044;MP;24;Fiabilité;Retries.
+MP-24-045;MP;24;Fiabilité;Backoff.
+MP-24-046;MP;24;Fiabilité;Reprise après incident.
+MP-24-047;MP;24;Fiabilité;Jobs interrompus.
+MP-24-048;MP;24;Fiabilité;Validation.
+MP-24-049;MP;24;Fiabilité;Dead letter queue si pertinente.
+MP-24-050;MP;24;Fiabilité;Observabilité.
+MP-24-051;MP;24;Fiabilité;Reprocessing.
+MP-25-001;MP;25;API et intégration web;Players.
+MP-25-002;MP;25;API et intégration web;Profiles.
+MP-25-003;MP;25;API et intégration web;Matches.
+MP-25-004;MP;25;API et intégration web;Rounds.
+MP-25-005;MP;25;API et intégration web;Stats.
+MP-25-006;MP;25;API et intégration web;Ratings.
+MP-25-007;MP;25;API et intégration web;Replays.
+MP-25-008;MP;25;API et intégration web;Highlights.
+MP-25-009;MP;25;API et intégration web;Maps.
+MP-25-010;MP;25;API et intégration web;Weapons.
+MP-25-011;MP;25;API et intégration web;Meta.
+MP-25-012;MP;25;API et intégration web;Leaderboards.
+MP-25-013;MP;25;API et intégration web;Teams.
+MP-25-014;MP;25;API et intégration web;Coach.
+MP-25-015;MP;25;API et intégration web;Academy.
+MP-25-016;MP;25;API et intégration web;Esports.
+MP-25-017;MP;25;API et intégration web;Search.
+MP-25-018;MP;25;API et intégration web;Pagination.
+MP-25-019;MP;25;API et intégration web;Filtres.
+MP-25-020;MP;25;API et intégration web;Tri.
+MP-25-021;MP;25;API et intégration web;Compression.
+MP-25-022;MP;25;API et intégration web;Cache.
+MP-25-023;MP;25;API et intégration web;ETags.
+MP-25-024;MP;25;API et intégration web;Validation.
+MP-25-025;MP;25;API et intégration web;Rate limiting.
+MP-25-026;MP;25;API et intégration web;Permissions.
+MP-25-027;MP;25;API et intégration web;Contrats versionnés.
+MP-25-028;MP;25;API et intégration web;Documentation OpenAPI si adaptée.
+MP-26-001;MP;26;Intégrité compétitive;Positions adverses cachées.
+MP-26-002;MP;26;Intégrité compétitive;Informations non autorisées.
+MP-26-003;MP;26;Intégrité compétitive;Replays complets.
+MP-26-004;MP;26;Intégrité compétitive;Données de visibilité confidentielles.
+MP-26-005;MP;26;Intégrité compétitive;Informations tactiques issues de la simulation complète.
+MP-26-006;MP;26;Intégrité compétitive;Télémétrie susceptible de créer un avantage injuste.
+MP-26-007;MP;26;Sécurité;Accès non autorisés.
+MP-26-008;MP;26;Sécurité;IDOR.
+MP-26-009;MP;26;Sécurité;Injection.
+MP-26-010;MP;26;Sécurité;XSS.
+MP-26-011;MP;26;Sécurité;CSRF.
+MP-26-012;MP;26;Sécurité;Abus d'API.
+MP-26-013;MP;26;Sécurité;Falsification d'événements.
+MP-26-014;MP;26;Sécurité;Replays malformés.
+MP-26-015;MP;26;Sécurité;Décompression malveillante.
+MP-26-016;MP;26;Sécurité;Saturation du stockage.
+MP-26-017;MP;26;Sécurité;Téléversement non autorisé.
+MP-26-018;MP;26;Sécurité;Manipulation des statistiques.
+MP-26-019;MP;26;Sécurité;Modification des résultats.
+MP-26-020;MP;26;Confidentialité;Paramètres de profil.
+MP-26-021;MP;26;Confidentialité;Permissions de partage.
+MP-26-022;MP;26;Confidentialité;Gestion des replays privés.
+MP-26-023;MP;26;Confidentialité;Gestion des équipes privées.
+MP-26-024;MP;26;Confidentialité;Suppression du compte.
+MP-26-025;MP;26;Confidentialité;Export des données.
+MP-26-026;MP;26;Confidentialité;Politique de conservation.
+MP-26-027;MP;26;Confidentialité;Pseudonymisation lorsque pertinente.
+MP-26-028;MP;26;Confidentialité;Minimisation des données.
+MP-26-029;MP;26;Confidentialité;Respect du RGPD.
+MP-27-001;MP;27;Automatisation des contenus et des assets;Patch notes.
+MP-27-002;MP;27;Automatisation des contenus et des assets;Releases.
+MP-27-003;MP;27;Automatisation des contenus et des assets;Configurations d'armes.
+MP-27-004;MP;27;Automatisation des contenus et des assets;Versions des maps.
+MP-27-005;MP;27;Automatisation des contenus et des assets;Documentation technique.
+MP-27-006;MP;27;Automatisation des contenus et des assets;Roadmap publique.
+MP-27-007;MP;27;Automatisation des contenus et des assets;Devlogs.
+MP-27-008;MP;27;Automatisation des contenus et des assets;Informations de téléchargement.
+MP-27-009;MP;27;Automatisation des contenus et des assets;Manifestes d'assets.
+MP-27-010;MP;27;Automatisation des contenus et des assets;Compatibilité des replays.
+MP-27-011;MP;27;Automatisation des contenus et des assets;Données de l'encyclopédie.
+MP-27-012;MP;27;Automatisation des contenus et des assets;Génération de radars 2D.
+MP-27-013;MP;27;Automatisation des contenus et des assets;Export des maps 3D.
+MP-27-014;MP;27;Automatisation des contenus et des assets;Export des modèles.
+MP-27-015;MP;27;Automatisation des contenus et des assets;Optimisation des textures.
+MP-27-016;MP;27;Automatisation des contenus et des assets;Génération des miniatures.
+MP-27-017;MP;27;Automatisation des contenus et des assets;Génération des cartes Open Graph.
+MP-27-018;MP;27;Automatisation des contenus et des assets;Vérification des hashes.
+MP-27-019;MP;27;Automatisation des contenus et des assets;Validation des assets.
+MP-27-020;MP;27;Automatisation des contenus et des assets;Publication versionnée.
+MP-28-001;MP;28;Performance globale du site;Chargement initial léger.
+MP-28-002;MP;28;Performance globale du site;Rendu adapté à chaque page.
+MP-28-003;MP;28;Performance globale du site;Code splitting.
+MP-28-004;MP;28;Performance globale du site;Lazy loading.
+MP-28-005;MP;28;Performance globale du site;Virtualisation des tableaux volumineux.
+MP-28-006;MP;28;Performance globale du site;Cache intelligent.
+MP-28-007;MP;28;Performance globale du site;Compression.
+MP-28-008;MP;28;Performance globale du site;Optimisation des images.
+MP-28-009;MP;28;Performance globale du site;Préchargement pertinent.
+MP-28-010;MP;28;Performance globale du site;Chargement progressif.
+MP-28-011;MP;28;Performance globale du site;Web Workers.
+MP-28-012;MP;28;Performance globale du site;Requêtes annulables.
+MP-28-013;MP;28;Performance globale du site;Déduplication des requêtes.
+MP-28-014;MP;28;Performance globale du site;Préagrégations.
+MP-28-015;MP;28;Performance globale du site;Site vitrine.
+MP-28-016;MP;28;Performance globale du site;Profils.
+MP-28-017;MP;28;Performance globale du site;Recherche.
+MP-28-018;MP;28;Performance globale du site;Dashboards.
+MP-28-019;MP;28;Performance globale du site;Replay 2D.
+MP-28-020;MP;28;Performance globale du site;Replay 3D.
+MP-28-021;MP;28;Performance globale du site;Academy.
+MP-28-022;MP;28;Performance globale du site;Administration.
+MP-29-001;MP;29;Tests unitaires;Chaque statistique.
+MP-29-002;MP;29;Tests unitaires;Chaque formule.
+MP-29-003;MP;29;Tests unitaires;Rating.
+MP-29-004;MP;29;Tests unitaires;Elo/MMR.
+MP-29-005;MP;29;Tests unitaires;Parsing.
+MP-29-006;MP;29;Tests unitaires;Compression.
+MP-29-007;MP;29;Tests unitaires;Décompression.
+MP-29-008;MP;29;Tests unitaires;Événements.
+MP-29-009;MP;29;Tests unitaires;Validation.
+MP-29-010;MP;29;Tests unitaires;Permissions.
+MP-29-011;MP;29;Tests unitaires;Agrégations.
+MP-29-012;MP;29;Tests unitaires;Filtres.
+MP-29-013;MP;29;Tests unitaires;Calculs économiques.
+MP-29-014;MP;29;Tests unitaires;Détection des clutches.
+MP-29-015;MP;29;Tests unitaires;Détection des trades.
+MP-29-016;MP;29;Tests unitaires;Analyse des tirs.
+MP-29-017;MP;29;Tests unitaires;Analyse des mouvements.
+MP-29-018;MP;29;Tests unitaires;Trajectoires.
+MP-29-019;MP;29;Tests d'intégration;Serveur → collecteur.
+MP-29-020;MP;29;Tests d'intégration;Collecteur → stockage.
+MP-29-021;MP;29;Tests d'intégration;Stockage → worker.
+MP-29-022;MP;29;Tests d'intégration;Worker → statistiques.
+MP-29-023;MP;29;Tests d'intégration;Statistiques → API.
+MP-29-024;MP;29;Tests d'intégration;API → interface.
+MP-29-025;MP;29;Tests d'intégration;Replay → viewer 2D.
+MP-29-026;MP;29;Tests d'intégration;Replay → viewer 3D.
+MP-29-027;MP;29;Tests d'intégration;Authentification → permissions.
+MP-29-028;MP;29;Tests d'intégration;Mise à jour du jeu → compatibilité des replays.
+MP-29-029;MP;29;Golden datasets;Kills.
+MP-29-030;MP;29;Golden datasets;Deaths.
+MP-29-031;MP;29;Golden datasets;ADR.
+MP-29-032;MP;29;Golden datasets;KAST.
+MP-29-033;MP;29;Golden datasets;Trades.
+MP-29-034;MP;29;Golden datasets;Opening.
+MP-29-035;MP;29;Golden datasets;Clutches.
+MP-29-036;MP;29;Golden datasets;Économie.
+MP-29-037;MP;29;Golden datasets;Dégâts.
+MP-29-038;MP;29;Golden datasets;Objectifs.
+MP-29-039;MP;29;Golden datasets;Positions.
+MP-29-040;MP;29;Golden datasets;Tirs.
+MP-29-041;MP;29;Golden datasets;Rounds.
+MP-29-042;MP;29;Golden datasets;Scores.
+MP-29-043;MP;29;Tests de fidélité des replays;Position réelle contre position reconstruite.
+MP-29-044;MP;29;Tests de fidélité des replays;Orientation réelle contre orientation reconstruite.
+MP-29-045;MP;29;Tests de fidélité des replays;Tirs.
+MP-29-046;MP;29;Tests de fidélité des replays;Impacts.
+MP-29-047;MP;29;Tests de fidélité des replays;Santé.
+MP-29-048;MP;29;Tests de fidélité des replays;Éliminations.
+MP-29-049;MP;29;Tests de fidélité des replays;Grenades.
+MP-29-050;MP;29;Tests de fidélité des replays;Objectifs.
+MP-29-051;MP;29;Tests de fidélité des replays;Synchronisation 2D/3D.
+MP-29-052;MP;29;Tests de fidélité des replays;Recherche temporelle.
+MP-29-053;MP;29;Tests de fidélité des replays;Lecture après changement de version.
+MP-29-054;MP;29;Tests de fidélité des replays;Lecture après interruption.
+MP-29-055;MP;29;Tests de fidélité des replays;Replays volumineux.
+MP-29-056;MP;29;Tests de charge;Plusieurs serveurs.
+MP-29-057;MP;29;Tests de charge;Matchs simultanés.
+MP-29-058;MP;29;Tests de charge;Uploads de replays.
+MP-29-059;MP;29;Tests de charge;Jobs concurrents.
+MP-29-060;MP;29;Tests de charge;Reprocessing.
+MP-29-061;MP;29;Tests de charge;Consultations de profils.
+MP-29-062;MP;29;Tests de charge;Recherches.
+MP-29-063;MP;29;Tests de charge;Lecture simultanée de replays.
+MP-29-064;MP;29;Tests de charge;Requêtes statistiques importantes.
+MP-29-065;MP;29;Tests frontend;Télécharger le jeu.
+MP-29-066;MP;29;Tests frontend;Créer ou utiliser un compte.
+MP-29-067;MP;29;Tests frontend;Rechercher un joueur.
+MP-29-068;MP;29;Tests frontend;Consulter un match.
+MP-29-069;MP;29;Tests frontend;Filtrer des statistiques.
+MP-29-070;MP;29;Tests frontend;Ouvrir un replay 2D.
+MP-29-071;MP;29;Tests frontend;Ouvrir un replay 3D.
+MP-29-072;MP;29;Tests frontend;Basculer entre les deux.
+MP-29-073;MP;29;Tests frontend;Partager un événement.
+MP-29-074;MP;29;Tests frontend;Utiliser un exercice.
+MP-29-075;MP;29;Tests frontend;Consulter un rapport de coaching.
+MP-30-001;MP;30;CI/CD et exploitation;Builds reproductibles.
+MP-30-002;MP;30;CI/CD et exploitation;Cache des dépendances.
+MP-30-003;MP;30;CI/CD et exploitation;Exécution parallèle.
+MP-30-004;MP;30;CI/CD et exploitation;Tests ciblés.
+MP-30-005;MP;30;CI/CD et exploitation;Validation des contrats.
+MP-30-006;MP;30;CI/CD et exploitation;Vérification des migrations.
+MP-30-007;MP;30;CI/CD et exploitation;Validation des assets.
+MP-30-008;MP;30;CI/CD et exploitation;Validation des replays.
+MP-30-009;MP;30;CI/CD et exploitation;Benchmarks de régression.
+MP-30-010;MP;30;CI/CD et exploitation;Builds web.
+MP-30-011;MP;30;CI/CD et exploitation;Déploiements contrôlés.
+MP-30-012;MP;30;CI/CD et exploitation;Health checks.
+MP-30-013;MP;30;CI/CD et exploitation;Rollback.
+MP-30-014;MP;30;CI/CD et exploitation;Monitoring.
+MP-30-015;MP;30;CI/CD et exploitation;Logs structurés.
+MP-31-001;MP;31;Documentation obligatoire;Architecture globale.
+MP-31-002;MP;31;Documentation obligatoire;Architecture analytics.
+MP-31-003;MP;31;Documentation obligatoire;Schémas d'événements.
+MP-31-004;MP;31;Documentation obligatoire;Format de replay.
+MP-31-005;MP;31;Documentation obligatoire;Compatibilité.
+MP-31-006;MP;31;Documentation obligatoire;Pipeline des assets.
+MP-31-007;MP;31;Documentation obligatoire;Pipeline post-match.
+MP-31-008;MP;31;Documentation obligatoire;Modèle de stockage.
+MP-31-009;MP;31;Documentation obligatoire;API.
+MP-31-010;MP;31;Documentation obligatoire;Formules statistiques.
+MP-31-011;MP;31;Documentation obligatoire;S-Rating.
+MP-31-012;MP;31;Documentation obligatoire;Elo/MMR.
+MP-31-013;MP;31;Documentation obligatoire;Algorithmes de coaching.
+MP-31-014;MP;31;Documentation obligatoire;Permissions.
+MP-31-015;MP;31;Documentation obligatoire;Politique de conservation.
+MP-31-016;MP;31;Documentation obligatoire;Procédures de déploiement.
+MP-31-017;MP;31;Documentation obligatoire;Procédures de rollback.
+MP-31-018;MP;31;Documentation obligatoire;Procédures de maintenance.
+MP-31-019;MP;31;Documentation obligatoire;Procédures de reprocessing.
+MP-31-020;MP;31;Documentation obligatoire;Benchmarks.
+MP-31-021;MP;31;Documentation obligatoire;Limites connues.
+MP-31-022;MP;31;Documentation obligatoire;Nom.
+MP-31-023;MP;31;Documentation obligatoire;Définition.
+MP-31-024;MP;31;Documentation obligatoire;Formule.
+MP-31-025;MP;31;Documentation obligatoire;Source.
+MP-31-026;MP;31;Documentation obligatoire;Conditions.
+MP-31-027;MP;31;Documentation obligatoire;Exclusions.
+MP-31-028;MP;31;Documentation obligatoire;Précision.
+MP-31-029;MP;31;Documentation obligatoire;Limites.
+MP-31-030;MP;31;Documentation obligatoire;Version.
+MP-31-031;MP;31;Documentation obligatoire;Tests associés.
+MP-32-001;MP;32;Ordre d'implémentation recommandé;Audit.
+MP-32-002;MP;32;Ordre d'implémentation recommandé;Architecture.
+MP-32-003;MP;32;Ordre d'implémentation recommandé;Instrumentation native.
+MP-32-004;MP;32;Ordre d'implémentation recommandé;Contrats.
+MP-32-005;MP;32;Ordre d'implémentation recommandé;Collecteur.
+MP-32-006;MP;32;Ordre d'implémentation recommandé;Format de replay.
+MP-32-007;MP;32;Ordre d'implémentation recommandé;Stockage.
+MP-32-008;MP;32;Ordre d'implémentation recommandé;Pipeline post-match.
+MP-32-009;MP;32;Ordre d'implémentation recommandé;Benchmarks initiaux.
+MP-32-010;MP;32;Ordre d'implémentation recommandé;Enregistrement d'un véritable match.
+MP-32-011;MP;32;Ordre d'implémentation recommandé;Transfert.
+MP-32-012;MP;32;Ordre d'implémentation recommandé;Analyse.
+MP-32-013;MP;32;Ordre d'implémentation recommandé;Profil joueur.
+MP-32-014;MP;32;Ordre d'implémentation recommandé;Historique.
+MP-32-015;MP;32;Ordre d'implémentation recommandé;Page de match.
+MP-32-016;MP;32;Ordre d'implémentation recommandé;Statistiques classiques.
+MP-32-017;MP;32;Ordre d'implémentation recommandé;Replay 2D fonctionnel.
+MP-32-018;MP;32;Ordre d'implémentation recommandé;Validation des données.
+MP-32-019;MP;32;Ordre d'implémentation recommandé;Pipeline d'assets.
+MP-32-020;MP;32;Ordre d'implémentation recommandé;Viewer 3D.
+MP-32-021;MP;32;Ordre d'implémentation recommandé;Synchronisation 2D/3D.
+MP-32-022;MP;32;Ordre d'implémentation recommandé;Timeline.
+MP-32-023;MP;32;Ordre d'implémentation recommandé;POV.
+MP-32-024;MP;32;Ordre d'implémentation recommandé;Caméra libre.
+MP-32-025;MP;32;Ordre d'implémentation recommandé;Modes d'observation.
+MP-32-026;MP;32;Ordre d'implémentation recommandé;Highlights.
+MP-32-027;MP;32;Ordre d'implémentation recommandé;Partage.
+MP-32-028;MP;32;Ordre d'implémentation recommandé;Aim.
+MP-32-029;MP;32;Ordre d'implémentation recommandé;Movement.
+MP-32-030;MP;32;Ordre d'implémentation recommandé;Positioning.
+MP-32-031;MP;32;Ordre d'implémentation recommandé;Trading.
+MP-32-032;MP;32;Ordre d'implémentation recommandé;Utility.
+MP-32-033;MP;32;Ordre d'implémentation recommandé;Economy.
+MP-32-034;MP;32;Ordre d'implémentation recommandé;Clutches.
+MP-32-035;MP;32;Ordre d'implémentation recommandé;S-Rating.
+MP-32-036;MP;32;Ordre d'implémentation recommandé;Comparaisons.
+MP-32-037;MP;32;Ordre d'implémentation recommandé;Heatmaps.
+MP-32-038;MP;32;Ordre d'implémentation recommandé;Coach.
+MP-32-039;MP;32;Ordre d'implémentation recommandé;Rapports.
+MP-32-040;MP;32;Ordre d'implémentation recommandé;Exercices.
+MP-32-041;MP;32;Ordre d'implémentation recommandé;Aim Trainer.
+MP-32-042;MP;32;Ordre d'implémentation recommandé;Recoil Simulator.
+MP-32-043;MP;32;Ordre d'implémentation recommandé;Movement Trainer.
+MP-32-044;MP;32;Ordre d'implémentation recommandé;Crosshair Generator.
+MP-32-045;MP;32;Ordre d'implémentation recommandé;Map Explorer.
+MP-32-046;MP;32;Ordre d'implémentation recommandé;Nade Solver.
+MP-32-047;MP;32;Ordre d'implémentation recommandé;Statistiques globales.
+MP-32-048;MP;32;Ordre d'implémentation recommandé;Méta.
+MP-32-049;MP;32;Ordre d'implémentation recommandé;Patchs.
+MP-32-050;MP;32;Ordre d'implémentation recommandé;Leaderboards.
+MP-32-051;MP;32;Ordre d'implémentation recommandé;Comparaisons.
+MP-32-052;MP;32;Ordre d'implémentation recommandé;Équilibrage interne.
+MP-32-053;MP;32;Ordre d'implémentation recommandé;Équipes.
+MP-32-054;MP;32;Ordre d'implémentation recommandé;Scouting.
+MP-32-055;MP;32;Ordre d'implémentation recommandé;Playbooks.
+MP-32-056;MP;32;Ordre d'implémentation recommandé;Scrims.
+MP-32-057;MP;32;Ordre d'implémentation recommandé;Page d'accueil.
+MP-32-058;MP;32;Ordre d'implémentation recommandé;Design system.
+MP-32-059;MP;32;Ordre d'implémentation recommandé;Navigation.
+MP-32-060;MP;32;Ordre d'implémentation recommandé;Recherche.
+MP-32-061;MP;32;Ordre d'implémentation recommandé;SEO.
+MP-32-062;MP;32;Ordre d'implémentation recommandé;Téléchargement.
+MP-32-063;MP;32;Ordre d'implémentation recommandé;Contenus.
+MP-32-064;MP;32;Ordre d'implémentation recommandé;Cartes de partage.
+MP-32-065;MP;32;Ordre d'implémentation recommandé;Analytics web.
+MP-32-066;MP;32;Ordre d'implémentation recommandé;Communauté.
+MP-32-067;MP;32;Ordre d'implémentation recommandé;Préparation esport.
+MP-32-068;MP;32;Ordre d'implémentation recommandé;Audit complet.
+MP-32-069;MP;32;Ordre d'implémentation recommandé;Tests.
+MP-32-070;MP;32;Ordre d'implémentation recommandé;Benchmarks.
+MP-32-071;MP;32;Ordre d'implémentation recommandé;Sécurité.
+MP-32-072;MP;32;Ordre d'implémentation recommandé;Optimisation.
+MP-32-073;MP;32;Ordre d'implémentation recommandé;Documentation.
+MP-32-074;MP;32;Ordre d'implémentation recommandé;Corrections.
+MP-32-075;MP;32;Ordre d'implémentation recommandé;Validation de bout en bout.
+MP-32-076;MP;32;Ordre d'implémentation recommandé;Publication contrôlée.
+MP-33-001;MP;33;Critères d'acceptation essentiels;Je découvre Project S via son site officiel.
+MP-33-002;MP;33;Critères d'acceptation essentiels;Je télécharge le jeu.
+MP-33-003;MP;33;Critères d'acceptation essentiels;Je me connecte.
+MP-33-004;MP;33;Critères d'acceptation essentiels;Je joue un véritable match.
+MP-33-005;MP;33;Critères d'acceptation essentiels;Le serveur enregistre les données nécessaires sans régression significative.
+MP-33-006;MP;33;Critères d'acceptation essentiels;Le match se termine.
+MP-33-007;MP;33;Critères d'acceptation essentiels;Le replay est sauvegardé.
+MP-33-008;MP;33;Critères d'acceptation essentiels;Les statistiques sont calculées automatiquement.
+MP-33-009;MP;33;Critères d'acceptation essentiels;Le match apparaît dans mon profil.
+MP-33-010;MP;33;Critères d'acceptation essentiels;Je consulte mes statistiques.
+MP-33-011;MP;33;Critères d'acceptation essentiels;Je consulte mes performances par catégorie.
+MP-33-012;MP;33;Critères d'acceptation essentiels;Je consulte mon S-Rating.
+MP-33-013;MP;33;Critères d'acceptation essentiels;Je compare mes résultats à ceux de mon rang lorsque les données sont suffisantes.
+MP-33-014;MP;33;Critères d'acceptation essentiels;Je consulte les erreurs détectées.
+MP-33-015;MP;33;Critères d'acceptation essentiels;Je clique sur une erreur.
+MP-33-016;MP;33;Critères d'acceptation essentiels;Le replay s'ouvre exactement au moment concerné.
+MP-33-017;MP;33;Critères d'acceptation essentiels;Je regarde la situation en 2D.
+MP-33-018;MP;33;Critères d'acceptation essentiels;Je bascule en 3D.
+MP-33-019;MP;33;Critères d'acceptation essentiels;La position temporelle est conservée.
+MP-33-020;MP;33;Critères d'acceptation essentiels;Je regarde la situation depuis mon POV.
+MP-33-021;MP;33;Critères d'acceptation essentiels;Je passe en caméra libre.
+MP-33-022;MP;33;Critères d'acceptation essentiels;J'affiche les informations d'analyse autorisées.
+MP-33-023;MP;33;Critères d'acceptation essentiels;Je partage le moment avec un autre joueur.
+MP-33-024;MP;33;Critères d'acceptation essentiels;Le coach me propose un exercice adapté.
+MP-33-025;MP;33;Critères d'acceptation essentiels;Je réalise cet exercice.
+MP-33-026;MP;33;Critères d'acceptation essentiels;Je consulte ma progression.
+MP-33-027;MP;33;Critères d'acceptation essentiels;Les agrégations globales sont mises à jour.
+MP-33-028;MP;33;Critères d'acceptation essentiels;Les données contribuent aux statistiques pertinentes du jeu.
+MP-34-001;MP;34;Exigences finales;Architecte logiciel.
+MP-34-002;MP;34;Exigences finales;Développeur moteur.
+MP-34-003;MP;34;Exigences finales;Développeur Rust.
+MP-34-004;MP;34;Exigences finales;Ingénieur backend.
+MP-34-005;MP;34;Exigences finales;Data engineer.
+MP-34-006;MP;34;Exigences finales;Data scientist.
+MP-34-007;MP;34;Exigences finales;Ingénieur réseau.
+MP-34-008;MP;34;Exigences finales;Développeur frontend.
+MP-34-009;MP;34;Exigences finales;Ingénieur graphique.
+MP-34-010;MP;34;Exigences finales;Game designer.
+MP-34-011;MP;34;Exigences finales;Analyste compétitif.
+MP-34-012;MP;34;Exigences finales;UX/UI designer.
+MP-34-013;MP;34;Exigences finales;Expert SEO.
+MP-34-014;MP;34;Exigences finales;Ingénieur DevOps.
+MP-34-015;MP;34;Exigences finales;Ingénieur sécurité.
+MP-34-016;MP;34;Exigences finales;QA engineer.
+MP-34-017;MP;34;Exigences finales;Qualité.
+MP-34-018;MP;34;Exigences finales;Performance.
+MP-34-019;MP;34;Exigences finales;Précision.
+MP-34-020;MP;34;Exigences finales;Maintenabilité.
+MP-34-021;MP;34;Exigences finales;Fiabilité.
+MP-34-022;MP;34;Exigences finales;Expérience utilisateur.
+MP-34-023;MP;34;Exigences finales;Coûts d'infrastructure.
+MP-34-024;MP;34;Exigences finales;Évolutivité.
+MP-34-025;MP;34;Exigences finales;Sécurité.
+MP-35-001;MP;35;Rapport final attendu;Fonctionnalités implémentées.
+MP-35-002;MP;35;Rapport final attendu;Fonctionnalités améliorées.
+MP-35-003;MP;35;Rapport final attendu;Dépôts modifiés.
+MP-35-004;MP;35;Rapport final attendu;Dépôts éventuellement créés.
+MP-35-005;MP;35;Rapport final attendu;Architecture finale.
+MP-35-006;MP;35;Rapport final attendu;Événements ajoutés.
+MP-35-007;MP;35;Rapport final attendu;Statistiques disponibles.
+MP-35-008;MP;35;Rapport final attendu;Formules documentées.
+MP-35-009;MP;35;Rapport final attendu;Fonctionnalités des replays 2D.
+MP-35-010;MP;35;Rapport final attendu;Fonctionnalités des replays 3D.
+MP-35-011;MP;35;Rapport final attendu;Fonctionnalités du coach.
+MP-35-012;MP;35;Rapport final attendu;Fonctionnalités d'Academy.
+MP-35-013;MP;35;Rapport final attendu;Fonctionnalités SEO.
+MP-35-014;MP;35;Rapport final attendu;Benchmarks.
+MP-35-015;MP;35;Rapport final attendu;Coûts estimés de stockage.
+MP-35-016;MP;35;Rapport final attendu;Résultats des tests.
+MP-35-017;MP;35;Rapport final attendu;Résultats des tests de charge.
+MP-35-018;MP;35;Rapport final attendu;Résultats des audits de sécurité.
+MP-35-019;MP;35;Rapport final attendu;Compatibilité.
+MP-35-020;MP;35;Rapport final attendu;Limitations.
+MP-35-021;MP;35;Rapport final attendu;Risques.
+MP-35-022;MP;35;Rapport final attendu;Fonctionnalités restant réellement à terminer.
+MP-35-023;MP;35;Rapport final attendu;Instructions de déploiement.
+MP-35-024;MP;35;Rapport final attendu;Instructions de maintenance.
+MP-35-025;MP;35;Rapport final attendu;Commits.
+MP-35-026;MP;35;Rapport final attendu;Pull requests.
+MP-35-027;MP;35;Rapport final attendu;CStonx.
+MP-35-028;MP;35;Rapport final attendu;Leetify.
+MP-35-029;MP;35;Rapport final attendu;DPM.
+MP-35-030;MP;35;Rapport final attendu;Scope.
+MP-35-031;MP;35;Rapport final attendu;CSStats.
+MP-35-032;MP;35;Rapport final attendu;FACEIT.
+MP-35-033;MP;35;Rapport final attendu;HLTV.
+MP-35-034;MP;35;Rapport final attendu;Aim Lab.
+MP-36-001;MP;36;Vision finale;Le moteur.
+MP-36-002;MP;36;Vision finale;La simulation.
+MP-36-003;MP;36;Vision finale;Les armes.
+MP-36-004;MP;36;Vision finale;Le mouvement.
+MP-36-005;MP;36;Vision finale;Le réseau.
+MP-36-006;MP;36;Vision finale;Les serveurs.
+MP-36-007;MP;36;Vision finale;Les maps.
+MP-36-008;MP;36;Vision finale;Les assets.
+MP-36-009;MP;36;Vision finale;Les comptes.
+MP-36-010;MP;36;Vision finale;Les données.
+MP-36-011;MP;36;Vision finale;Les replays.
+MP-36-012;MP;36;Vision finale;Les statistiques.
+MP-36-013;MP;36;Vision finale;L'expérience web.

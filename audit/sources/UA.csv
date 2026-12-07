@@ -1,0 +1,1898 @@
+id;spec;section;section_title;requirement
+UA-00-001;UA;0;Mission principale;Au site officiel.
+UA-00-002;UA;0;Mission principale;Aux statistiques.
+UA-00-003;UA;0;Mission principale;À l'instrumentation native.
+UA-00-004;UA;0;Mission principale;Aux replays 2D et 3D.
+UA-00-005;UA;0;Mission principale;Au coaching.
+UA-00-006;UA;0;Mission principale;À l'entraînement.
+UA-00-007;UA;0;Mission principale;À la compétition.
+UA-00-008;UA;0;Mission principale;Aux équipes.
+UA-00-009;UA;0;Mission principale;À l'acquisition de joueurs.
+UA-00-010;UA;0;Mission principale;Au référencement.
+UA-00-011;UA;0;Mission principale;25 dimensions analytiques principales ou davantage.
+UA-00-012;UA;0;Mission principale;300 à 500 métriques pertinentes ou davantage.
+UA-00-013;UA;0;Mission principale;Des calculs précis, reproductibles et documentés.
+UA-00-014;UA;0;Mission principale;Des analyses mécaniques.
+UA-00-015;UA;0;Mission principale;Des analyses tactiques.
+UA-00-016;UA;0;Mission principale;Des analyses collectives.
+UA-00-017;UA;0;Mission principale;Des modèles probabilistes.
+UA-00-018;UA;0;Mission principale;Des analyses contrefactuelles.
+UA-00-019;UA;0;Mission principale;Des statistiques historiques recalculables.
+UA-00-020;UA;0;Mission principale;Des replays interactifs intégrés.
+UA-00-021;UA;0;Mission principale;Un coaching explicable.
+UA-00-022;UA;0;Mission principale;Un espace personnel modulaire.
+UA-00-023;UA;0;Mission principale;Un système de widgets extensible.
+UA-00-024;UA;0;Mission principale;Des profils d'espaces prédéterminés.
+UA-00-025;UA;0;Mission principale;Une personnalisation comparable à un CMS.
+UA-01-001;UA;1;Audit obligatoire de l'existant;Les statistiques déjà calculées.
+UA-01-002;UA;1;Audit obligatoire de l'existant;Les algorithmes existants.
+UA-01-003;UA;1;Audit obligatoire de l'existant;Les événements déjà disponibles.
+UA-01-004;UA;1;Audit obligatoire de l'existant;Les données enregistrées.
+UA-01-005;UA;1;Audit obligatoire de l'existant;Les formats de replay.
+UA-01-006;UA;1;Audit obligatoire de l'existant;Les composants graphiques.
+UA-01-007;UA;1;Audit obligatoire de l'existant;Les dashboards.
+UA-01-008;UA;1;Audit obligatoire de l'existant;Les graphiques.
+UA-01-009;UA;1;Audit obligatoire de l'existant;Les systèmes de filtres.
+UA-01-010;UA;1;Audit obligatoire de l'existant;Les systèmes de recherche.
+UA-01-011;UA;1;Audit obligatoire de l'existant;Les systèmes de permissions.
+UA-01-012;UA;1;Audit obligatoire de l'existant;Les préférences utilisateur.
+UA-01-013;UA;1;Audit obligatoire de l'existant;Les infrastructures analytiques.
+UA-01-014;UA;1;Audit obligatoire de l'existant;Les outils de visualisation.
+UA-01-015;UA;1;Audit obligatoire de l'existant;Les bibliothèques réutilisables.
+UA-01-016;UA;1;Audit obligatoire de l'existant;Les limitations connues.
+UA-01-017;UA;1;Audit obligatoire de l'existant;Les éventuels problèmes de précision.
+UA-01-018;UA;1;Audit obligatoire de l'existant;Les fonctionnalités redondantes.
+UA-01-019;UA;1;Audit obligatoire de l'existant;Conserver.
+UA-01-020;UA;1;Audit obligatoire de l'existant;Corriger.
+UA-01-021;UA;1;Audit obligatoire de l'existant;Étendre.
+UA-01-022;UA;1;Audit obligatoire de l'existant;Factoriser.
+UA-01-023;UA;1;Audit obligatoire de l'existant;Fusionner.
+UA-01-024;UA;1;Audit obligatoire de l'existant;Remplacer.
+UA-01-025;UA;1;Audit obligatoire de l'existant;Supprimer uniquement si réellement obsolète.
+UA-02-001;UA;2;Principe fondamental : Single Source of Truth;Le profil joueur.
+UA-02-002;UA;2;Principe fondamental : Single Source of Truth;Le dashboard personnel.
+UA-02-003;UA;2;Principe fondamental : Single Source of Truth;La page de match.
+UA-02-004;UA;2;Principe fondamental : Single Source of Truth;Les classements.
+UA-02-005;UA;2;Principe fondamental : Single Source of Truth;Les comparatifs.
+UA-02-006;UA;2;Principe fondamental : Single Source of Truth;Le coaching.
+UA-02-007;UA;2;Principe fondamental : Single Source of Truth;Les statistiques globales.
+UA-02-008;UA;2;Principe fondamental : Single Source of Truth;Les widgets.
+UA-02-009;UA;2;Principe fondamental : Single Source of Truth;Les exports.
+UA-02-010;UA;2;Principe fondamental : Single Source of Truth;Les outils d'administration.
+UA-02-011;UA;2;Principe fondamental : Single Source of Truth;Sources autoritatives.
+UA-02-012;UA;2;Principe fondamental : Single Source of Truth;Événements normalisés.
+UA-02-013;UA;2;Principe fondamental : Single Source of Truth;Replay natif.
+UA-02-014;UA;2;Principe fondamental : Single Source of Truth;Reconstruction des états.
+UA-02-015;UA;2;Principe fondamental : Single Source of Truth;Extraction de caractéristiques.
+UA-02-016;UA;2;Principe fondamental : Single Source of Truth;Moteur statistique.
+UA-02-017;UA;2;Principe fondamental : Single Source of Truth;Moteur contextuel.
+UA-02-018;UA;2;Principe fondamental : Single Source of Truth;Moteur probabiliste.
+UA-02-019;UA;2;Principe fondamental : Single Source of Truth;Agrégations.
+UA-02-020;UA;2;Principe fondamental : Single Source of Truth;Registre des métriques.
+UA-02-021;UA;2;Principe fondamental : Single Source of Truth;API.
+UA-02-022;UA;2;Principe fondamental : Single Source of Truth;Widgets et interfaces.
+UA-03-001;UA;3;Registre central des statistiques;Identifiant unique et stable.
+UA-03-002;UA;3;Registre central des statistiques;Nom.
+UA-03-003;UA;3;Registre central des statistiques;Traductions.
+UA-03-004;UA;3;Registre central des statistiques;Description courte.
+UA-03-005;UA;3;Registre central des statistiques;Description détaillée.
+UA-03-006;UA;3;Registre central des statistiques;Catégorie.
+UA-03-007;UA;3;Registre central des statistiques;Sous-catégorie.
+UA-03-008;UA;3;Registre central des statistiques;Unité.
+UA-03-009;UA;3;Registre central des statistiques;Formule.
+UA-03-010;UA;3;Registre central des statistiques;Algorithme.
+UA-03-011;UA;3;Registre central des statistiques;Sources de données.
+UA-03-012;UA;3;Registre central des statistiques;Dépendances.
+UA-03-013;UA;3;Registre central des statistiques;Dénominateur.
+UA-03-014;UA;3;Registre central des statistiques;Conditions d'éligibilité.
+UA-03-015;UA;3;Registre central des statistiques;Exclusions.
+UA-03-016;UA;3;Registre central des statistiques;Dimensions disponibles.
+UA-03-017;UA;3;Registre central des statistiques;Méthode d'agrégation.
+UA-03-018;UA;3;Registre central des statistiques;Fréquence de mise à jour.
+UA-03-019;UA;3;Registre central des statistiques;Taille minimale d'échantillon.
+UA-03-020;UA;3;Registre central des statistiques;Incertitude.
+UA-03-021;UA;3;Registre central des statistiques;Niveau de confiance.
+UA-03-022;UA;3;Registre central des statistiques;Version du calcul.
+UA-03-023;UA;3;Registre central des statistiques;Version du modèle éventuel.
+UA-03-024;UA;3;Registre central des statistiques;Compatibilité historique.
+UA-03-025;UA;3;Registre central des statistiques;Permissions.
+UA-03-026;UA;3;Registre central des statistiques;Types de visualisation compatibles.
+UA-03-027;UA;3;Registre central des statistiques;Widgets compatibles.
+UA-03-028;UA;3;Registre central des statistiques;Tests.
+UA-03-029;UA;3;Registre central des statistiques;Coût de calcul.
+UA-03-030;UA;3;Registre central des statistiques;Documentation utilisateur.
+UA-03-031;UA;3;Registre central des statistiques;Documentation développeur.
+UA-03-032;UA;3;Registre central des statistiques;Contrats API.
+UA-03-033;UA;3;Registre central des statistiques;Catalogue de widgets.
+UA-03-034;UA;3;Registre central des statistiques;Sélecteur de statistiques.
+UA-03-035;UA;3;Registre central des statistiques;Filtres compatibles.
+UA-03-036;UA;3;Registre central des statistiques;Glossaire.
+UA-03-037;UA;3;Registre central des statistiques;Métadonnées de visualisation.
+UA-03-038;UA;3;Registre central des statistiques;Tests de cohérence.
+UA-04-001;UA;4;Classification scientifique des statistiques;Kills.
+UA-04-002;UA;4;Classification scientifique des statistiques;Dégâts.
+UA-04-003;UA;4;Classification scientifique des statistiques;Vélocité.
+UA-04-004;UA;4;Classification scientifique des statistiques;Position.
+UA-04-005;UA;4;Classification scientifique des statistiques;Durée d'un effet.
+UA-04-006;UA;4;Classification scientifique des statistiques;Argent dépensé.
+UA-04-007;UA;4;Classification scientifique des statistiques;ADR.
+UA-04-008;UA;4;Classification scientifique des statistiques;Erreur angulaire.
+UA-04-009;UA;4;Classification scientifique des statistiques;Durée d'exposition.
+UA-04-010;UA;4;Classification scientifique des statistiques;Distance parcourue.
+UA-04-011;UA;4;Classification scientifique des statistiques;Efficacité d'une trajectoire.
+UA-04-012;UA;4;Classification scientifique des statistiques;Opportunité de trade.
+UA-04-013;UA;4;Classification scientifique des statistiques;Qualité d'une couverture.
+UA-04-014;UA;4;Classification scientifique des statistiques;Mauvais espacement.
+UA-04-015;UA;4;Classification scientifique des statistiques;Utilitaire redondant.
+UA-04-016;UA;4;Classification scientifique des statistiques;Expected Duel.
+UA-04-017;UA;4;Classification scientifique des statistiques;Expected Round.
+UA-04-018;UA;4;Classification scientifique des statistiques;Expected Clutch.
+UA-04-019;UA;4;Classification scientifique des statistiques;Win Probability Added.
+UA-04-020;UA;4;Classification scientifique des statistiques;Décision alternative.
+UA-04-021;UA;4;Classification scientifique des statistiques;Impact potentiel d'une rotation différente.
+UA-04-022;UA;4;Classification scientifique des statistiques;Valeur perdue par rapport à une autre position.
+UA-05-001;UA;5;Instrumentation maximale du moteur;Ticks autoritatifs.
+UA-05-002;UA;5;Instrumentation maximale du moteur;Horodatages monotones.
+UA-05-003;UA;5;Instrumentation maximale du moteur;Numéros de séquence.
+UA-05-004;UA;5;Instrumentation maximale du moteur;États des joueurs.
+UA-05-005;UA;5;Instrumentation maximale du moteur;Positions.
+UA-05-006;UA;5;Instrumentation maximale du moteur;Orientations.
+UA-05-007;UA;5;Instrumentation maximale du moteur;Vélocités.
+UA-05-008;UA;5;Instrumentation maximale du moteur;Accélérations.
+UA-05-009;UA;5;Instrumentation maximale du moteur;Inputs strictement liés au jeu.
+UA-05-010;UA;5;Instrumentation maximale du moteur;États de mouvement.
+UA-05-011;UA;5;Instrumentation maximale du moteur;États des armes.
+UA-05-012;UA;5;Instrumentation maximale du moteur;Recoil.
+UA-05-013;UA;5;Instrumentation maximale du moteur;Dispersion.
+UA-05-014;UA;5;Instrumentation maximale du moteur;Tirs.
+UA-05-015;UA;5;Instrumentation maximale du moteur;Trajectoires.
+UA-05-016;UA;5;Instrumentation maximale du moteur;Impacts.
+UA-05-017;UA;5;Instrumentation maximale du moteur;Hitboxes.
+UA-05-018;UA;5;Instrumentation maximale du moteur;Santé.
+UA-05-019;UA;5;Instrumentation maximale du moteur;Armure.
+UA-05-020;UA;5;Instrumentation maximale du moteur;Dégâts.
+UA-05-021;UA;5;Instrumentation maximale du moteur;Équipements.
+UA-05-022;UA;5;Instrumentation maximale du moteur;Économie.
+UA-05-023;UA;5;Instrumentation maximale du moteur;Événements de grenades.
+UA-05-024;UA;5;Instrumentation maximale du moteur;Événements sonores du jeu.
+UA-05-025;UA;5;Instrumentation maximale du moteur;Informations reçues par les clients.
+UA-05-026;UA;5;Instrumentation maximale du moteur;Informations potentiellement affichables.
+UA-05-027;UA;5;Instrumentation maximale du moteur;Événements de visibilité.
+UA-05-028;UA;5;Instrumentation maximale du moteur;Pings et communications structurées.
+UA-05-029;UA;5;Instrumentation maximale du moteur;Objectifs.
+UA-05-030;UA;5;Instrumentation maximale du moteur;Événements réseau.
+UA-05-031;UA;5;Instrumentation maximale du moteur;Prédiction client.
+UA-05-032;UA;5;Instrumentation maximale du moteur;Corrections serveur.
+UA-05-033;UA;5;Instrumentation maximale du moteur;Versions des assets.
+UA-05-034;UA;5;Instrumentation maximale du moteur;Versions de simulation.
+UA-05-035;UA;5;Instrumentation maximale du moteur;Configurations des armes.
+UA-05-036;UA;5;Instrumentation maximale du moteur;Versions des maps.
+UA-06-001;UA;6;Synchronisation temporelle;Tick serveur.
+UA-06-002;UA;6;Synchronisation temporelle;Temps monotone.
+UA-06-003;UA;6;Synchronisation temporelle;Horodatages client lorsque nécessaires.
+UA-06-004;UA;6;Synchronisation temporelle;Estimation des décalages d'horloge.
+UA-06-005;UA;6;Synchronisation temporelle;Estimation de l'incertitude temporelle.
+UA-06-006;UA;6;Synchronisation temporelle;Séquences d'événements.
+UA-06-007;UA;6;Synchronisation temporelle;Reconstruction des états interpolés.
+UA-06-008;UA;6;Synchronisation temporelle;Gestion du lag compensation.
+UA-06-009;UA;6;Synchronisation temporelle;Gestion des événements retardés.
+UA-06-010;UA;6;Synchronisation temporelle;Gestion des événements désordonnés.
+UA-06-011;UA;6;Synchronisation temporelle;Instant du tir client.
+UA-06-012;UA;6;Synchronisation temporelle;Instant de réception serveur.
+UA-06-013;UA;6;Synchronisation temporelle;Instant d'exécution de la simulation.
+UA-06-014;UA;6;Synchronisation temporelle;État historique utilisé par la compensation de latence.
+UA-06-015;UA;6;Synchronisation temporelle;Instant de résolution du tir.
+UA-06-016;UA;6;Synchronisation temporelle;Instant de confirmation des dégâts.
+UA-06-017;UA;6;Synchronisation temporelle;Latence variable.
+UA-06-018;UA;6;Synchronisation temporelle;Jitter.
+UA-06-019;UA;6;Synchronisation temporelle;Pertes de paquets.
+UA-06-020;UA;6;Synchronisation temporelle;Désynchronisation.
+UA-06-021;UA;6;Synchronisation temporelle;Réordonnancement.
+UA-06-022;UA;6;Synchronisation temporelle;Dérive d'horloge.
+UA-06-023;UA;6;Synchronisation temporelle;Reconnexion.
+UA-06-024;UA;6;Synchronisation temporelle;Changement de fréquence de simulation.
+UA-07-001;UA;7;Reconstruction des interactions;Engagement.
+UA-07-002;UA;7;Reconstruction des interactions;Duel.
+UA-07-003;UA;7;Reconstruction des interactions;Spray.
+UA-07-004;UA;7;Reconstruction des interactions;Burst.
+UA-07-005;UA;7;Reconstruction des interactions;Flick.
+UA-07-006;UA;7;Reconstruction des interactions;Tracking sequence.
+UA-07-007;UA;7;Reconstruction des interactions;Peek.
+UA-07-008;UA;7;Reconstruction des interactions;Trade.
+UA-07-009;UA;7;Reconstruction des interactions;Clutch.
+UA-07-010;UA;7;Reconstruction des interactions;Rotation.
+UA-07-011;UA;7;Reconstruction des interactions;Utilisation d'équipement.
+UA-07-012;UA;7;Reconstruction des interactions;Action collective.
+UA-07-013;UA;7;Reconstruction des interactions;Exécution de site.
+UA-07-014;UA;7;Reconstruction des interactions;Retake.
+UA-07-015;UA;7;Reconstruction des interactions;Post-plant.
+UA-07-016;UA;7;Reconstruction des interactions;D'un début.
+UA-07-017;UA;7;Reconstruction des interactions;D'une fin.
+UA-07-018;UA;7;Reconstruction des interactions;D'acteurs.
+UA-07-019;UA;7;Reconstruction des interactions;D'un contexte.
+UA-07-020;UA;7;Reconstruction des interactions;D'événements associés.
+UA-07-021;UA;7;Reconstruction des interactions;D'un résultat.
+UA-07-022;UA;7;Reconstruction des interactions;D'un niveau de confiance.
+UA-07-023;UA;7;Reconstruction des interactions;D'une référence temporelle vers le replay.
+UA-08-001;UA;8;Normalisation statistique;Rang.
+UA-08-002;UA;8;Normalisation statistique;Niveau des adversaires.
+UA-08-003;UA;8;Normalisation statistique;Arme.
+UA-08-004;UA;8;Normalisation statistique;Distance.
+UA-08-005;UA;8;Normalisation statistique;Santé.
+UA-08-006;UA;8;Normalisation statistique;Armure.
+UA-08-007;UA;8;Normalisation statistique;Économie.
+UA-08-008;UA;8;Normalisation statistique;Map.
+UA-08-009;UA;8;Normalisation statistique;Côté.
+UA-08-010;UA;8;Normalisation statistique;Patch.
+UA-08-011;UA;8;Normalisation statistique;Situation numérique.
+UA-08-012;UA;8;Normalisation statistique;Mode de jeu.
+UA-08-013;UA;8;Normalisation statistique;Rôle observé.
+UA-08-014;UA;8;Normalisation statistique;Phase du round.
+UA-08-015;UA;8;Normalisation statistique;Contexte collectif.
+UA-08-016;UA;8;Normalisation statistique;Percentiles empiriques.
+UA-08-017;UA;8;Normalisation statistique;Z-score.
+UA-08-018;UA;8;Normalisation statistique;Robust z-score.
+UA-08-019;UA;8;Normalisation statistique;Median Absolute Deviation.
+UA-08-020;UA;8;Normalisation statistique;Standardisation par cohortes.
+UA-08-021;UA;8;Normalisation statistique;Modèles hiérarchiques.
+UA-08-022;UA;8;Normalisation statistique;Ajustements contextuels.
+UA-09-001;UA;9;Petits échantillons et incertitude;Intervalles de Wilson pour certaines proportions.
+UA-09-002;UA;9;Petits échantillons et incertitude;Modèles Beta-Binomiaux.
+UA-09-003;UA;9;Petits échantillons et incertitude;Empirical Bayes.
+UA-09-004;UA;9;Petits échantillons et incertitude;Shrinkage.
+UA-09-005;UA;9;Petits échantillons et incertitude;Bootstrap.
+UA-09-006;UA;9;Petits échantillons et incertitude;Bootstrap groupé par match.
+UA-09-007;UA;9;Petits échantillons et incertitude;Intervalles crédibles.
+UA-09-008;UA;9;Petits échantillons et incertitude;Estimation de variance.
+UA-09-009;UA;9;Petits échantillons et incertitude;Taille effective d'échantillon.
+UA-09-010;UA;9;Petits échantillons et incertitude;Valeur.
+UA-09-011;UA;9;Petits échantillons et incertitude;Nombre d'observations.
+UA-09-012;UA;9;Petits échantillons et incertitude;Intervalle d'incertitude.
+UA-09-013;UA;9;Petits échantillons et incertitude;Niveau de fiabilité.
+UA-09-014;UA;9;Petits échantillons et incertitude;Population de comparaison.
+UA-10-001;UA;10;Statistiques générales;Kills.
+UA-10-002;UA;10;Statistiques générales;Deaths.
+UA-10-003;UA;10;Statistiques générales;Assists.
+UA-10-004;UA;10;Statistiques générales;K/D.
+UA-10-005;UA;10;Statistiques générales;KDA.
+UA-10-006;UA;10;Statistiques générales;ADR.
+UA-10-007;UA;10;Statistiques générales;KAST.
+UA-10-008;UA;10;Statistiques générales;KPR.
+UA-10-009;UA;10;Statistiques générales;DPR.
+UA-10-010;UA;10;Statistiques générales;APR.
+UA-10-011;UA;10;Statistiques générales;HS%.
+UA-10-012;UA;10;Statistiques générales;Survival Rate.
+UA-10-013;UA;10;Statistiques générales;Damage Differential.
+UA-10-014;UA;10;Statistiques générales;Damage Efficiency.
+UA-10-015;UA;10;Statistiques générales;Multi-kill Rate.
+UA-10-016;UA;10;Statistiques générales;Impact Rounds.
+UA-10-017;UA;10;Statistiques générales;Explosive Rounds.
+UA-10-018;UA;10;Statistiques générales;Zero Impact Rounds.
+UA-10-019;UA;10;Statistiques générales;Round Win Participation.
+UA-10-020;UA;10;Statistiques générales;Performance Variance.
+UA-10-021;UA;10;Statistiques générales;Performance Floor.
+UA-10-022;UA;10;Statistiques générales;Performance Ceiling.
+UA-10-023;UA;10;Statistiques générales;Warmups.
+UA-10-024;UA;10;Statistiques générales;Matchs annulés.
+UA-10-025;UA;10;Statistiques générales;Bots.
+UA-10-026;UA;10;Statistiques générales;Dégâts alliés.
+UA-10-027;UA;10;Statistiques générales;Événements invalidés.
+UA-10-028;UA;10;Statistiques générales;Matchs de développement.
+UA-10-029;UA;10;Statistiques générales;Données corrompues.
+UA-11-001;UA;11;Algorithme de détection de visibilité;Récupère la position de caméra du joueur.
+UA-11-002;UA;11;Algorithme de détection de visibilité;Récupère son orientation.
+UA-11-003;UA;11;Algorithme de détection de visibilité;Reconstruis les hitboxes adverses.
+UA-11-004;UA;11;Algorithme de détection de visibilité;Vérifie le champ de vision applicable.
+UA-11-005;UA;11;Algorithme de détection de visibilité;Vérifie les occlusions géométriques.
+UA-11-006;UA;11;Algorithme de détection de visibilité;Vérifie les objets dynamiques.
+UA-11-007;UA;11;Algorithme de détection de visibilité;Vérifie les effets de smokes et d'équipements.
+UA-11-008;UA;11;Algorithme de détection de visibilité;Détermine les parties potentiellement visibles.
+UA-11-009;UA;11;Algorithme de détection de visibilité;Estime leur surface apparente.
+UA-11-010;UA;11;Algorithme de détection de visibilité;Enregistre le niveau de confiance.
+UA-11-011;UA;11;Algorithme de détection de visibilité;BVH.
+UA-11-012;UA;11;Algorithme de détection de visibilité;Spatial partitioning.
+UA-11-013;UA;11;Algorithme de détection de visibilité;Raycasting.
+UA-11-014;UA;11;Algorithme de détection de visibilité;Collision geometry.
+UA-11-015;UA;11;Algorithme de détection de visibilité;Occlusion queries lorsque adaptées.
+UA-11-016;UA;11;Algorithme de détection de visibilité;Échantillonnage de surfaces de hitboxes.
+UA-11-017;UA;11;Algorithme de détection de visibilité;Calculs géométriques réutilisant le moteur.
+UA-11-018;UA;11;Algorithme de détection de visibilité;Visibilité géométrique.
+UA-11-019;UA;11;Algorithme de détection de visibilité;Visibilité potentielle dans le viewport.
+UA-11-020;UA;11;Algorithme de détection de visibilité;Disponibilité de l'information côté client.
+UA-11-021;UA;11;Algorithme de détection de visibilité;Perception humaine réelle, qui reste inconnue.
+UA-12-001;UA;12;Erreur angulaire;Erreur minimale vers une hitbox visible.
+UA-12-002;UA;12;Erreur angulaire;Erreur horizontale.
+UA-12-003;UA;12;Erreur angulaire;Erreur verticale.
+UA-12-004;UA;12;Erreur angulaire;Erreur vers le centre.
+UA-12-005;UA;12;Erreur angulaire;Erreur vers la zone vulnérable pertinente.
+UA-12-006;UA;12;Erreur angulaire;Taille angulaire apparente de la cible.
+UA-12-007;UA;12;Acquisition de cible;Première visibilité pertinente.
+UA-12-008;UA;12;Acquisition de cible;Début du mouvement de visée associé.
+UA-12-009;UA;12;Acquisition de cible;Première entrée du viseur dans une zone cible.
+UA-12-010;UA;12;Acquisition de cible;Stabilisation éventuelle.
+UA-12-011;UA;12;Acquisition de cible;Premier tir.
+UA-12-012;UA;12;Acquisition de cible;Premier impact.
+UA-12-013;UA;12;Acquisition de cible;Premiers dégâts.
+UA-12-014;UA;12;Acquisition de cible;Élimination.
+UA-12-015;UA;12;Acquisition de cible;Time to First Shot.
+UA-12-016;UA;12;Acquisition de cible;Time to First Hit.
+UA-12-017;UA;12;Acquisition de cible;Time to Damage.
+UA-12-018;UA;12;Acquisition de cible;Time to Kill.
+UA-12-019;UA;12;Acquisition de cible;Target Acquisition Time.
+UA-12-020;UA;12;Acquisition de cible;Target Switching Time.
+UA-12-021;UA;12;Acquisition de cible;Target Reacquisition Time.
+UA-12-022;UA;12;Acquisition de cible;First Shot Accuracy.
+UA-12-023;UA;12;Acquisition de cible;First Bullet Headshot.
+UA-12-024;UA;12;Acquisition de cible;Target Confirmation Delay.
+UA-12-025;UA;12;Acquisition de cible;Prefires.
+UA-12-026;UA;12;Acquisition de cible;Adversaires déjà suivis.
+UA-12-027;UA;12;Acquisition de cible;Tirs à travers les surfaces.
+UA-12-028;UA;12;Acquisition de cible;Changements de cible.
+UA-12-029;UA;12;Acquisition de cible;Engagements interrompus.
+UA-12-030;UA;12;Acquisition de cible;Visibilités extrêmement incertaines.
+UA-12-031;UA;12;Acquisition de cible;Situations dans lesquelles aucune cible ne pouvait être identifiée.
+UA-12-032;UA;12;Détection de flicks;Vitesse angulaire.
+UA-12-033;UA;12;Détection de flicks;Accélération angulaire.
+UA-12-034;UA;12;Détection de flicks;Jerk angulaire.
+UA-12-035;UA;12;Détection de flicks;Distance angulaire.
+UA-12-036;UA;12;Détection de flicks;Changement de direction.
+UA-12-037;UA;12;Détection de flicks;Seuils robustes.
+UA-12-038;UA;12;Détection de flicks;Détection de ruptures.
+UA-12-039;UA;12;Détection de flicks;Machines à états.
+UA-12-040;UA;12;Détection de flicks;Hystérésis.
+UA-12-041;UA;12;Détection de flicks;Méthodes de lissage contrôlées.
+UA-12-042;UA;12;Détection de flicks;Flick Speed.
+UA-12-043;UA;12;Détection de flicks;Flick Accuracy.
+UA-12-044;UA;12;Détection de flicks;Flick Distance.
+UA-12-045;UA;12;Détection de flicks;Flick Consistency.
+UA-12-046;UA;12;Détection de flicks;Overshoot.
+UA-12-047;UA;12;Détection de flicks;Undershoot.
+UA-12-048;UA;12;Détection de flicks;Correction Count.
+UA-12-049;UA;12;Détection de flicks;Correction Time.
+UA-12-050;UA;12;Détection de flicks;Micro-adjustment Accuracy.
+UA-12-051;UA;12;Détection de flicks;Aim Path Efficiency.
+UA-12-052;UA;12;Tracking;Mean Angular Error.
+UA-12-053;UA;12;Tracking;Median Angular Error.
+UA-12-054;UA;12;Tracking;RMS Angular Error.
+UA-12-055;UA;12;Tracking;Tracking Stability.
+UA-12-056;UA;12;Tracking;Tracking Lag.
+UA-12-057;UA;12;Tracking;Target Velocity Matching.
+UA-12-058;UA;12;Tracking;Direction Change Response.
+UA-12-059;UA;12;Tracking;Tracking Recovery.
+UA-12-060;UA;12;Tracking;Time on Target.
+UA-12-061;UA;12;Tracking;Lost Tracking Duration.
+UA-12-062;UA;12;Tracking;Vitesse de cible.
+UA-12-063;UA;12;Tracking;Distance.
+UA-12-064;UA;12;Tracking;Taille angulaire.
+UA-12-065;UA;12;Tracking;Mouvement du joueur.
+UA-12-066;UA;12;Tracking;Arme.
+UA-12-067;UA;12;Tracking;Visibilité.
+UA-12-068;UA;12;Tracking;Contexte du duel.
+UA-13-001;UA;13;Crosshair Placement Engine;Preaim Error.
+UA-13-002;UA;13;Crosshair Placement Engine;Head Level Accuracy.
+UA-13-003;UA;13;Crosshair Placement Engine;Horizontal Alignment.
+UA-13-004;UA;13;Crosshair Placement Engine;Vertical Alignment.
+UA-13-005;UA;13;Crosshair Placement Engine;Angle Readiness.
+UA-13-006;UA;13;Crosshair Placement Engine;Relevant Angle Coverage.
+UA-13-007;UA;13;Crosshair Placement Engine;Crosshair Idle Position.
+UA-13-008;UA;13;Crosshair Placement Engine;Unnecessary Aim Movement.
+UA-13-009;UA;13;Crosshair Placement Engine;Angle Transition Speed.
+UA-13-010;UA;13;Crosshair Placement Engine;Preaim Consistency.
+UA-13-011;UA;13;Crosshair Placement Engine;Target Priority Accuracy.
+UA-13-012;UA;13;Crosshair Placement Engine;Multi-angle Readiness.
+UA-13-013;UA;13;Crosshair Placement Engine;Détermine les zones tactiquement pertinentes de la map.
+UA-13-014;UA;13;Crosshair Placement Engine;Détermine les angles plausibles depuis lesquels une menace peut apparaître.
+UA-13-015;UA;13;Crosshair Placement Engine;Reconstruis la visibilité et les informations accessibles.
+UA-13-016;UA;13;Crosshair Placement Engine;Calcule les directions pertinentes.
+UA-13-017;UA;13;Crosshair Placement Engine;Compare l'orientation réelle du viseur.
+UA-13-018;UA;13;Crosshair Placement Engine;Mesure les écarts horizontaux et verticaux.
+UA-13-019;UA;13;Crosshair Placement Engine;Analyse l'évolution temporelle.
+UA-13-020;UA;13;Crosshair Placement Engine;Regroupe les résultats par contexte.
+UA-13-021;UA;13;Crosshair Placement Engine;Mauvais préaim mesurable.
+UA-13-022;UA;13;Crosshair Placement Engine;Couverture d'un autre angle raisonnable.
+UA-13-023;UA;13;Crosshair Placement Engine;Changement de priorité.
+UA-13-024;UA;13;Crosshair Placement Engine;Situation d'incertitude.
+UA-14-001;UA;14;Recoil Analytics Engine;Direction de visée de base.
+UA-14-002;UA;14;Recoil Analytics Engine;Offset de recoil.
+UA-14-003;UA;14;Recoil Analytics Engine;Compensation effectuée.
+UA-14-004;UA;14;Recoil Analytics Engine;Dispersion éventuelle.
+UA-14-005;UA;14;Recoil Analytics Engine;Direction finale du projectile.
+UA-14-006;UA;14;Recoil Analytics Engine;État de mouvement.
+UA-14-007;UA;14;Recoil Analytics Engine;Temps depuis le tir précédent.
+UA-14-008;UA;14;Recoil Analytics Engine;Numéro de balle dans la séquence.
+UA-14-009;UA;14;Recoil Analytics Engine;Erreur de visée.
+UA-14-010;UA;14;Recoil Analytics Engine;Erreur de compensation.
+UA-14-011;UA;14;Recoil Analytics Engine;Erreur liée au mouvement.
+UA-14-012;UA;14;Recoil Analytics Engine;Dispersion aléatoire éventuelle.
+UA-14-013;UA;14;Recoil Analytics Engine;Déplacement de cible.
+UA-14-014;UA;14;Recoil Analytics Engine;Recoil Residual Error.
+UA-14-015;UA;14;Recoil Analytics Engine;Recoil Compensation Accuracy.
+UA-14-016;UA;14;Recoil Analytics Engine;Vertical Control.
+UA-14-017;UA;14;Recoil Analytics Engine;Horizontal Control.
+UA-14-018;UA;14;Recoil Analytics Engine;Spray Consistency.
+UA-14-019;UA;14;Recoil Analytics Engine;Spray Transfer Accuracy.
+UA-14-020;UA;14;Recoil Analytics Engine;Spray Transfer Time.
+UA-14-021;UA;14;Recoil Analytics Engine;Burst Efficiency.
+UA-14-022;UA;14;Recoil Analytics Engine;Tap Efficiency.
+UA-14-023;UA;14;Recoil Analytics Engine;Recoil Reset Discipline.
+UA-14-024;UA;14;Recoil Analytics Engine;Bullet-by-Bullet Accuracy.
+UA-14-025;UA;14;Recoil Analytics Engine;Overcompensation Rate.
+UA-14-026;UA;14;Recoil Analytics Engine;Undercompensation Rate.
+UA-14-027;UA;14;Recoil Analytics Engine;Fire Mode Selection.
+UA-14-028;UA;14;Recoil Analytics Engine;Unnecessary Bullet Count.
+UA-14-029;UA;14;Recoil Analytics Engine;Reload Discipline.
+UA-14-030;UA;14;Recoil Analytics Engine;Erreur absolue moyenne.
+UA-14-031;UA;14;Recoil Analytics Engine;Erreur quadratique moyenne.
+UA-14-032;UA;14;Recoil Analytics Engine;Erreur angulaire résiduelle.
+UA-14-033;UA;14;Recoil Analytics Engine;Distribution des compensations.
+UA-14-034;UA;14;Recoil Analytics Engine;Analyse par numéro de balle.
+UA-14-035;UA;14;Recoil Analytics Engine;Comparaison des trajectoires.
+UA-15-001;UA;15;Movement Analytics Engine;Counter-strafe Success Rate.
+UA-15-002;UA;15;Movement Analytics Engine;Counter-strafe Timing Error.
+UA-15-003;UA;15;Movement Analytics Engine;Velocity at Shot.
+UA-15-004;UA;15;Movement Analytics Engine;Moving Shot Rate.
+UA-15-005;UA;15;Movement Analytics Engine;Movement Accuracy Loss.
+UA-15-006;UA;15;Movement Analytics Engine;Stop-to-Shot Time.
+UA-15-007;UA;15;Movement Analytics Engine;Acceleration Efficiency.
+UA-15-008;UA;15;Movement Analytics Engine;Direction Change Efficiency.
+UA-15-009;UA;15;Movement Analytics Engine;Peek Exposure Time.
+UA-15-010;UA;15;Movement Analytics Engine;Peek Success Rate.
+UA-15-011;UA;15;Movement Analytics Engine;Wide Peek Efficiency.
+UA-15-012;UA;15;Movement Analytics Engine;Repositioning Efficiency.
+UA-15-013;UA;15;Movement Analytics Engine;Path Efficiency.
+UA-15-014;UA;15;Movement Analytics Engine;Collision Time.
+UA-15-015;UA;15;Movement Analytics Engine;Movement Predictability.
+UA-15-016;UA;15;Movement Analytics Engine;Jump Efficiency.
+UA-15-017;UA;15;Movement Analytics Engine;Crouch Dependency.
+UA-15-018;UA;15;Movement Analytics Engine;Movement Noise Exposure.
+UA-15-019;UA;15;Movement Analytics Engine;Input de déplacement.
+UA-15-020;UA;15;Movement Analytics Engine;Direction de vélocité.
+UA-15-021;UA;15;Movement Analytics Engine;Accélération.
+UA-15-022;UA;15;Movement Analytics Engine;Décélération.
+UA-15-023;UA;15;Movement Analytics Engine;Seuil réel de précision de l'arme.
+UA-15-024;UA;15;Movement Analytics Engine;Instant du tir.
+UA-15-025;UA;15;Movement Analytics Engine;Arrêt physique réussi.
+UA-15-026;UA;15;Movement Analytics Engine;Tir mécaniquement précis.
+UA-15-027;UA;15;Movement Analytics Engine;Synchronisation de l'arrêt.
+UA-15-028;UA;15;Movement Analytics Engine;Pertinence tactique du tir.
+UA-15-029;UA;15;Movement Analytics Engine;Trajet réalisé.
+UA-15-030;UA;15;Movement Analytics Engine;Trajet praticable de référence.
+UA-15-031;UA;15;Movement Analytics Engine;Contraintes de collision.
+UA-15-032;UA;15;Movement Analytics Engine;Zones de risque.
+UA-15-033;UA;15;Movement Analytics Engine;Objectif supposé, lorsqu'identifiable.
+UA-16-001;UA;16;Représentation de la map;Navmesh.
+UA-16-002;UA;16;Représentation de la map;Graphe de navigation.
+UA-16-003;UA;16;Représentation de la map;Zones tactiques.
+UA-16-004;UA;16;Représentation de la map;Relations de visibilité.
+UA-16-005;UA;16;Représentation de la map;Portails.
+UA-16-006;UA;16;Représentation de la map;Couvertures.
+UA-16-007;UA;16;Représentation de la map;Zones d'exposition.
+UA-16-008;UA;16;Représentation de la map;Régions accessibles.
+UA-16-009;UA;16;Représentation de la map;Relations entre étages.
+UA-16-010;UA;16;Représentation de la map;Positions d'objectifs.
+UA-16-011;UA;16;Représentation de la map;A*.
+UA-16-012;UA;16;Représentation de la map;Dijkstra.
+UA-16-013;UA;16;Représentation de la map;Spatial hashing.
+UA-16-014;UA;16;Représentation de la map;BVH.
+UA-16-015;UA;16;Représentation de la map;Graphes de visibilité.
+UA-16-016;UA;16;Représentation de la map;Influence maps.
+UA-16-017;UA;16;Représentation de la map;Distance fields.
+UA-16-018;UA;16;Exposition;Nombre d'angles menaçants.
+UA-16-019;UA;16;Exposition;Surface exposée.
+UA-16-020;UA;16;Exposition;Durée d'exposition.
+UA-16-021;UA;16;Exposition;Disponibilité d'une couverture.
+UA-16-022;UA;16;Exposition;Possibilité de repli.
+UA-16-023;UA;16;Exposition;Présence de soutien.
+UA-16-024;UA;16;Exposition;Menaces plausibles.
+UA-16-025;UA;16;Exposition;Menaces réellement présentes.
+UA-16-026;UA;16;Exposition;Probabilité de présence.
+UA-16-027;UA;16;Exposition;Visibilité.
+UA-16-028;UA;16;Exposition;Surface exposée.
+UA-16-029;UA;16;Exposition;Distance.
+UA-16-030;UA;16;Exposition;Équipement.
+UA-16-031;UA;16;Exposition;Temps d'exposition.
+UA-16-032;UA;16;Qualité des positions;Exposure Score.
+UA-16-033;UA;16;Qualité des positions;Cover Availability.
+UA-16-034;UA;16;Qualité des positions;Cover Utilization.
+UA-16-035;UA;16;Qualité des positions;Simultaneous Threat Angles.
+UA-16-036;UA;16;Qualité des positions;Isolation Time.
+UA-16-037;UA;16;Qualité des positions;Tradeability.
+UA-16-038;UA;16;Qualité des positions;Team Spacing.
+UA-16-039;UA;16;Qualité des positions;Crossfire Quality.
+UA-16-040;UA;16;Qualité des positions;Angle Advantage.
+UA-16-041;UA;16;Qualité des positions;Position Value.
+UA-16-042;UA;16;Qualité des positions;Escape Availability.
+UA-16-043;UA;16;Qualité des positions;Position Redundancy.
+UA-16-044;UA;16;Qualité des positions;Position Recovery.
+UA-16-045;UA;16;Qualité des positions;Rotation Efficiency.
+UA-16-046;UA;16;Qualité des positions;Overextension.
+UA-16-047;UA;16;Qualité des positions;Territory Control.
+UA-16-048;UA;16;Qualité des positions;Space Utilization.
+UA-16-049;UA;16;Qualité des positions;Positional Opportunity Cost.
+UA-17-001;UA;17;Teammate Interference Score — TIS;Blocages physiques.
+UA-17-002;UA;17;Teammate Interference Score — TIS;Blocages de trajectoire.
+UA-17-003;UA;17;Teammate Interference Score — TIS;Lignes de tir obstruées.
+UA-17-004;UA;17;Teammate Interference Score — TIS;Angles inutilement redondants.
+UA-17-005;UA;17;Teammate Interference Score — TIS;Mauvais espacement.
+UA-17-006;UA;17;Teammate Interference Score — TIS;Utilitaires conflictuels.
+UA-17-007;UA;17;Teammate Interference Score — TIS;Déplacements empêchés.
+UA-17-008;UA;17;Teammate Interference Score — TIS;Expositions prématurées d'une position collective.
+UA-17-009;UA;17;Teammate Interference Score — TIS;Durée.
+UA-17-010;UA;17;Teammate Interference Score — TIS;Joueurs concernés.
+UA-17-011;UA;17;Teammate Interference Score — TIS;Contexte.
+UA-17-012;UA;17;Teammate Interference Score — TIS;Possibilité d'éviter l'interférence.
+UA-17-013;UA;17;Teammate Interference Score — TIS;Conséquence observable.
+UA-17-014;UA;17;Teammate Interference Score — TIS;Gravité.
+UA-17-015;UA;17;Teammate Interference Score — TIS;Incertitude.
+UA-17-016;UA;17;Teammate Interference Score — TIS;Interférence involontaire.
+UA-17-017;UA;17;Teammate Interference Score — TIS;Coordination légitime.
+UA-17-018;UA;17;Teammate Interference Score — TIS;Passage nécessaire.
+UA-17-019;UA;17;Teammate Interference Score — TIS;Situation sans alternative.
+UA-17-020;UA;17;Teammate Interference Score — TIS;Interférence négative probable.
+UA-18-001;UA;18;Duel Detection Engine;Début.
+UA-18-002;UA;18;Duel Detection Engine;Fin.
+UA-18-003;UA;18;Duel Detection Engine;Participants.
+UA-18-004;UA;18;Duel Detection Engine;Visibilité.
+UA-18-005;UA;18;Duel Detection Engine;Engagement.
+UA-18-006;UA;18;Duel Detection Engine;Contexte.
+UA-18-007;UA;18;Duel Detection Engine;Résultat.
+UA-18-008;UA;18;Duel Detection Engine;Duels interrompus.
+UA-18-009;UA;18;Duel Detection Engine;Duels multiples.
+UA-18-010;UA;18;Duel Detection Engine;Engagements simultanés.
+UA-18-011;UA;18;Duel Detection Engine;Assistance d'un troisième joueur.
+UA-18-012;UA;18;Duel Detection Engine;Changement de cible.
+UA-18-013;UA;18;Duel Detection Engine;Désengagement.
+UA-18-014;UA;18;Duel Detection Engine;Réengagement.
+UA-18-015;UA;18;Duel Detection Engine;Mort par un autre joueur.
+UA-18-016;UA;18;Duel Detection Engine;Fin du round.
+UA-18-017;UA;18;Duel Detection Engine;Victoire.
+UA-18-018;UA;18;Duel Detection Engine;Défaite.
+UA-18-019;UA;18;Duel Detection Engine;Interruption.
+UA-18-020;UA;18;Duel Detection Engine;Intervention externe.
+UA-18-021;UA;18;Duel Detection Engine;Indéterminé.
+UA-19-001;UA;19;xD — Expected Duel;Santé.
+UA-19-002;UA;19;xD — Expected Duel;Armure.
+UA-19-003;UA;19;xD — Expected Duel;Arme.
+UA-19-004;UA;19;xD — Expected Duel;Munitions.
+UA-19-005;UA;19;xD — Expected Duel;Distance.
+UA-19-006;UA;19;xD — Expected Duel;Couverture.
+UA-19-007;UA;19;xD — Expected Duel;Angle.
+UA-19-008;UA;19;xD — Expected Duel;Orientation.
+UA-19-009;UA;19;xD — Expected Duel;Mouvement.
+UA-19-010;UA;19;xD — Expected Duel;Visibilité.
+UA-19-011;UA;19;xD — Expected Duel;Soutien allié.
+UA-19-012;UA;19;xD — Expected Duel;Effets d'équipements.
+UA-19-013;UA;19;xD — Expected Duel;Avantage temporel.
+UA-19-014;UA;19;xD — Expected Duel;Niveau mécanique historique.
+UA-19-015;UA;19;xD — Expected Duel;Niveau des adversaires.
+UA-19-016;UA;19;xD — Expected Duel;Contexte réseau pertinent et autorisé.
+UA-19-017;UA;19;xD — Expected Duel;xD Context : contexte indépendamment du niveau individuel.
+UA-19-018;UA;19;xD — Expected Duel;xD Player : contexte incluant une estimation historique du niveau des participants.
+UA-19-019;UA;19;xD — Expected Duel;Generalized Additive Models.
+UA-19-020;UA;19;xD — Expected Duel;Modèles hiérarchiques.
+UA-19-021;UA;19;xD — Expected Duel;Gradient boosting.
+UA-19-022;UA;19;xD — Expected Duel;Modèles probabilistes bayésiens.
+UA-19-023;UA;19;xD — Expected Duel;Modèles plus complexes uniquement si les données le justifient.
+UA-19-024;UA;19;xD — Expected Duel;Favorable Duel Conversion.
+UA-19-025;UA;19;xD — Expected Duel;Unfavorable Duel Conversion.
+UA-19-026;UA;19;xD — Expected Duel;Duel Selection Quality.
+UA-19-027;UA;19;xD — Expected Duel;Avoidable Duel Rate.
+UA-19-028;UA;19;xD — Expected Duel;Duel Execution Quality.
+UA-19-029;UA;19;xD — Expected Duel;Lost Advantage Rate.
+UA-19-030;UA;19;xD — Expected Duel;Mechanical Overperformance.
+UA-20-001;UA;20;Trading Intelligence Engine;Positions.
+UA-20-002;UA;20;Trading Intelligence Engine;Distance.
+UA-20-003;UA;20;Trading Intelligence Engine;Visibilité.
+UA-20-004;UA;20;Trading Intelligence Engine;Navmesh.
+UA-20-005;UA;20;Trading Intelligence Engine;Arme.
+UA-20-006;UA;20;Trading Intelligence Engine;État du joueur.
+UA-20-007;UA;20;Trading Intelligence Engine;Menaces.
+UA-20-008;UA;20;Trading Intelligence Engine;Temps disponible.
+UA-20-009;UA;20;Trading Intelligence Engine;Informations accessibles.
+UA-20-010;UA;20;Trading Intelligence Engine;Couverture.
+UA-20-011;UA;20;Trading Intelligence Engine;Intervention de tiers.
+UA-20-012;UA;20;Trading Intelligence Engine;Du contexte.
+UA-20-013;UA;20;Trading Intelligence Engine;Du trajet nécessaire.
+UA-20-014;UA;20;Trading Intelligence Engine;De la possibilité réelle d'intervenir.
+UA-20-015;UA;20;Trading Intelligence Engine;De l'évolution de la situation.
+UA-20-016;UA;20;Trading Intelligence Engine;Trade Opportunities.
+UA-20-017;UA;20;Trading Intelligence Engine;Trade Attempt Rate.
+UA-20-018;UA;20;Trading Intelligence Engine;Trade Success Rate.
+UA-20-019;UA;20;Trading Intelligence Engine;Trade Reaction Time.
+UA-20-020;UA;20;Trading Intelligence Engine;Trade Conversion Time.
+UA-20-021;UA;20;Trading Intelligence Engine;Tradeable Death Rate.
+UA-20-022;UA;20;Trading Intelligence Engine;Untradeable Death Rate.
+UA-20-023;UA;20;Trading Intelligence Engine;Teammate Coverage.
+UA-20-024;UA;20;Trading Intelligence Engine;Trade Readiness.
+UA-20-025;UA;20;Trading Intelligence Engine;Support Efficiency.
+UA-20-026;UA;20;Trading Intelligence Engine;Shared Engagement Success.
+UA-20-027;UA;20;Trading Intelligence Engine;Team Survival Contribution.
+UA-20-028;UA;20;Trading Intelligence Engine;Sacrifice Value.
+UA-20-029;UA;20;Trading Intelligence Engine;Opportunités.
+UA-20-030;UA;20;Trading Intelligence Engine;Informations disponibles.
+UA-20-031;UA;20;Trading Intelligence Engine;Dangers.
+UA-20-032;UA;20;Trading Intelligence Engine;Rôle.
+UA-20-033;UA;20;Trading Intelligence Engine;État du joueur.
+UA-20-034;UA;20;Trading Intelligence Engine;Historique.
+UA-20-035;UA;20;Trading Intelligence Engine;Alternatives.
+UA-21-001;UA;21;Space Creation Engine;Accessibilité.
+UA-21-002;UA;21;Space Creation Engine;Contrôle.
+UA-21-003;UA;21;Space Creation Engine;Visibilité.
+UA-21-004;UA;21;Space Creation Engine;Présence.
+UA-21-005;UA;21;Space Creation Engine;Menace.
+UA-21-006;UA;21;Space Creation Engine;Couverture.
+UA-21-007;UA;21;Space Creation Engine;Capacité de déplacement.
+UA-21-008;UA;21;Space Creation Engine;Capacité à accéder aux objectifs.
+UA-21-009;UA;21;Space Creation Engine;Espace théoriquement rendu accessible.
+UA-21-010;UA;21;Space Creation Engine;Espace effectivement sécurisé.
+UA-21-011;UA;21;Space Creation Engine;Espace exploité par les alliés.
+UA-21-012;UA;21;Space Creation Engine;Espace conservé.
+UA-21-013;UA;21;Space Creation Engine;Espace perdu.
+UA-21-014;UA;21;Space Creation Engine;Space Created.
+UA-21-015;UA;21;Space Creation Engine;Space Secured.
+UA-21-016;UA;21;Space Creation Engine;Space Retained.
+UA-21-017;UA;21;Space Creation Engine;Space Lost.
+UA-21-018;UA;21;Space Creation Engine;Space Utilized by Allies.
+UA-21-019;UA;21;Space Creation Engine;Enemy Attention Drawn.
+UA-21-020;UA;21;Space Creation Engine;Enemy Displacement.
+UA-21-021;UA;21;Space Creation Engine;Territory Progression.
+UA-21-022;UA;21;Space Creation Engine;Entry Space Contribution.
+UA-21-023;UA;21;Space Creation Engine;Objective Access Contribution.
+UA-21-024;UA;21;Space Creation Engine;Pressure Efficiency.
+UA-21-025;UA;21;Space Creation Engine;Space Creation Without Kill.
+UA-22-001;UA;22;Utility Intelligence Engine;Utility Damage.
+UA-22-002;UA;22;Utility Intelligence Engine;Effective Flash Duration.
+UA-22-003;UA;22;Utility Intelligence Engine;Friendly Flash Duration.
+UA-22-004;UA;22;Utility Intelligence Engine;Flash Conversion.
+UA-22-005;UA;22;Utility Intelligence Engine;Smoke Coverage.
+UA-22-006;UA;22;Utility Intelligence Engine;Smoke Efficiency.
+UA-22-007;UA;22;Utility Intelligence Engine;Area Denial Duration.
+UA-22-008;UA;22;Utility Intelligence Engine;Rotation Delay.
+UA-22-009;UA;22;Utility Intelligence Engine;Utility Timing.
+UA-22-010;UA;22;Utility Intelligence Engine;Utility Opportunity Cost.
+UA-22-011;UA;22;Utility Intelligence Engine;Utility Overlap.
+UA-22-012;UA;22;Utility Intelligence Engine;Wasted Utility.
+UA-22-013;UA;22;Utility Intelligence Engine;Unused Utility at Death.
+UA-22-014;UA;22;Utility Intelligence Engine;Utility Survival Impact.
+UA-22-015;UA;22;Utility Intelligence Engine;Utility Win Impact.
+UA-22-016;UA;22;Utility Intelligence Engine;Utility Cost Efficiency.
+UA-22-017;UA;22;Utility Intelligence Engine;De l'engagement.
+UA-22-018;UA;22;Utility Intelligence Engine;De la visibilité.
+UA-22-019;UA;22;Utility Intelligence Engine;De l'action des alliés.
+UA-22-020;UA;22;Utility Intelligence Engine;De la présence d'une menace.
+UA-22-021;UA;22;Utility Intelligence Engine;Du timing.
+UA-22-022;UA;22;Utility Intelligence Engine;Durée de blocage.
+UA-22-023;UA;22;Utility Intelligence Engine;Importance contextuelle des lignes.
+UA-22-024;UA;22;Utility Intelligence Engine;Zones rendues accessibles.
+UA-22-025;UA;22;Utility Intelligence Engine;Redondance.
+UA-22-026;UA;22;Utility Intelligence Engine;Effet sur les objectifs.
+UA-22-027;UA;22;Utility Intelligence Engine;Effet sur les alliés.
+UA-23-001;UA;23;Economy Intelligence Engine;Damage per Credit.
+UA-23-002;UA;23;Economy Intelligence Engine;Impact per Credit.
+UA-23-003;UA;23;Economy Intelligence Engine;Purchase Efficiency.
+UA-23-004;UA;23;Economy Intelligence Engine;Equipment Preservation.
+UA-23-005;UA;23;Economy Intelligence Engine;Equipment Loss Value.
+UA-23-006;UA;23;Economy Intelligence Engine;Team Economy Contribution.
+UA-23-007;UA;23;Economy Intelligence Engine;Drop Efficiency.
+UA-23-008;UA;23;Economy Intelligence Engine;Force Buy Efficiency.
+UA-23-009;UA;23;Economy Intelligence Engine;Eco Round Efficiency.
+UA-23-010;UA;23;Economy Intelligence Engine;Economic Advantage Conversion.
+UA-23-011;UA;23;Economy Intelligence Engine;Economic Upset Rate.
+UA-23-012;UA;23;Economy Intelligence Engine;Purchase Decision Quality.
+UA-23-013;UA;23;Economy Intelligence Engine;Save Decision Quality.
+UA-23-014;UA;23;Economy Intelligence Engine;Economy Win Impact.
+UA-23-015;UA;23;Economy Intelligence Engine;Coût d'achat.
+UA-23-016;UA;23;Economy Intelligence Engine;Valeur d'équipement engagé.
+UA-23-017;UA;23;Economy Intelligence Engine;Coût net.
+UA-23-018;UA;23;Economy Intelligence Engine;Valeur conservée.
+UA-23-019;UA;23;Economy Intelligence Engine;Valeur transférée.
+UA-23-020;UA;23;Economy Intelligence Engine;Récompenses.
+UA-24-001;UA;24;xR — Expected Round;Joueurs vivants.
+UA-24-002;UA;24;xR — Expected Round;Santé.
+UA-24-003;UA;24;xR — Expected Round;Armure.
+UA-24-004;UA;24;xR — Expected Round;Équipements.
+UA-24-005;UA;24;xR — Expected Round;Économie.
+UA-24-006;UA;24;xR — Expected Round;Temps restant.
+UA-24-007;UA;24;xR — Expected Round;État de l'objectif.
+UA-24-008;UA;24;xR — Expected Round;Positions.
+UA-24-009;UA;24;xR — Expected Round;Contrôle spatial.
+UA-24-010;UA;24;xR — Expected Round;Utilitaires.
+UA-24-011;UA;24;xR — Expected Round;Situation numérique.
+UA-24-012;UA;24;xR — Expected Round;Map.
+UA-24-013;UA;24;xR — Expected Round;Côté.
+UA-24-014;UA;24;xR — Expected Round;Niveau des équipes.
+UA-24-015;UA;24;xR — Expected Round;Historique pertinent.
+UA-24-016;UA;24;xR — Expected Round;Régression logistique.
+UA-24-017;UA;24;xR — Expected Round;Generalized Additive Models.
+UA-24-018;UA;24;xR — Expected Round;Modèles hiérarchiques.
+UA-24-019;UA;24;xR — Expected Round;Gradient boosting.
+UA-24-020;UA;24;xR — Expected Round;Modèles séquentiels lorsque suffisamment de données sont disponibles.
+UA-24-021;UA;24;xR — Expected Round;Victoire confirmée : probabilité de victoire égale à 1.
+UA-24-022;UA;24;xR — Expected Round;Défaite confirmée : probabilité égale à 0.
+UA-24-023;UA;24;xR — Expected Round;xR Context.
+UA-24-024;UA;24;xR — Expected Round;xR Team-adjusted.
+UA-24-025;UA;24;xR — Expected Round;xR avec information complète.
+UA-24-026;UA;24;xR — Expected Round;xR avec information limitée lorsque pertinent.
+UA-25-001;UA;25;WPA — Win Probability Added;Positive Swing.
+UA-25-002;UA;25;WPA — Win Probability Added;Negative Swing.
+UA-25-003;UA;25;WPA — Win Probability Added;Net Impact.
+UA-25-004;UA;25;WPA — Win Probability Added;Kill Value.
+UA-25-005;UA;25;WPA — Win Probability Added;Death Cost.
+UA-25-006;UA;25;WPA — Win Probability Added;Assist Value.
+UA-25-007;UA;25;WPA — Win Probability Added;Space Value.
+UA-25-008;UA;25;WPA — Win Probability Added;Utility Value.
+UA-25-009;UA;25;WPA — Win Probability Added;Economic Value.
+UA-25-010;UA;25;WPA — Win Probability Added;Objective Value.
+UA-25-011;UA;25;WPA — Win Probability Added;Team Enablement.
+UA-25-012;UA;25;WPA — Win Probability Added;High Leverage Impact.
+UA-25-013;UA;25;WPA — Win Probability Added;Low Impact Kill Rate.
+UA-25-014;UA;25;WPA — Win Probability Added;Expected Round Contribution.
+UA-25-015;UA;25;WPA — Win Probability Added;Contribution Above Expected.
+UA-25-016;UA;25;WPA — Win Probability Added;Attribution déterministe explicable.
+UA-25-017;UA;25;WPA — Win Probability Added;Répartition pondérée.
+UA-25-018;UA;25;WPA — Win Probability Added;Attribution marginale.
+UA-25-019;UA;25;WPA — Win Probability Added;Approximation de Shapley.
+UA-25-020;UA;25;WPA — Win Probability Added;Monte Carlo pour certaines interactions.
+UA-25-021;UA;25;WPA — Win Probability Added;Écoulement du temps.
+UA-25-022;UA;25;WPA — Win Probability Added;Actions non attribuables.
+UA-25-023;UA;25;WPA — Win Probability Added;Changements de contexte.
+UA-25-024;UA;25;WPA — Win Probability Added;Incertitude du modèle.
+UA-26-001;UA;26;xC — Expected Clutch;Nombre d'adversaires.
+UA-26-002;UA;26;xC — Expected Clutch;Santé.
+UA-26-003;UA;26;xC — Expected Clutch;Armure.
+UA-26-004;UA;26;xC — Expected Clutch;Équipements.
+UA-26-005;UA;26;xC — Expected Clutch;Temps.
+UA-26-006;UA;26;xC — Expected Clutch;Objectif.
+UA-26-007;UA;26;xC — Expected Clutch;Positions.
+UA-26-008;UA;26;xC — Expected Clutch;Contrôle spatial.
+UA-26-009;UA;26;xC — Expected Clutch;Informations disponibles.
+UA-26-010;UA;26;xC — Expected Clutch;Niveau des adversaires.
+UA-26-011;UA;26;xC — Expected Clutch;Situation économique.
+UA-26-012;UA;26;xC — Expected Clutch;Expected Clutch Winrate.
+UA-26-013;UA;26;xC — Expected Clutch;Clutch Winrate.
+UA-26-014;UA;26;xC — Expected Clutch;Clutch Above Expected.
+UA-26-015;UA;26;xC — Expected Clutch;Clutch Consistency.
+UA-26-016;UA;26;xC — Expected Clutch;Clutch Time Management.
+UA-26-017;UA;26;xC — Expected Clutch;Pressure Aim Delta.
+UA-26-018;UA;26;xC — Expected Clutch;Pressure Movement Delta.
+UA-26-019;UA;26;xC — Expected Clutch;Pressure Decision Delta.
+UA-26-020;UA;26;xC — Expected Clutch;Match Point Performance.
+UA-26-021;UA;26;xC — Expected Clutch;Overtime Performance.
+UA-26-022;UA;26;xC — Expected Clutch;Comeback Contribution.
+UA-26-023;UA;26;xC — Expected Clutch;High Leverage Impact.
+UA-27-001;UA;27;Information State Engine;État réel du serveur.
+UA-27-002;UA;27;Information State Engine;État transmis au client.
+UA-27-003;UA;27;Information State Engine;État potentiellement visible.
+UA-27-004;UA;27;Information State Engine;Événements sonores potentiellement audibles.
+UA-27-005;UA;27;Information State Engine;Pings reçus.
+UA-27-006;UA;27;Information State Engine;Informations structurées communiquées par les alliés.
+UA-27-007;UA;27;Information State Engine;Informations historiques.
+UA-27-008;UA;27;Information State Engine;Informations expirées.
+UA-27-009;UA;27;Information State Engine;Informations inconnues.
+UA-27-010;UA;27;Information State Engine;Filtres bayésiens.
+UA-27-011;UA;27;Information State Engine;Modèles de Markov.
+UA-27-012;UA;27;Information State Engine;Hidden Markov Models.
+UA-27-013;UA;27;Information State Engine;Particle filters.
+UA-27-014;UA;27;Information State Engine;Propagation de probabilités sur un graphe de navigation.
+UA-27-015;UA;27;Information State Engine;Des déplacements physiquement possibles.
+UA-27-016;UA;27;Information State Engine;Du temps écoulé.
+UA-27-017;UA;27;Information State Engine;Des zones observées.
+UA-27-018;UA;27;Information State Engine;Des informations disponibles.
+UA-28-001;UA;28;Awareness Analytics;Visible Threat Response.
+UA-28-002;UA;28;Awareness Analytics;Unaddressed Visible Threats.
+UA-28-003;UA;28;Awareness Analytics;Peripheral Exposure.
+UA-28-004;UA;28;Awareness Analytics;Audio Cue Response.
+UA-28-005;UA;28;Awareness Analytics;Information-to-Action Time.
+UA-28-006;UA;28;Awareness Analytics;Teammate Death Awareness.
+UA-28-007;UA;28;Awareness Analytics;Objective Change Awareness.
+UA-28-008;UA;28;Awareness Analytics;Information Retention.
+UA-28-009;UA;28;Awareness Analytics;Threat Prioritization.
+UA-28-010;UA;28;Awareness Analytics;Awareness Consistency.
+UA-28-011;UA;28;Awareness Analytics;Stimulus disponible.
+UA-28-012;UA;28;Awareness Analytics;Action observable.
+UA-28-013;UA;28;Awareness Analytics;Association temporelle.
+UA-28-014;UA;28;Awareness Analytics;Perception réelle inconnue.
+UA-29-001;UA;29;Decision Intelligence Engine;Decision Quality.
+UA-29-002;UA;29;Decision Intelligence Engine;Information Utilization.
+UA-29-003;UA;29;Decision Intelligence Engine;Information Freshness.
+UA-29-004;UA;29;Decision Intelligence Engine;Threat Awareness.
+UA-29-005;UA;29;Decision Intelligence Engine;Rotation Timing.
+UA-29-006;UA;29;Decision Intelligence Engine;Rotation Commitment.
+UA-29-007;UA;29;Decision Intelligence Engine;Objective Awareness.
+UA-29-008;UA;29;Decision Intelligence Engine;Time Management.
+UA-29-009;UA;29;Decision Intelligence Engine;Risk Management.
+UA-29-010;UA;29;Decision Intelligence Engine;Numerical Advantage Management.
+UA-29-011;UA;29;Decision Intelligence Engine;Disadvantage Recovery.
+UA-29-012;UA;29;Decision Intelligence Engine;Unnecessary Risk.
+UA-29-013;UA;29;Decision Intelligence Engine;Adaptation Speed.
+UA-29-014;UA;29;Decision Intelligence Engine;Information Seeking.
+UA-29-015;UA;29;Decision Intelligence Engine;Decision Consistency.
+UA-29-016;UA;29;Decision Intelligence Engine;Decision Regret.
+UA-29-017;UA;29;Decision Intelligence Engine;Engagement.
+UA-29-018;UA;29;Decision Intelligence Engine;Désengagement.
+UA-29-019;UA;29;Decision Intelligence Engine;Rotation.
+UA-29-020;UA;29;Decision Intelligence Engine;Repositionnement.
+UA-29-021;UA;29;Decision Intelligence Engine;Soutien.
+UA-29-022;UA;29;Decision Intelligence Engine;Utilisation d'équipement.
+UA-29-023;UA;29;Decision Intelligence Engine;Gestion de l'objectif.
+UA-30-001;UA;30;Analyse contrefactuelle;Identifie un instant décisionnel.
+UA-30-002;UA;30;Analyse contrefactuelle;Reconstruis l'état observable.
+UA-30-003;UA;30;Analyse contrefactuelle;Reconstruis les informations plausiblement accessibles.
+UA-30-004;UA;30;Analyse contrefactuelle;Identifie plusieurs actions réalisables.
+UA-30-005;UA;30;Analyse contrefactuelle;Vérifie leur faisabilité physique et temporelle.
+UA-30-006;UA;30;Analyse contrefactuelle;Estime les réactions plausibles des autres joueurs.
+UA-30-007;UA;30;Analyse contrefactuelle;Estime les résultats possibles.
+UA-30-008;UA;30;Analyse contrefactuelle;Compare les distributions de résultats.
+UA-30-009;UA;30;Analyse contrefactuelle;Calcule l'incertitude.
+UA-30-010;UA;30;Analyse contrefactuelle;Présente les alternatives raisonnables.
+UA-30-011;UA;30;Analyse contrefactuelle;Modèles de transition.
+UA-30-012;UA;30;Analyse contrefactuelle;Markov Decision Processes.
+UA-30-013;UA;30;Analyse contrefactuelle;Partially Observable Markov Decision Processes.
+UA-30-014;UA;30;Analyse contrefactuelle;Monte Carlo rollouts.
+UA-30-015;UA;30;Analyse contrefactuelle;Simulation native.
+UA-30-016;UA;30;Analyse contrefactuelle;Modèles comportementaux.
+UA-30-017;UA;30;Analyse contrefactuelle;Off-policy evaluation.
+UA-30-018;UA;30;Analyse contrefactuelle;Doubly robust estimators lorsque les hypothèses nécessaires sont satisfaites.
+UA-30-019;UA;30;Analyse contrefactuelle;Distribution des valeurs.
+UA-30-020;UA;30;Analyse contrefactuelle;Intervalle d'incertitude.
+UA-30-021;UA;30;Analyse contrefactuelle;Alternatives.
+UA-30-022;UA;30;Analyse contrefactuelle;Hypothèses.
+UA-30-023;UA;30;Analyse contrefactuelle;Faisabilité.
+UA-30-024;UA;30;Analyse contrefactuelle;Qualité du modèle.
+UA-31-001;UA;31;Death Cause Analysis — DCA;Aim.
+UA-31-002;UA;31;Death Cause Analysis — DCA;Recoil.
+UA-31-003;UA;31;Death Cause Analysis — DCA;Movement.
+UA-31-004;UA;31;Death Cause Analysis — DCA;Positioning.
+UA-31-005;UA;31;Death Cause Analysis — DCA;Decision.
+UA-31-006;UA;31;Death Cause Analysis — DCA;Awareness.
+UA-31-007;UA;31;Death Cause Analysis — DCA;Utility.
+UA-31-008;UA;31;Death Cause Analysis — DCA;Lack of Support.
+UA-31-009;UA;31;Death Cause Analysis — DCA;Economic Disadvantage.
+UA-31-010;UA;31;Death Cause Analysis — DCA;Opponent Execution.
+UA-31-011;UA;31;Death Cause Analysis — DCA;Technical Factors.
+UA-31-012;UA;31;Death Cause Analysis — DCA;Unavoidable Situation.
+UA-31-013;UA;31;Death Cause Analysis — DCA;Unknown.
+UA-31-014;UA;31;Death Cause Analysis — DCA;Reconstruis le contexte.
+UA-31-015;UA;31;Death Cause Analysis — DCA;Identifie le duel.
+UA-31-016;UA;31;Death Cause Analysis — DCA;Analyse les informations accessibles.
+UA-31-017;UA;31;Death Cause Analysis — DCA;Analyse la mécanique.
+UA-31-018;UA;31;Death Cause Analysis — DCA;Analyse le positionnement.
+UA-31-019;UA;31;Death Cause Analysis — DCA;Analyse le soutien.
+UA-31-020;UA;31;Death Cause Analysis — DCA;Analyse les contraintes.
+UA-31-021;UA;31;Death Cause Analysis — DCA;Détecte les facteurs mesurables.
+UA-31-022;UA;31;Death Cause Analysis — DCA;Évalue les hypothèses.
+UA-31-023;UA;31;Death Cause Analysis — DCA;Attribue un niveau de confiance.
+UA-31-024;UA;31;Death Cause Analysis — DCA;Facteurs principaux probables.
+UA-31-025;UA;31;Death Cause Analysis — DCA;Facteurs secondaires.
+UA-31-026;UA;31;Death Cause Analysis — DCA;Preuves observables.
+UA-31-027;UA;31;Death Cause Analysis — DCA;Incertitude.
+UA-31-028;UA;31;Death Cause Analysis — DCA;Extraits de replay.
+UA-31-029;UA;31;Death Cause Analysis — DCA;Alternatives plausibles.
+UA-31-030;UA;31;Death Cause Analysis — DCA;Recommandations.
+UA-32-001;UA;32;Adaptability & Predictability Engine;Position Diversity.
+UA-32-002;UA;32;Adaptability & Predictability Engine;Route Diversity.
+UA-32-003;UA;32;Adaptability & Predictability Engine;Opening Diversity.
+UA-32-004;UA;32;Adaptability & Predictability Engine;Utility Diversity.
+UA-32-005;UA;32;Adaptability & Predictability Engine;Timing Diversity.
+UA-32-006;UA;32;Adaptability & Predictability Engine;Tactical Predictability.
+UA-32-007;UA;32;Adaptability & Predictability Engine;Repeated Pattern Frequency.
+UA-32-008;UA;32;Adaptability & Predictability Engine;Adaptation After Death.
+UA-32-009;UA;32;Adaptability & Predictability Engine;Adaptation After Round Loss.
+UA-32-010;UA;32;Adaptability & Predictability Engine;Opponent Response Efficiency.
+UA-32-011;UA;32;Adaptability & Predictability Engine;Strategy Switching Rate.
+UA-32-012;UA;32;Adaptability & Predictability Engine;Repeated Error Rate.
+UA-32-013;UA;32;Adaptability & Predictability Engine;Exploit Resistance.
+UA-32-014;UA;32;Adaptability & Predictability Engine;Distances entre trajectoires.
+UA-32-015;UA;32;Adaptability & Predictability Engine;Similarité de séquences.
+UA-32-016;UA;32;Adaptability & Predictability Engine;Clustering.
+UA-32-017;UA;32;Adaptability & Predictability Engine;Dynamic Time Warping.
+UA-32-018;UA;32;Adaptability & Predictability Engine;N-grams.
+UA-32-019;UA;32;Adaptability & Predictability Engine;Modèles de transition.
+UA-32-020;UA;32;Adaptability & Predictability Engine;Prédictibilité hors échantillon.
+UA-33-001;UA;33;Teamplay & Communication Engine;Ping Accuracy.
+UA-33-002;UA;33;Teamplay & Communication Engine;Information Sharing Delay.
+UA-33-003;UA;33;Teamplay & Communication Engine;Team Response Time.
+UA-33-004;UA;33;Teamplay & Communication Engine;Coordinated Engagement Rate.
+UA-33-005;UA;33;Teamplay & Communication Engine;Team Synchronization.
+UA-33-006;UA;33;Teamplay & Communication Engine;Utility Coordination.
+UA-33-007;UA;33;Teamplay & Communication Engine;Rotation Synchronization.
+UA-33-008;UA;33;Teamplay & Communication Engine;Team Spacing Efficiency.
+UA-33-009;UA;33;Teamplay & Communication Engine;Role Fulfillment.
+UA-33-010;UA;33;Teamplay & Communication Engine;Team Synergy Score.
+UA-33-011;UA;33;Teamplay & Communication Engine;Support Contribution.
+UA-33-012;UA;33;Teamplay & Communication Engine;Collective Decision Efficiency.
+UA-33-013;UA;33;Teamplay & Communication Engine;Graphes d'interactions.
+UA-33-014;UA;33;Teamplay & Communication Engine;Relations temporelles.
+UA-33-015;UA;33;Teamplay & Communication Engine;Distances.
+UA-33-016;UA;33;Teamplay & Communication Engine;Couverture.
+UA-33-017;UA;33;Teamplay & Communication Engine;Actions simultanées.
+UA-33-018;UA;33;Teamplay & Communication Engine;Événements structurés de communication.
+UA-33-019;UA;33;Teamplay & Communication Engine;Objectifs partagés.
+UA-33-020;UA;33;Teamplay & Communication Engine;Niveau individuel.
+UA-33-021;UA;33;Teamplay & Communication Engine;Niveau des coéquipiers.
+UA-33-022;UA;33;Teamplay & Communication Engine;Niveau des adversaires.
+UA-33-023;UA;33;Teamplay & Communication Engine;Effet de la composition.
+UA-33-024;UA;33;Teamplay & Communication Engine;Map.
+UA-33-025;UA;33;Teamplay & Communication Engine;Côté.
+UA-33-026;UA;33;Teamplay & Communication Engine;Contexte.
+UA-34-001;UA;34;Learning & Progression Engine;Skill Growth Rate.
+UA-34-002;UA;34;Learning & Progression Engine;Mechanical Improvement.
+UA-34-003;UA;34;Learning & Progression Engine;Tactical Improvement.
+UA-34-004;UA;34;Learning & Progression Engine;Error Recurrence.
+UA-34-005;UA;34;Learning & Progression Engine;Error Correction Rate.
+UA-34-006;UA;34;Learning & Progression Engine;Learning Retention.
+UA-34-007;UA;34;Learning & Progression Engine;Training Transfer.
+UA-34-008;UA;34;Learning & Progression Engine;Skill Stability.
+UA-34-009;UA;34;Learning & Progression Engine;Performance Regression.
+UA-34-010;UA;34;Learning & Progression Engine;Match-to-Match Variance.
+UA-34-011;UA;34;Learning & Progression Engine;Round-to-Round Variance.
+UA-34-012;UA;34;Learning & Progression Engine;Session Performance Drift.
+UA-34-013;UA;34;Learning & Progression Engine;Warmup Effect.
+UA-34-014;UA;34;Learning & Progression Engine;Long Session Performance.
+UA-34-015;UA;34;Learning & Progression Engine;Performance Recovery.
+UA-34-016;UA;34;Learning & Progression Engine;Moyennes mobiles.
+UA-34-017;UA;34;Learning & Progression Engine;EWMA.
+UA-34-018;UA;34;Learning & Progression Engine;Régression robuste.
+UA-34-019;UA;34;Learning & Progression Engine;Estimation de tendances.
+UA-34-020;UA;34;Learning & Progression Engine;Détection de ruptures.
+UA-34-021;UA;34;Learning & Progression Engine;CUSUM.
+UA-34-022;UA;34;Learning & Progression Engine;Modèles d'état.
+UA-34-023;UA;34;Learning & Progression Engine;Filtres de Kalman lorsque pertinents.
+UA-34-024;UA;34;Learning & Progression Engine;Résultats avant entraînement.
+UA-34-025;UA;34;Learning & Progression Engine;Résultats après entraînement.
+UA-34-026;UA;34;Learning & Progression Engine;Compétence ciblée.
+UA-34-027;UA;34;Learning & Progression Engine;Évolution dans les matchs.
+UA-34-028;UA;34;Learning & Progression Engine;Durée.
+UA-34-029;UA;34;Learning & Progression Engine;Difficulté.
+UA-34-030;UA;34;Learning & Progression Engine;Autres facteurs.
+UA-35-001;UA;35;Technical Performance Analytics;FPS moyen.
+UA-35-002;UA;35;Technical Performance Analytics;FPS médian.
+UA-35-003;UA;35;Technical Performance Analytics;1 % low.
+UA-35-004;UA;35;Technical Performance Analytics;0,1 % low.
+UA-35-005;UA;35;Technical Performance Analytics;Frametime P50/P95/P99.
+UA-35-006;UA;35;Technical Performance Analytics;Stuttering.
+UA-35-007;UA;35;Technical Performance Analytics;Freezes.
+UA-35-008;UA;35;Technical Performance Analytics;Temps CPU.
+UA-35-009;UA;35;Technical Performance Analytics;Temps GPU.
+UA-35-010;UA;35;Technical Performance Analytics;Ping.
+UA-35-011;UA;35;Technical Performance Analytics;Jitter.
+UA-35-012;UA;35;Technical Performance Analytics;Packet loss.
+UA-35-013;UA;35;Technical Performance Analytics;Corrections de prédiction.
+UA-35-014;UA;35;Technical Performance Analytics;Désynchronisations.
+UA-35-015;UA;35;Technical Performance Analytics;Temps par tick.
+UA-35-016;UA;35;Technical Performance Analytics;Dépassements de budget.
+UA-35-017;UA;35;Technical Performance Analytics;Concordance des événements client et serveur.
+UA-35-018;UA;35;Technical Performance Analytics;Latence logicielle mesurable.
+UA-36-001;UA;36;Scores propriétaires Project S;S-Rating.
+UA-36-002;UA;36;Scores propriétaires Project S;S-Aim.
+UA-36-003;UA;36;Scores propriétaires Project S;S-Movement.
+UA-36-004;UA;36;Scores propriétaires Project S;S-Position.
+UA-36-005;UA;36;Scores propriétaires Project S;S-Impact.
+UA-36-006;UA;36;Scores propriétaires Project S;S-Decision.
+UA-36-007;UA;36;Scores propriétaires Project S;S-Space.
+UA-36-008;UA;36;Scores propriétaires Project S;S-Team.
+UA-36-009;UA;36;Scores propriétaires Project S;S-Awareness.
+UA-36-010;UA;36;Scores propriétaires Project S;S-Utility.
+UA-36-011;UA;36;Scores propriétaires Project S;S-Economy.
+UA-36-012;UA;36;Scores propriétaires Project S;S-Adapt.
+UA-36-013;UA;36;Scores propriétaires Project S;S-Consistency.
+UA-36-014;UA;36;Scores propriétaires Project S;S-Growth.
+UA-36-015;UA;36;Scores propriétaires Project S;Explicable.
+UA-36-016;UA;36;Scores propriétaires Project S;Décomposable.
+UA-36-017;UA;36;Scores propriétaires Project S;Versionné.
+UA-36-018;UA;36;Scores propriétaires Project S;Normalisé.
+UA-36-019;UA;36;Scores propriétaires Project S;Contextualisé.
+UA-36-020;UA;36;Scores propriétaires Project S;Accompagné d'un indicateur de confiance.
+UA-36-021;UA;36;Scores propriétaires Project S;Impact sur la victoire.
+UA-36-022;UA;36;Scores propriétaires Project S;Exécution mécanique.
+UA-36-023;UA;36;Scores propriétaires Project S;Contribution collective.
+UA-36-024;UA;36;Scores propriétaires Project S;Positionnement.
+UA-36-025;UA;36;Scores propriétaires Project S;Décision.
+UA-36-026;UA;36;Scores propriétaires Project S;Objectifs.
+UA-36-027;UA;36;Scores propriétaires Project S;Utilitaires.
+UA-36-028;UA;36;Scores propriétaires Project S;Économie.
+UA-36-029;UA;36;Scores propriétaires Project S;Résultats futurs.
+UA-36-030;UA;36;Scores propriétaires Project S;Performances hors échantillon.
+UA-36-031;UA;36;Scores propriétaires Project S;Évaluations humaines.
+UA-36-032;UA;36;Scores propriétaires Project S;Stabilité.
+UA-36-033;UA;36;Scores propriétaires Project S;Robustesse.
+UA-36-034;UA;36;Scores propriétaires Project S;Sensibilité aux changements de rôle.
+UA-36-035;UA;36;Scores propriétaires Project S;Résistance au farming statistique.
+UA-36-036;UA;36;Scores propriétaires Project S;S-Rating : performance.
+UA-36-037;UA;36;Scores propriétaires Project S;MMR/Elo : classement compétitif.
+UA-36-038;UA;36;Scores propriétaires Project S;Scores de compétences : profil analytique.
+UA-37-001;UA;37;Protection contre le farming de statistiques;Recherche de kills à faible impact.
+UA-37-002;UA;37;Protection contre le farming de statistiques;Évitement excessif du risque.
+UA-37-003;UA;37;Protection contre le farming de statistiques;Abandon des objectifs.
+UA-37-004;UA;37;Protection contre le farming de statistiques;Conservation artificielle du K/D.
+UA-37-005;UA;37;Protection contre le farming de statistiques;Farming sur des adversaires faibles.
+UA-37-006;UA;37;Protection contre le farming de statistiques;Manipulation des résultats.
+UA-37-007;UA;37;Protection contre le farming de statistiques;Recherche artificielle d'opportunités de trade.
+UA-37-008;UA;37;Protection contre le farming de statistiques;Abus des matchs privés.
+UA-37-009;UA;37;Protection contre le farming de statistiques;Manipulation de scores d'entraînement.
+UA-38-001;UA;38;Model Registry;Identifiant.
+UA-38-002;UA;38;Model Registry;Version.
+UA-38-003;UA;38;Model Registry;Objectif.
+UA-38-004;UA;38;Model Registry;Population cible.
+UA-38-005;UA;38;Model Registry;Caractéristiques.
+UA-38-006;UA;38;Model Registry;Source des données.
+UA-38-007;UA;38;Model Registry;Période d'entraînement.
+UA-38-008;UA;38;Model Registry;Méthode.
+UA-38-009;UA;38;Model Registry;Hyperparamètres.
+UA-38-010;UA;38;Model Registry;Méthode de calibration.
+UA-38-011;UA;38;Model Registry;Résultats de validation.
+UA-38-012;UA;38;Model Registry;Limites.
+UA-38-013;UA;38;Model Registry;Biais connus.
+UA-38-014;UA;38;Model Registry;Conditions d'utilisation.
+UA-38-015;UA;38;Model Registry;Seuils de confiance.
+UA-38-016;UA;38;Model Registry;Date de publication.
+UA-38-017;UA;38;Model Registry;Compatibilité.
+UA-38-018;UA;38;Model Registry;Procédure de rollback.
+UA-39-001;UA;39;Entraînement et validation;Entraînement.
+UA-39-002;UA;39;Entraînement et validation;Validation.
+UA-39-003;UA;39;Entraînement et validation;Test final.
+UA-39-004;UA;39;Entraînement et validation;Brier Score.
+UA-39-005;UA;39;Entraînement et validation;Log Loss.
+UA-39-006;UA;39;Entraînement et validation;Calibration.
+UA-39-007;UA;39;Entraînement et validation;Calibration slope.
+UA-39-008;UA;39;Entraînement et validation;Calibration intercept.
+UA-39-009;UA;39;Entraînement et validation;Courbes de fiabilité.
+UA-39-010;UA;39;Entraînement et validation;Expected Calibration Error.
+UA-39-011;UA;39;Entraînement et validation;ROC-AUC lorsque pertinente.
+UA-39-012;UA;39;Entraînement et validation;Precision-Recall lorsque pertinente.
+UA-39-013;UA;39;Entraînement et validation;Performance par cohorte.
+UA-39-014;UA;39;Entraînement et validation;Incertitude.
+UA-40-001;UA;40;Calibration;Platt scaling.
+UA-40-002;UA;40;Calibration;Isotonic regression.
+UA-40-003;UA;40;Calibration;Beta calibration.
+UA-40-004;UA;40;Calibration;Modèles de calibration hiérarchiques.
+UA-40-005;UA;40;Calibration;Parmi les événements prédits à 70 %, environ 70 % se réalisent-ils ?
+UA-40-006;UA;40;Calibration;Les performances sont-elles similaires selon les rangs ?
+UA-40-007;UA;40;Calibration;Les performances restent-elles valides après un patch ?
+UA-40-008;UA;40;Calibration;Les modèles fonctionnent-ils sur des maps différentes ?
+UA-40-009;UA;40;Calibration;Les modèles fonctionnent-ils pour de nouveaux joueurs ?
+UA-41-001;UA;41;Cold start;Tester la plomberie.
+UA-41-002;UA;41;Cold start;Tester les algorithmes.
+UA-41-003;UA;41;Cold start;Vérifier les cas limites.
+UA-41-004;UA;41;Cold start;Préentraîner certains composants si justifié.
+UA-42-001;UA;42;Détection des dérives;Changement des distributions.
+UA-42-002;UA;42;Détection des dérives;Changement de calibration.
+UA-42-003;UA;42;Détection des dérives;Régression des performances.
+UA-42-004;UA;42;Détection des dérives;Modification des relations entre variables.
+UA-42-005;UA;42;Détection des dérives;Apparition de nouvelles armes.
+UA-42-006;UA;42;Détection des dérives;Modification des maps.
+UA-42-007;UA;42;Détection des dérives;Modification des mécaniques.
+UA-42-008;UA;42;Détection des dérives;Population Stability Index.
+UA-42-009;UA;42;Détection des dérives;Distances entre distributions.
+UA-42-010;UA;42;Détection des dérives;Tests statistiques adaptés.
+UA-42-011;UA;42;Détection des dérives;Surveillance de calibration.
+UA-42-012;UA;42;Détection des dérives;Détection de ruptures.
+UA-42-013;UA;42;Détection des dérives;Réentraînement contrôlé.
+UA-42-014;UA;42;Détection des dérives;Recalibration.
+UA-42-015;UA;42;Détection des dérives;Shadow deployment.
+UA-42-016;UA;42;Détection des dérives;Comparaison entre versions.
+UA-42-017;UA;42;Détection des dérives;Rollback.
+UA-43-001;UA;43;Tests statistiques avancés;Duels déterministes.
+UA-43-002;UA;43;Tests statistiques avancés;Trajectoires connues.
+UA-43-003;UA;43;Tests statistiques avancés;Visibilités connues.
+UA-43-004;UA;43;Tests statistiques avancés;Sprays connus.
+UA-43-005;UA;43;Tests statistiques avancés;Counter-strafes.
+UA-43-006;UA;43;Tests statistiques avancés;Situations de trade.
+UA-43-007;UA;43;Tests statistiques avancés;Clutches.
+UA-43-008;UA;43;Tests statistiques avancés;Utilitaires.
+UA-43-009;UA;43;Tests statistiques avancés;Rotations.
+UA-43-010;UA;43;Tests statistiques avancés;Décisions simulées.
+UA-43-011;UA;43;Tests statistiques avancés;Matchs complets.
+UA-43-012;UA;43;Tests statistiques avancés;Tests unitaires.
+UA-43-013;UA;43;Tests statistiques avancés;Property-based testing.
+UA-43-014;UA;43;Tests statistiques avancés;Tests de précision numérique.
+UA-43-015;UA;43;Tests statistiques avancés;Tests métamorphiques.
+UA-43-016;UA;43;Tests statistiques avancés;Tests de conservation.
+UA-43-017;UA;43;Tests statistiques avancés;Tests de symétrie.
+UA-43-018;UA;43;Tests statistiques avancés;Tests de régression.
+UA-43-019;UA;43;Tests statistiques avancés;Fuzzing.
+UA-43-020;UA;43;Tests statistiques avancés;Comparaisons avec calculs de référence.
+UA-43-021;UA;43;Tests statistiques avancés;Une rotation uniforme de toute une scène ne doit pas modifier certaines distances angulaires relatives.
+UA-43-022;UA;43;Tests statistiques avancés;Une translation uniforme ne doit pas modifier certaines distances relatives.
+UA-43-023;UA;43;Tests statistiques avancés;Un changement d'identifiant ne doit pas modifier une métrique indépendante de l'identité.
+UA-43-024;UA;43;Tests statistiques avancés;Une duplication d'événement ne doit pas doubler une statistique.
+UA-43-025;UA;43;Tests statistiques avancés;Un changement de version doit produire un résultat reproductible avec la bonne formule.
+UA-43-026;UA;43;Tests statistiques avancés;L'absence de données ne doit jamais produire artificiellement une mauvaise performance.
+UA-44-001;UA;44;Vision de l'espace personnel;CStonx.
+UA-44-002;UA;44;Vision de l'espace personnel;Notion.
+UA-44-003;UA;44;Vision de l'espace personnel;Grafana.
+UA-44-004;UA;44;Vision de l'espace personnel;Home Assistant Dashboards.
+UA-44-005;UA;44;Vision de l'espace personnel;Systèmes de CMS modulaires.
+UA-44-006;UA;44;Vision de l'espace personnel;Tableaux de bord personnalisables.
+UA-44-007;UA;44;Vision de l'espace personnel;Havre-Sac de Dofus.
+UA-45-001;UA;45;Distinction entre profil public et espace personnel;Statistiques autorisées.
+UA-45-002;UA;45;Distinction entre profil public et espace personnel;Historique public.
+UA-45-003;UA;45;Distinction entre profil public et espace personnel;Rang.
+UA-45-004;UA;45;Distinction entre profil public et espace personnel;Performances.
+UA-45-005;UA;45;Distinction entre profil public et espace personnel;Comparaisons.
+UA-45-006;UA;45;Distinction entre profil public et espace personnel;Records.
+UA-45-007;UA;45;Distinction entre profil public et espace personnel;Informations de partage.
+UA-45-008;UA;45;Distinction entre profil public et espace personnel;Dashboards personnalisés.
+UA-45-009;UA;45;Distinction entre profil public et espace personnel;Widgets.
+UA-45-010;UA;45;Distinction entre profil public et espace personnel;Statistiques privées.
+UA-45-011;UA;45;Distinction entre profil public et espace personnel;Coaching.
+UA-45-012;UA;45;Distinction entre profil public et espace personnel;Replays.
+UA-45-013;UA;45;Distinction entre profil public et espace personnel;Objectifs.
+UA-45-014;UA;45;Distinction entre profil public et espace personnel;Rapports.
+UA-45-015;UA;45;Distinction entre profil public et espace personnel;Notes.
+UA-45-016;UA;45;Distinction entre profil public et espace personnel;Entraînement.
+UA-45-017;UA;45;Distinction entre profil public et espace personnel;Données techniques.
+UA-45-018;UA;45;Distinction entre profil public et espace personnel;Préférences.
+UA-46-001;UA;46;Système de pages personnalisables;Mon accueil.
+UA-46-002;UA;46;Système de pages personnalisables;Mes performances.
+UA-46-003;UA;46;Système de pages personnalisables;Mon aim.
+UA-46-004;UA;46;Système de pages personnalisables;Mon placement.
+UA-46-005;UA;46;Système de pages personnalisables;Mon équipe.
+UA-46-006;UA;46;Système de pages personnalisables;Mes replays.
+UA-46-007;UA;46;Système de pages personnalisables;Ma progression.
+UA-46-008;UA;46;Système de pages personnalisables;Mon entraînement.
+UA-46-009;UA;46;Système de pages personnalisables;Mon analyse technique.
+UA-46-010;UA;46;Système de pages personnalisables;Ma préparation compétitive.
+UA-46-011;UA;46;Système de pages personnalisables;Créer.
+UA-46-012;UA;46;Système de pages personnalisables;Renommer.
+UA-46-013;UA;46;Système de pages personnalisables;Dupliquer.
+UA-46-014;UA;46;Système de pages personnalisables;Supprimer.
+UA-46-015;UA;46;Système de pages personnalisables;Réordonner.
+UA-46-016;UA;46;Système de pages personnalisables;Épingler.
+UA-46-017;UA;46;Système de pages personnalisables;Organiser dans des dossiers si pertinent.
+UA-46-018;UA;46;Système de pages personnalisables;Définir une page d'accueil.
+UA-46-019;UA;46;Système de pages personnalisables;Choisir une icône.
+UA-46-020;UA;46;Système de pages personnalisables;Choisir une couleur d'accent.
+UA-46-021;UA;46;Système de pages personnalisables;Importer un modèle.
+UA-46-022;UA;46;Système de pages personnalisables;Exporter un modèle.
+UA-47-001;UA;47;Dashboard Builder;Drag and drop.
+UA-47-002;UA;47;Dashboard Builder;Redimensionnement.
+UA-47-003;UA;47;Dashboard Builder;Réorganisation.
+UA-47-004;UA;47;Dashboard Builder;Grille responsive.
+UA-47-005;UA;47;Dashboard Builder;Alignement automatique.
+UA-47-006;UA;47;Dashboard Builder;Sections.
+UA-47-007;UA;47;Dashboard Builder;Colonnes.
+UA-47-008;UA;47;Dashboard Builder;Onglets.
+UA-47-009;UA;47;Dashboard Builder;Groupes.
+UA-47-010;UA;47;Dashboard Builder;Blocs repliables.
+UA-47-011;UA;47;Dashboard Builder;Widgets.
+UA-47-012;UA;47;Dashboard Builder;Prévisualisation.
+UA-47-013;UA;47;Dashboard Builder;Mode édition.
+UA-47-014;UA;47;Dashboard Builder;Mode consultation.
+UA-47-015;UA;47;Dashboard Builder;Annuler.
+UA-47-016;UA;47;Dashboard Builder;Rétablir.
+UA-47-017;UA;47;Dashboard Builder;Sauvegarde automatique.
+UA-47-018;UA;47;Dashboard Builder;Historique des versions.
+UA-47-019;UA;47;Dashboard Builder;Restauration.
+UA-48-001;UA;48;Widget Registry;Identifiant.
+UA-48-002;UA;48;Widget Registry;Type.
+UA-48-003;UA;48;Widget Registry;Description.
+UA-48-004;UA;48;Widget Registry;Version.
+UA-48-005;UA;48;Widget Registry;Configuration.
+UA-48-006;UA;48;Widget Registry;Dimensions minimales.
+UA-48-007;UA;48;Widget Registry;Dimensions maximales.
+UA-48-008;UA;48;Widget Registry;Dimensions par défaut.
+UA-48-009;UA;48;Widget Registry;Données nécessaires.
+UA-48-010;UA;48;Widget Registry;Métriques compatibles.
+UA-48-011;UA;48;Widget Registry;Filtres compatibles.
+UA-48-012;UA;48;Widget Registry;Permissions.
+UA-48-013;UA;48;Widget Registry;Méthode de chargement.
+UA-48-014;UA;48;Widget Registry;Politique de cache.
+UA-48-015;UA;48;Widget Registry;État vide.
+UA-48-016;UA;48;Widget Registry;État d'erreur.
+UA-48-017;UA;48;Widget Registry;Comportement mobile.
+UA-48-018;UA;48;Widget Registry;Coût de rendu.
+UA-49-001;UA;49;Catalogue universel de widgets;Stat card.
+UA-49-002;UA;49;Catalogue universel de widgets;KPI.
+UA-49-003;UA;49;Catalogue universel de widgets;Score.
+UA-49-004;UA;49;Catalogue universel de widgets;Percentile.
+UA-49-005;UA;49;Catalogue universel de widgets;Rang.
+UA-49-006;UA;49;Catalogue universel de widgets;Record.
+UA-49-007;UA;49;Catalogue universel de widgets;Delta.
+UA-49-008;UA;49;Catalogue universel de widgets;Objectif.
+UA-49-009;UA;49;Catalogue universel de widgets;Progression.
+UA-49-010;UA;49;Catalogue universel de widgets;Comparaison.
+UA-49-011;UA;49;Catalogue universel de widgets;Line chart.
+UA-49-012;UA;49;Catalogue universel de widgets;Area chart.
+UA-49-013;UA;49;Catalogue universel de widgets;Bar chart.
+UA-49-014;UA;49;Catalogue universel de widgets;Stacked chart.
+UA-49-015;UA;49;Catalogue universel de widgets;Radar.
+UA-49-016;UA;49;Catalogue universel de widgets;Histogram.
+UA-49-017;UA;49;Catalogue universel de widgets;Distribution.
+UA-49-018;UA;49;Catalogue universel de widgets;Boxplot.
+UA-49-019;UA;49;Catalogue universel de widgets;Violin plot.
+UA-49-020;UA;49;Catalogue universel de widgets;Scatter plot.
+UA-49-021;UA;49;Catalogue universel de widgets;Heatmap.
+UA-49-022;UA;49;Catalogue universel de widgets;Correlation matrix.
+UA-49-023;UA;49;Catalogue universel de widgets;Calendar heatmap.
+UA-49-024;UA;49;Catalogue universel de widgets;Sparkline.
+UA-49-025;UA;49;Catalogue universel de widgets;Bullet chart.
+UA-49-026;UA;49;Catalogue universel de widgets;Percentile distribution.
+UA-49-027;UA;49;Catalogue universel de widgets;Elo.
+UA-49-028;UA;49;Catalogue universel de widgets;Historique.
+UA-49-029;UA;49;Catalogue universel de widgets;Classement.
+UA-49-030;UA;49;Catalogue universel de widgets;Saison.
+UA-49-031;UA;49;Catalogue universel de widgets;Derniers matchs.
+UA-49-032;UA;49;Catalogue universel de widgets;Meilleures maps.
+UA-49-033;UA;49;Catalogue universel de widgets;Meilleures armes.
+UA-49-034;UA;49;Catalogue universel de widgets;Duels.
+UA-49-035;UA;49;Catalogue universel de widgets;Clutches.
+UA-49-036;UA;49;Catalogue universel de widgets;Opening.
+UA-49-037;UA;49;Catalogue universel de widgets;S-Rating.
+UA-49-038;UA;49;Catalogue universel de widgets;Win Impact.
+UA-49-039;UA;49;Catalogue universel de widgets;Aim.
+UA-49-040;UA;49;Catalogue universel de widgets;Crosshair Placement.
+UA-49-041;UA;49;Catalogue universel de widgets;Recoil.
+UA-49-042;UA;49;Catalogue universel de widgets;Movement.
+UA-49-043;UA;49;Catalogue universel de widgets;Positioning.
+UA-49-044;UA;49;Catalogue universel de widgets;Decision.
+UA-49-045;UA;49;Catalogue universel de widgets;Teamplay.
+UA-49-046;UA;49;Catalogue universel de widgets;Trading.
+UA-49-047;UA;49;Catalogue universel de widgets;Space Creation.
+UA-49-048;UA;49;Catalogue universel de widgets;Utility.
+UA-49-049;UA;49;Catalogue universel de widgets;Economy.
+UA-49-050;UA;49;Catalogue universel de widgets;Awareness.
+UA-49-051;UA;49;Catalogue universel de widgets;Adaptability.
+UA-49-052;UA;49;Catalogue universel de widgets;Death Analysis.
+UA-49-053;UA;49;Catalogue universel de widgets;Replay 2D.
+UA-49-054;UA;49;Catalogue universel de widgets;Replay 3D.
+UA-49-055;UA;49;Catalogue universel de widgets;Timeline.
+UA-49-056;UA;49;Catalogue universel de widgets;Highlights.
+UA-49-057;UA;49;Catalogue universel de widgets;Événements importants.
+UA-49-058;UA;49;Catalogue universel de widgets;Derniers replays.
+UA-49-059;UA;49;Catalogue universel de widgets;Erreurs détectées.
+UA-49-060;UA;49;Catalogue universel de widgets;Duels sélectionnés.
+UA-49-061;UA;49;Catalogue universel de widgets;Situations enregistrées.
+UA-49-062;UA;49;Catalogue universel de widgets;Recommandations.
+UA-49-063;UA;49;Catalogue universel de widgets;Forces.
+UA-49-064;UA;49;Catalogue universel de widgets;Faiblesses.
+UA-49-065;UA;49;Catalogue universel de widgets;Objectifs.
+UA-49-066;UA;49;Catalogue universel de widgets;Rapport hebdomadaire.
+UA-49-067;UA;49;Catalogue universel de widgets;Exercices.
+UA-49-068;UA;49;Catalogue universel de widgets;Progression des compétences.
+UA-49-069;UA;49;Catalogue universel de widgets;Erreurs récurrentes.
+UA-49-070;UA;49;Catalogue universel de widgets;Régressions détectées.
+UA-49-071;UA;49;Catalogue universel de widgets;Notes.
+UA-49-072;UA;49;Catalogue universel de widgets;Favoris.
+UA-49-073;UA;49;Catalogue universel de widgets;Raccourcis.
+UA-49-074;UA;49;Catalogue universel de widgets;Calendrier.
+UA-49-075;UA;49;Catalogue universel de widgets;Journal de progression.
+UA-49-076;UA;49;Catalogue universel de widgets;Checklist d'entraînement.
+UA-49-077;UA;49;Catalogue universel de widgets;Matchs à revoir.
+UA-49-078;UA;49;Catalogue universel de widgets;Exercices sauvegardés.
+UA-49-079;UA;49;Catalogue universel de widgets;Comparaisons sauvegardées.
+UA-50-001;UA;50;Configuration individuelle des widgets;Titre.
+UA-50-002;UA;50;Configuration individuelle des widgets;Description.
+UA-50-003;UA;50;Configuration individuelle des widgets;Métrique.
+UA-50-004;UA;50;Configuration individuelle des widgets;Plusieurs métriques si compatibles.
+UA-50-005;UA;50;Configuration individuelle des widgets;Type de graphique.
+UA-50-006;UA;50;Configuration individuelle des widgets;Période.
+UA-50-007;UA;50;Configuration individuelle des widgets;Saison.
+UA-50-008;UA;50;Configuration individuelle des widgets;Patch.
+UA-50-009;UA;50;Configuration individuelle des widgets;Map.
+UA-50-010;UA;50;Configuration individuelle des widgets;Arme.
+UA-50-011;UA;50;Configuration individuelle des widgets;Côté.
+UA-50-012;UA;50;Configuration individuelle des widgets;Rang.
+UA-50-013;UA;50;Configuration individuelle des widgets;Adversaire.
+UA-50-014;UA;50;Configuration individuelle des widgets;Mode.
+UA-50-015;UA;50;Configuration individuelle des widgets;Résultat.
+UA-50-016;UA;50;Configuration individuelle des widgets;Agrégation.
+UA-50-017;UA;50;Configuration individuelle des widgets;Population de comparaison.
+UA-50-018;UA;50;Configuration individuelle des widgets;Format d'affichage.
+UA-50-019;UA;50;Configuration individuelle des widgets;Précision numérique.
+UA-50-020;UA;50;Configuration individuelle des widgets;Couleurs.
+UA-50-021;UA;50;Configuration individuelle des widgets;Référence.
+UA-50-022;UA;50;Configuration individuelle des widgets;Objectif.
+UA-50-023;UA;50;Configuration individuelle des widgets;Seuils.
+UA-50-024;UA;50;Configuration individuelle des widgets;Tri.
+UA-50-025;UA;50;Configuration individuelle des widgets;Taille.
+UA-50-026;UA;50;Configuration individuelle des widgets;Densité.
+UA-50-027;UA;50;Configuration individuelle des widgets;Actualisation.
+UA-50-028;UA;50;Configuration individuelle des widgets;Lien vers l'analyse détaillée.
+UA-50-029;UA;50;Configuration individuelle des widgets;Mélanger des unités incompatibles sans axe ou transformation appropriée.
+UA-50-030;UA;50;Configuration individuelle des widgets;Comparer des versions de métriques incompatibles.
+UA-50-031;UA;50;Configuration individuelle des widgets;Calculer une moyenne de ratios incorrecte.
+UA-50-032;UA;50;Configuration individuelle des widgets;Afficher une statistique privée dans un widget public.
+UA-51-001;UA;51;Profils prédéterminés;S-Rating.
+UA-51-002;UA;51;Profils prédéterminés;K/D.
+UA-51-003;UA;51;Profils prédéterminés;Winrate.
+UA-51-004;UA;51;Profils prédéterminés;Rang.
+UA-51-005;UA;51;Profils prédéterminés;Derniers matchs.
+UA-51-006;UA;51;Profils prédéterminés;Progression.
+UA-51-007;UA;51;Profils prédéterminés;Recommandation principale.
+UA-51-008;UA;51;Profils prédéterminés;Elo.
+UA-51-009;UA;51;Profils prédéterminés;Win Impact.
+UA-51-010;UA;51;Profils prédéterminés;Performance par map.
+UA-51-011;UA;51;Profils prédéterminés;Opening.
+UA-51-012;UA;51;Profils prédéterminés;Trading.
+UA-51-013;UA;51;Profils prédéterminés;Clutch.
+UA-51-014;UA;51;Profils prédéterminés;Régularité.
+UA-51-015;UA;51;Profils prédéterminés;Comparaison par rang.
+UA-51-016;UA;51;Profils prédéterminés;Acquisition.
+UA-51-017;UA;51;Profils prédéterminés;Tracking.
+UA-51-018;UA;51;Profils prédéterminés;Flick.
+UA-51-019;UA;51;Profils prédéterminés;Crosshair Placement.
+UA-51-020;UA;51;Profils prédéterminés;Recoil.
+UA-51-021;UA;51;Profils prédéterminés;Précision par balle.
+UA-51-022;UA;51;Profils prédéterminés;Erreur angulaire.
+UA-51-023;UA;51;Profils prédéterminés;Aim Trainer.
+UA-51-024;UA;51;Profils prédéterminés;Replays de duels.
+UA-51-025;UA;51;Profils prédéterminés;Positioning.
+UA-51-026;UA;51;Profils prédéterminés;Decision Quality.
+UA-51-027;UA;51;Profils prédéterminés;Space Creation.
+UA-51-028;UA;51;Profils prédéterminés;Awareness.
+UA-51-029;UA;51;Profils prédéterminés;Rotations.
+UA-51-030;UA;51;Profils prédéterminés;Heatmaps.
+UA-51-031;UA;51;Profils prédéterminés;Analyse des morts.
+UA-51-032;UA;51;Profils prédéterminés;Replays.
+UA-51-033;UA;51;Profils prédéterminés;Opening attempts.
+UA-51-034;UA;51;Profils prédéterminés;Opening success.
+UA-51-035;UA;51;Profils prédéterminés;Création d'espace.
+UA-51-036;UA;51;Profils prédéterminés;Duels favorables et défavorables.
+UA-51-037;UA;51;Profils prédéterminés;Exposition.
+UA-51-038;UA;51;Profils prédéterminés;Tradeability.
+UA-51-039;UA;51;Profils prédéterminés;Contribution collective.
+UA-51-040;UA;51;Profils prédéterminés;Utility Impact.
+UA-51-041;UA;51;Profils prédéterminés;Flash Conversion.
+UA-51-042;UA;51;Profils prédéterminés;Trading.
+UA-51-043;UA;51;Profils prédéterminés;Team Enablement.
+UA-51-044;UA;51;Profils prédéterminés;Coverage.
+UA-51-045;UA;51;Profils prédéterminés;Space Secured.
+UA-51-046;UA;51;Profils prédéterminés;Économie collective.
+UA-51-047;UA;51;Profils prédéterminés;First Shot Accuracy.
+UA-51-048;UA;51;Profils prédéterminés;Acquisition.
+UA-51-049;UA;51;Profils prédéterminés;Angles.
+UA-51-050;UA;51;Profils prédéterminés;Repositionnement.
+UA-51-051;UA;51;Profils prédéterminés;Duels par distance.
+UA-51-052;UA;51;Profils prédéterminés;Impact.
+UA-51-053;UA;51;Profils prédéterminés;Économie.
+UA-51-054;UA;51;Profils prédéterminés;Survie contextualisée.
+UA-51-055;UA;51;Profils prédéterminés;Statistiques collectives.
+UA-51-056;UA;51;Profils prédéterminés;Rotations.
+UA-51-057;UA;51;Profils prédéterminés;Contrôle territorial.
+UA-51-058;UA;51;Profils prédéterminés;Économie.
+UA-51-059;UA;51;Profils prédéterminés;Utilitaires.
+UA-51-060;UA;51;Profils prédéterminés;Synchronisation.
+UA-51-061;UA;51;Profils prédéterminés;Tendances tactiques.
+UA-51-062;UA;51;Profils prédéterminés;Playbooks.
+UA-51-063;UA;51;Profils prédéterminés;Comparaison des joueurs.
+UA-51-064;UA;51;Profils prédéterminés;Erreurs récurrentes.
+UA-51-065;UA;51;Profils prédéterminés;Replays.
+UA-51-066;UA;51;Profils prédéterminés;Notes.
+UA-51-067;UA;51;Profils prédéterminés;Objectifs.
+UA-51-068;UA;51;Profils prédéterminés;Progression.
+UA-51-069;UA;51;Profils prédéterminés;Rapports.
+UA-51-070;UA;51;Profils prédéterminés;Statistiques collectives.
+UA-51-071;UA;51;Profils prédéterminés;Explorateur statistique.
+UA-51-072;UA;51;Profils prédéterminés;Distributions.
+UA-51-073;UA;51;Profils prédéterminés;Corrélations.
+UA-51-074;UA;51;Profils prédéterminés;Comparaisons avancées.
+UA-51-075;UA;51;Profils prédéterminés;Filtres.
+UA-51-076;UA;51;Profils prédéterminés;Exports.
+UA-51-077;UA;51;Profils prédéterminés;Taille d'échantillon.
+UA-51-078;UA;51;Profils prédéterminés;Incertitude.
+UA-51-079;UA;51;Profils prédéterminés;Objectifs.
+UA-51-080;UA;51;Profils prédéterminés;Faiblesses.
+UA-51-081;UA;51;Profils prédéterminés;Erreurs récurrentes.
+UA-51-082;UA;51;Profils prédéterminés;Programme d'entraînement.
+UA-51-083;UA;51;Profils prédéterminés;Transfert des compétences.
+UA-51-084;UA;51;Profils prédéterminés;Comparaison historique.
+UA-51-085;UA;51;Profils prédéterminés;Progression hebdomadaire.
+UA-51-086;UA;51;Profils prédéterminés;FPS.
+UA-51-087;UA;51;Profils prédéterminés;Frametime.
+UA-51-088;UA;51;Profils prédéterminés;Ping.
+UA-51-089;UA;51;Profils prédéterminés;Jitter.
+UA-51-090;UA;51;Profils prédéterminés;Packet loss.
+UA-51-091;UA;51;Profils prédéterminés;Stabilité.
+UA-51-092;UA;51;Profils prédéterminés;Corrélations techniques.
+UA-51-093;UA;51;Profils prédéterminés;Régressions.
+UA-51-094;UA;51;Profils prédéterminés;Highlights.
+UA-51-095;UA;51;Profils prédéterminés;Records.
+UA-51-096;UA;51;Profils prédéterminés;Replays.
+UA-51-097;UA;51;Profils prédéterminés;Clips.
+UA-51-098;UA;51;Profils prédéterminés;Cartes de partage.
+UA-51-099;UA;51;Profils prédéterminés;Meilleurs matchs.
+UA-51-100;UA;51;Profils prédéterminés;Moments remarquables.
+UA-51-101;UA;51;Profils prédéterminés;Quelques indicateurs sélectionnés.
+UA-51-102;UA;51;Profils prédéterminés;Dernier match.
+UA-51-103;UA;51;Profils prédéterminés;Progression.
+UA-51-104;UA;51;Profils prédéterminés;Aucun élément superflu.
+UA-51-105;UA;51;Profils prédéterminés;Espace complet.
+UA-51-106;UA;51;Profils prédéterminés;Toutes les catégories organisées.
+UA-51-107;UA;51;Profils prédéterminés;Plusieurs pages.
+UA-51-108;UA;51;Profils prédéterminés;Navigation claire.
+UA-51-109;UA;51;Profils prédéterminés;Chargement différé.
+UA-51-110;UA;51;Profils prédéterminés;Espace entièrement vide.
+UA-51-111;UA;51;Profils prédéterminés;Liberté totale de construction.
+UA-52-001;UA;52;Configuration initiale intelligente;Objectif principal.
+UA-52-002;UA;52;Configuration initiale intelligente;Niveau.
+UA-52-003;UA;52;Configuration initiale intelligente;Type de statistiques recherché.
+UA-52-004;UA;52;Configuration initiale intelligente;Préférences d'affichage.
+UA-52-005;UA;52;Configuration initiale intelligente;Rôle préféré.
+UA-52-006;UA;52;Configuration initiale intelligente;Intérêt pour le coaching.
+UA-52-007;UA;52;Configuration initiale intelligente;Intérêt pour les replays.
+UA-52-008;UA;52;Configuration initiale intelligente;Intérêt pour la compétition.
+UA-52-009;UA;52;Configuration initiale intelligente;Ignorer l'onboarding.
+UA-52-010;UA;52;Configuration initiale intelligente;Modifier le profil.
+UA-52-011;UA;52;Configuration initiale intelligente;Repartir d'un espace vide.
+UA-52-012;UA;52;Configuration initiale intelligente;Importer plusieurs profils.
+UA-52-013;UA;52;Configuration initiale intelligente;Modifier ses préférences plus tard.
+UA-53-001;UA;53;Filtres globaux et locaux;Période.
+UA-53-002;UA;53;Filtres globaux et locaux;Saison.
+UA-53-003;UA;53;Filtres globaux et locaux;Patch.
+UA-53-004;UA;53;Filtres globaux et locaux;Map.
+UA-53-005;UA;53;Filtres globaux et locaux;Arme.
+UA-53-006;UA;53;Filtres globaux et locaux;Mode.
+UA-53-007;UA;53;Filtres globaux et locaux;Rang.
+UA-53-008;UA;53;Filtres globaux et locaux;Côté.
+UA-54-001;UA;54;Explorateur statistique universel;Une ou plusieurs métriques.
+UA-54-002;UA;54;Explorateur statistique universel;Une dimension.
+UA-54-003;UA;54;Explorateur statistique universel;Une période.
+UA-54-004;UA;54;Explorateur statistique universel;Des filtres.
+UA-54-005;UA;54;Explorateur statistique universel;Une agrégation.
+UA-54-006;UA;54;Explorateur statistique universel;Une population de comparaison.
+UA-54-007;UA;54;Explorateur statistique universel;Une visualisation.
+UA-54-008;UA;54;Explorateur statistique universel;Précision de la neuvième balle sur les trente derniers matchs.
+UA-54-009;UA;54;Explorateur statistique universel;Erreur de préaim par map et par côté.
+UA-54-010;UA;54;Explorateur statistique universel;Win Impact lorsque l'équipe est en désavantage numérique.
+UA-54-011;UA;54;Explorateur statistique universel;Efficacité des duels selon la distance.
+UA-54-012;UA;54;Explorateur statistique universel;Évolution du placement avant et après un entraînement.
+UA-54-013;UA;54;Explorateur statistique universel;Corrélation entre frametime et performance mécanique.
+UA-54-014;UA;54;Explorateur statistique universel;Validation des dimensions.
+UA-54-015;UA;54;Explorateur statistique universel;Validation des agrégations.
+UA-54-016;UA;54;Explorateur statistique universel;Limites.
+UA-54-017;UA;54;Explorateur statistique universel;Timeouts.
+UA-54-018;UA;54;Explorateur statistique universel;Cache.
+UA-54-019;UA;54;Explorateur statistique universel;Estimation du coût.
+UA-54-020;UA;54;Explorateur statistique universel;Préagrégations.
+UA-54-021;UA;54;Explorateur statistique universel;Pagination.
+UA-54-022;UA;54;Explorateur statistique universel;Annulation.
+UA-55-001;UA;55;Métriques personnalisées;Ratio des trades réussis sur les opportunités.
+UA-55-002;UA;55;Métriques personnalisées;Écart entre deux périodes.
+UA-55-003;UA;55;Métriques personnalisées;Différence entre performance réelle et attendue.
+UA-55-004;UA;55;Métriques personnalisées;Score combinant plusieurs compétences.
+UA-55-005;UA;55;Métriques personnalisées;Addition.
+UA-55-006;UA;55;Métriques personnalisées;Soustraction.
+UA-55-007;UA;55;Métriques personnalisées;Multiplication.
+UA-55-008;UA;55;Métriques personnalisées;Division.
+UA-55-009;UA;55;Métriques personnalisées;Minimum.
+UA-55-010;UA;55;Métriques personnalisées;Maximum.
+UA-55-011;UA;55;Métriques personnalisées;Clamp.
+UA-55-012;UA;55;Métriques personnalisées;Agrégations compatibles.
+UA-55-013;UA;55;Métriques personnalisées;Comparaisons.
+UA-55-014;UA;55;Métriques personnalisées;Fonctions mathématiques contrôlées.
+UA-55-015;UA;55;Métriques personnalisées;Validation dimensionnelle.
+UA-55-016;UA;55;Métriques personnalisées;Gestion des divisions par zéro.
+UA-55-017;UA;55;Métriques personnalisées;Propagation des données manquantes.
+UA-55-018;UA;55;Métriques personnalisées;Limites de complexité.
+UA-55-019;UA;55;Métriques personnalisées;Détection de dépendances circulaires.
+UA-55-020;UA;55;Métriques personnalisées;Versions.
+UA-55-021;UA;55;Métriques personnalisées;Tests.
+UA-55-022;UA;55;Métriques personnalisées;Permissions.
+UA-56-001;UA;56;Drill-down universel;Cliquer sur une statistique.
+UA-56-002;UA;56;Drill-down universel;Ouvrir sa définition.
+UA-56-003;UA;56;Drill-down universel;Consulter son historique.
+UA-56-004;UA;56;Drill-down universel;Comparer les périodes.
+UA-56-005;UA;56;Drill-down universel;Consulter les observations.
+UA-56-006;UA;56;Drill-down universel;Sélectionner un événement.
+UA-56-007;UA;56;Drill-down universel;Ouvrir le replay au timestamp correspondant.
+UA-56-008;UA;56;Drill-down universel;Basculer entre 2D et 3D.
+UA-56-009;UA;56;Drill-down universel;Ajouter une note.
+UA-56-010;UA;56;Drill-down universel;Sauvegarder la situation.
+UA-56-011;UA;56;Drill-down universel;Créer un objectif ou un exercice.
+UA-57-001;UA;57;Replays dans l'espace personnel;Dernières parties.
+UA-57-002;UA;57;Replays dans l'espace personnel;Favoris.
+UA-57-003;UA;57;Replays dans l'espace personnel;Matchs à revoir.
+UA-57-004;UA;57;Replays dans l'espace personnel;Playlists.
+UA-57-005;UA;57;Replays dans l'espace personnel;Collections.
+UA-57-006;UA;57;Replays dans l'espace personnel;Annotations.
+UA-57-007;UA;57;Replays dans l'espace personnel;Marqueurs.
+UA-57-008;UA;57;Replays dans l'espace personnel;Tags.
+UA-57-009;UA;57;Replays dans l'espace personnel;Clips.
+UA-57-010;UA;57;Replays dans l'espace personnel;Moments importants.
+UA-57-011;UA;57;Replays dans l'espace personnel;Recherche.
+UA-57-012;UA;57;Replays dans l'espace personnel;Filtres.
+UA-57-013;UA;57;Replays dans l'espace personnel;Partage.
+UA-57-014;UA;57;Replays dans l'espace personnel;Reprise de lecture.
+UA-57-015;UA;57;Replays dans l'espace personnel;Mes dernières erreurs de counter-strafe.
+UA-57-016;UA;57;Replays dans l'espace personnel;Mes clutches perdus.
+UA-57-017;UA;57;Replays dans l'espace personnel;Mes duels favorables perdus.
+UA-57-018;UA;57;Replays dans l'espace personnel;Mes morts non tradables.
+UA-57-019;UA;57;Replays dans l'espace personnel;Mes erreurs de rotation.
+UA-57-020;UA;57;Replays dans l'espace personnel;Mes meilleurs sprays.
+UA-57-021;UA;57;Replays dans l'espace personnel;Mes actions à fort WPA.
+UA-58-001;UA;58;Objectifs personnels;Réduire l'erreur de préaim.
+UA-58-002;UA;58;Objectifs personnels;Améliorer le counter-strafe.
+UA-58-003;UA;58;Objectifs personnels;Augmenter le taux de conversion des duels.
+UA-58-004;UA;58;Objectifs personnels;Réduire les morts isolées.
+UA-58-005;UA;58;Objectifs personnels;Améliorer la contribution collective.
+UA-58-006;UA;58;Objectifs personnels;Travailler une arme.
+UA-58-007;UA;58;Objectifs personnels;Progresser sur une map.
+UA-58-008;UA;58;Objectifs personnels;Métrique.
+UA-58-009;UA;58;Objectifs personnels;Valeur initiale.
+UA-58-010;UA;58;Objectifs personnels;Cible.
+UA-58-011;UA;58;Objectifs personnels;Période.
+UA-58-012;UA;58;Objectifs personnels;Conditions.
+UA-58-013;UA;58;Objectifs personnels;Taille minimale d'échantillon.
+UA-58-014;UA;58;Objectifs personnels;Date.
+UA-58-015;UA;58;Objectifs personnels;Progression.
+UA-58-016;UA;58;Objectifs personnels;Exercices associés.
+UA-58-017;UA;58;Objectifs personnels;Replays associés.
+UA-59-001;UA;59;Partage et importation des espaces;Exporter un dashboard.
+UA-59-002;UA;59;Partage et importation des espaces;Importer un dashboard.
+UA-59-003;UA;59;Partage et importation des espaces;Partager un modèle.
+UA-59-004;UA;59;Partage et importation des espaces;Dupliquer un modèle public.
+UA-59-005;UA;59;Partage et importation des espaces;Sauvegarder des configurations.
+UA-59-006;UA;59;Partage et importation des espaces;Partager une page.
+UA-59-007;UA;59;Partage et importation des espaces;Générer un lien de consultation autorisé.
+UA-59-008;UA;59;Partage et importation des espaces;Les données personnelles.
+UA-59-009;UA;59;Partage et importation des espaces;Les replays privés.
+UA-59-010;UA;59;Partage et importation des espaces;Les notes.
+UA-59-011;UA;59;Partage et importation des espaces;Les statistiques techniques.
+UA-59-012;UA;59;Partage et importation des espaces;Les identifiants sensibles.
+UA-59-013;UA;59;Partage et importation des espaces;Les autorisations.
+UA-60-001;UA;60;Marketplace communautaire de dashboards;Dashboards officiels.
+UA-60-002;UA;60;Marketplace communautaire de dashboards;Dashboards communautaires.
+UA-60-003;UA;60;Marketplace communautaire de dashboards;Modèles de coachs.
+UA-60-004;UA;60;Marketplace communautaire de dashboards;Modèles compétitifs.
+UA-60-005;UA;60;Marketplace communautaire de dashboards;Modèles spécialisés.
+UA-60-006;UA;60;Marketplace communautaire de dashboards;Collections de widgets.
+UA-60-007;UA;60;Marketplace communautaire de dashboards;Recherche.
+UA-60-008;UA;60;Marketplace communautaire de dashboards;Catégories.
+UA-60-009;UA;60;Marketplace communautaire de dashboards;Aperçus.
+UA-60-010;UA;60;Marketplace communautaire de dashboards;Favoris.
+UA-60-011;UA;60;Marketplace communautaire de dashboards;Importation.
+UA-60-012;UA;60;Marketplace communautaire de dashboards;Versions.
+UA-60-013;UA;60;Marketplace communautaire de dashboards;Signalement.
+UA-60-014;UA;60;Marketplace communautaire de dashboards;Modération.
+UA-62-001;UA;62;Design inspiré de CStonx;Densité.
+UA-62-002;UA;62;Design inspiré de CStonx;Lisibilité.
+UA-62-003;UA;62;Design inspiré de CStonx;Cartes.
+UA-62-004;UA;62;Design inspiré de CStonx;Graphiques.
+UA-62-005;UA;62;Design inspiré de CStonx;Tableaux.
+UA-62-006;UA;62;Design inspiré de CStonx;Filtres.
+UA-62-007;UA;62;Design inspiré de CStonx;Navigation.
+UA-62-008;UA;62;Design inspiré de CStonx;Comparaisons.
+UA-62-009;UA;62;Design inspiré de CStonx;Recherche.
+UA-62-010;UA;62;Design inspiré de CStonx;Replays.
+UA-62-011;UA;62;Design inspiré de CStonx;Préférences.
+UA-62-012;UA;62;Design inspiré de CStonx;Interactions.
+UA-62-013;UA;62;Design inspiré de CStonx;Mode compact.
+UA-62-014;UA;62;Design inspiré de CStonx;Mode confortable.
+UA-62-015;UA;62;Design inspiré de CStonx;Thèmes.
+UA-62-016;UA;62;Design inspiré de CStonx;Accent personnalisable.
+UA-62-017;UA;62;Design inspiré de CStonx;États de chargement.
+UA-62-018;UA;62;Design inspiré de CStonx;États vides.
+UA-62-019;UA;62;Design inspiré de CStonx;Tooltips explicatifs.
+UA-62-020;UA;62;Design inspiré de CStonx;Raccourcis clavier.
+UA-62-021;UA;62;Design inspiré de CStonx;Responsive.
+UA-62-022;UA;62;Design inspiré de CStonx;Accessibilité.
+UA-62-023;UA;62;Design inspiré de CStonx;Contrastes.
+UA-62-024;UA;62;Design inspiré de CStonx;Réduction des animations.
+UA-63-001;UA;63;Recherche intelligente dans les statistiques;Une métrique.
+UA-63-002;UA;63;Recherche intelligente dans les statistiques;Une catégorie.
+UA-63-003;UA;63;Recherche intelligente dans les statistiques;Un graphique.
+UA-63-004;UA;63;Recherche intelligente dans les statistiques;Un widget.
+UA-63-005;UA;63;Recherche intelligente dans les statistiques;Une définition.
+UA-63-006;UA;63;Recherche intelligente dans les statistiques;Un match.
+UA-63-007;UA;63;Recherche intelligente dans les statistiques;Un replay.
+UA-63-008;UA;63;Recherche intelligente dans les statistiques;Une erreur.
+UA-63-009;UA;63;Recherche intelligente dans les statistiques;Un objectif.
+UA-63-010;UA;63;Recherche intelligente dans les statistiques;Un modèle de dashboard.
+UA-63-011;UA;63;Recherche intelligente dans les statistiques;Autocomplétion.
+UA-63-012;UA;63;Recherche intelligente dans les statistiques;Synonymes.
+UA-63-013;UA;63;Recherche intelligente dans les statistiques;Traductions.
+UA-63-014;UA;63;Recherche intelligente dans les statistiques;Tolérance aux fautes.
+UA-63-015;UA;63;Recherche intelligente dans les statistiques;Recherche par alias.
+UA-63-016;UA;63;Recherche intelligente dans les statistiques;Résultats contextualisés.
+UA-63-017;UA;63;Recherche intelligente dans les statistiques;Actions rapides.
+UA-63-018;UA;63;Recherche intelligente dans les statistiques;D'ouvrir la statistique.
+UA-63-019;UA;63;Recherche intelligente dans les statistiques;De consulter sa définition.
+UA-63-020;UA;63;Recherche intelligente dans les statistiques;D'ajouter un widget.
+UA-63-021;UA;63;Recherche intelligente dans les statistiques;D'afficher les événements associés.
+UA-63-022;UA;63;Recherche intelligente dans les statistiques;D'ouvrir un exercice.
+UA-64-001;UA;64;Assistant analytique personnel;Quelles sont mes trois principales faiblesses ?
+UA-64-002;UA;64;Assistant analytique personnel;Pourquoi mon S-Rating diminue-t-il ?
+UA-64-003;UA;64;Assistant analytique personnel;Sur quelle map ai-je le plus de difficultés ?
+UA-64-004;UA;64;Assistant analytique personnel;Mon aim s'améliore-t-il ?
+UA-64-005;UA;64;Assistant analytique personnel;Mes entraînements ont-ils un effet observable ?
+UA-64-006;UA;64;Assistant analytique personnel;Pourquoi ai-je perdu mes derniers duels ?
+UA-64-007;UA;64;Assistant analytique personnel;Quelles situations devrais-je revoir ?
+UA-64-008;UA;64;Assistant analytique personnel;Une statistique.
+UA-64-009;UA;64;Assistant analytique personnel;Une période.
+UA-64-010;UA;64;Assistant analytique personnel;Un échantillon.
+UA-64-011;UA;64;Assistant analytique personnel;Une observation.
+UA-64-012;UA;64;Assistant analytique personnel;Un replay.
+UA-65-001;UA;65;Modèle de données;UserWorkspace.
+UA-65-002;UA;65;Modèle de données;WorkspacePage.
+UA-65-003;UA;65;Modèle de données;WorkspaceSection.
+UA-65-004;UA;65;Modèle de données;WidgetInstance.
+UA-65-005;UA;65;Modèle de données;WidgetConfiguration.
+UA-65-006;UA;65;Modèle de données;DashboardTemplate.
+UA-65-007;UA;65;Modèle de données;TemplateVersion.
+UA-65-008;UA;65;Modèle de données;SavedQuery.
+UA-65-009;UA;65;Modèle de données;CustomMetric.
+UA-65-010;UA;65;Modèle de données;UserGoal.
+UA-65-011;UA;65;Modèle de données;ReplayCollection.
+UA-65-012;UA;65;Modèle de données;ReplayAnnotation.
+UA-65-013;UA;65;Modèle de données;WorkspacePreference.
+UA-65-014;UA;65;Modèle de données;WorkspaceRevision.
+UA-65-015;UA;65;Modèle de données;Migrations.
+UA-65-016;UA;65;Modèle de données;Concurrence.
+UA-65-017;UA;65;Modèle de données;Sauvegarde.
+UA-65-018;UA;65;Modèle de données;Restauration.
+UA-65-019;UA;65;Modèle de données;Conflits de modification.
+UA-65-020;UA;65;Modèle de données;Suppression.
+UA-65-021;UA;65;Modèle de données;Permissions.
+UA-66-001;UA;66;Query Planner;Métriques communes.
+UA-66-002;UA;66;Query Planner;Filtres communs.
+UA-66-003;UA;66;Query Planner;Sources communes.
+UA-66-004;UA;66;Query Planner;Agrégations compatibles.
+UA-66-005;UA;66;Query Planner;Résultats déjà disponibles.
+UA-66-006;UA;66;Query Planner;Request batching.
+UA-66-007;UA;66;Query Planner;Query deduplication.
+UA-66-008;UA;66;Query Planner;Cache.
+UA-66-009;UA;66;Query Planner;Query normalization.
+UA-66-010;UA;66;Query Planner;Préagrégations.
+UA-66-011;UA;66;Query Planner;Materialized views lorsque pertinentes.
+UA-66-012;UA;66;Query Planner;Exécution parallèle bornée.
+UA-66-013;UA;66;Query Planner;Annulation des requêtes obsolètes.
+UA-66-014;UA;66;Query Planner;Identité pertinente.
+UA-66-015;UA;66;Query Planner;Permissions.
+UA-66-016;UA;66;Query Planner;Métrique.
+UA-66-017;UA;66;Query Planner;Version.
+UA-66-018;UA;66;Query Planner;Filtres.
+UA-66-019;UA;66;Query Planner;Agrégation.
+UA-66-020;UA;66;Query Planner;Version des données.
+UA-67-001;UA;67;Performance frontend;Lazy loading.
+UA-67-002;UA;67;Performance frontend;Virtualisation.
+UA-67-003;UA;67;Performance frontend;Chargement différé des widgets invisibles.
+UA-67-004;UA;67;Performance frontend;Code splitting.
+UA-67-005;UA;67;Performance frontend;Gestion des ressources GPU.
+UA-67-006;UA;67;Performance frontend;Web Workers lorsque pertinents.
+UA-67-007;UA;67;Performance frontend;Cache des requêtes.
+UA-67-008;UA;67;Performance frontend;Suspensions adaptées.
+UA-67-009;UA;67;Performance frontend;Rendu progressif.
+UA-67-010;UA;67;Performance frontend;Requêtes annulables.
+UA-67-011;UA;67;Performance frontend;Mise à jour sélective.
+UA-67-012;UA;67;Performance frontend;Gestion des graphiques hors écran.
+UA-67-013;UA;67;Performance frontend;Temps de chargement.
+UA-67-014;UA;67;Performance frontend;INP.
+UA-67-015;UA;67;Performance frontend;LCP.
+UA-67-016;UA;67;Performance frontend;Utilisation mémoire.
+UA-67-017;UA;67;Performance frontend;FPS de l'éditeur.
+UA-67-018;UA;67;Performance frontend;Latence des filtres.
+UA-67-019;UA;67;Performance frontend;Nombre de requêtes.
+UA-67-020;UA;67;Performance frontend;Volume transféré.
+UA-67-021;UA;67;Performance frontend;Coût backend.
+UA-68-001;UA;68;Sécurité;Dashboards.
+UA-68-002;UA;68;Sécurité;Modèles.
+UA-68-003;UA;68;Sécurité;Requêtes.
+UA-68-004;UA;68;Sécurité;Métriques personnalisées.
+UA-68-005;UA;68;Sécurité;Exports.
+UA-68-006;UA;68;Sécurité;Replays.
+UA-68-007;UA;68;Sécurité;Notes.
+UA-68-008;UA;68;Sécurité;Objectifs.
+UA-68-009;UA;68;Sécurité;Données techniques.
+UA-68-010;UA;68;Sécurité;Partages.
+UA-68-011;UA;68;Sécurité;Expressions.
+UA-68-012;UA;68;Sécurité;JSON.
+UA-68-013;UA;68;Sécurité;Schémas.
+UA-68-014;UA;68;Sécurité;Identifiants.
+UA-68-015;UA;68;Sécurité;Filtres.
+UA-68-016;UA;68;Sécurité;Permissions.
+UA-68-017;UA;68;Sécurité;Versions.
+UA-68-018;UA;68;Sécurité;XSS.
+UA-68-019;UA;68;Sécurité;IDOR.
+UA-68-020;UA;68;Sécurité;Injection.
+UA-68-021;UA;68;Sécurité;Exécution arbitraire.
+UA-68-022;UA;68;Sécurité;Abus de requêtes.
+UA-68-023;UA;68;Sécurité;Requêtes exponentielles.
+UA-68-024;UA;68;Sécurité;Expressions récursives.
+UA-68-025;UA;68;Sécurité;Fuites de cache.
+UA-68-026;UA;68;Sécurité;Accès à des données non autorisées.
+UA-69-001;UA;69;Pipeline de calcul;Immédiats.
+UA-69-002;UA;69;Pipeline de calcul;Post-match rapides.
+UA-69-003;UA;69;Pipeline de calcul;Post-match approfondis.
+UA-69-004;UA;69;Pipeline de calcul;Agrégations périodiques.
+UA-69-005;UA;69;Pipeline de calcul;Reprocessing.
+UA-69-006;UA;69;Pipeline de calcul;Entraînement des modèles.
+UA-70-001;UA;70;Feature Store et calcul mutualisé;Erreur angulaire.
+UA-70-002;UA;70;Feature Store et calcul mutualisé;Visibilité.
+UA-70-003;UA;70;Feature Store et calcul mutualisé;Exposition.
+UA-70-004;UA;70;Feature Store et calcul mutualisé;Distance.
+UA-70-005;UA;70;Feature Store et calcul mutualisé;Vélocité.
+UA-70-006;UA;70;Feature Store et calcul mutualisé;Contexte économique.
+UA-70-007;UA;70;Feature Store et calcul mutualisé;Contrôle spatial.
+UA-70-008;UA;70;Feature Store et calcul mutualisé;Définition.
+UA-70-009;UA;70;Feature Store et calcul mutualisé;Extraction.
+UA-70-010;UA;70;Feature Store et calcul mutualisé;Source.
+UA-70-011;UA;70;Feature Store et calcul mutualisé;Temps de référence.
+UA-70-012;UA;70;Feature Store et calcul mutualisé;Compatibilité.
+UA-70-013;UA;70;Feature Store et calcul mutualisé;Précision.
+UA-70-014;UA;70;Feature Store et calcul mutualisé;Aim Analytics.
+UA-70-015;UA;70;Feature Store et calcul mutualisé;Duel Analytics.
+UA-70-016;UA;70;Feature Store et calcul mutualisé;Positioning.
+UA-70-017;UA;70;Feature Store et calcul mutualisé;Coaching.
+UA-70-018;UA;70;Feature Store et calcul mutualisé;Rating.
+UA-70-019;UA;70;Feature Store et calcul mutualisé;xD.
+UA-70-020;UA;70;Feature Store et calcul mutualisé;xR.
+UA-70-021;UA;70;Feature Store et calcul mutualisé;xC.
+UA-70-022;UA;70;Feature Store et calcul mutualisé;Teamplay.
+UA-71-001;UA;71;Calcul incrémental;Agrégations incrémentales.
+UA-71-002;UA;71;Calcul incrémental;Accumulateurs numériques stables.
+UA-71-003;UA;71;Calcul incrémental;Sommes.
+UA-71-004;UA;71;Calcul incrémental;Comptages.
+UA-71-005;UA;71;Calcul incrémental;Variances incrémentales.
+UA-71-006;UA;71;Calcul incrémental;Algorithme de Welford.
+UA-71-007;UA;71;Calcul incrémental;Quantile sketches lorsque pertinents.
+UA-71-008;UA;71;Calcul incrémental;t-digest ou KLL selon les besoins.
+UA-72-001;UA;72;Reprocessing historique;Un match.
+UA-72-002;UA;72;Reprocessing historique;Un joueur.
+UA-72-003;UA;72;Reprocessing historique;Une saison.
+UA-72-004;UA;72;Reprocessing historique;Une catégorie.
+UA-72-005;UA;72;Reprocessing historique;Une métrique.
+UA-72-006;UA;72;Reprocessing historique;Un ensemble de métriques.
+UA-72-007;UA;72;Reprocessing historique;L'intégralité de l'historique compatible.
+UA-72-008;UA;72;Reprocessing historique;Jobs idempotents.
+UA-72-009;UA;72;Reprocessing historique;Versions.
+UA-72-010;UA;72;Reprocessing historique;Checkpoints.
+UA-72-011;UA;72;Reprocessing historique;Reprise.
+UA-72-012;UA;72;Reprocessing historique;Déduplication.
+UA-72-013;UA;72;Reprocessing historique;Priorités.
+UA-72-014;UA;72;Reprocessing historique;Estimation des ressources.
+UA-72-015;UA;72;Reprocessing historique;Comparaison avant/après.
+UA-72-016;UA;72;Reprocessing historique;Validation.
+UA-72-017;UA;72;Reprocessing historique;Publication atomique lorsque nécessaire.
+UA-73-001;UA;73;Validation du moteur analytique;Un véritable match est enregistré.
+UA-73-002;UA;73;Validation du moteur analytique;Les événements sont complets.
+UA-73-003;UA;73;Validation du moteur analytique;Les statistiques directes sont exactes.
+UA-73-004;UA;73;Validation du moteur analytique;Les métriques dérivées sont reproductibles.
+UA-73-005;UA;73;Validation du moteur analytique;Les analyses contextuelles sont explicables.
+UA-73-006;UA;73;Validation du moteur analytique;Les modèles probabilistes sont évalués.
+UA-73-007;UA;73;Validation du moteur analytique;Les incertitudes sont visibles.
+UA-73-008;UA;73;Validation du moteur analytique;Les replays sont synchronisés.
+UA-73-009;UA;73;Validation du moteur analytique;Les erreurs peuvent être vérifiées.
+UA-73-010;UA;73;Validation du moteur analytique;Les données historiques peuvent être retraitées.
+UA-73-011;UA;73;Validation du moteur analytique;Les agrégations sont correctes.
+UA-73-012;UA;73;Validation du moteur analytique;Les permissions sont respectées.
+UA-73-013;UA;73;Validation du moteur analytique;Les performances du moteur restent dans les budgets validés.
+UA-74-001;UA;74;Validation du Personal Hub;Se connecter.
+UA-74-002;UA;74;Validation du Personal Hub;Ouvrir son espace personnel.
+UA-74-003;UA;74;Validation du Personal Hub;Choisir un modèle prédéterminé.
+UA-74-004;UA;74;Validation du Personal Hub;Modifier ce modèle.
+UA-74-005;UA;74;Validation du Personal Hub;Ajouter des pages.
+UA-74-006;UA;74;Validation du Personal Hub;Ajouter des widgets.
+UA-74-007;UA;74;Validation du Personal Hub;Sélectionner une statistique quelconque compatible.
+UA-74-008;UA;74;Validation du Personal Hub;Choisir une visualisation.
+UA-74-009;UA;74;Validation du Personal Hub;Définir des filtres.
+UA-74-010;UA;74;Validation du Personal Hub;Déplacer le widget.
+UA-74-011;UA;74;Validation du Personal Hub;Redimensionner le widget.
+UA-74-012;UA;74;Validation du Personal Hub;Créer une comparaison.
+UA-74-013;UA;74;Validation du Personal Hub;Sauvegarder une exploration.
+UA-74-014;UA;74;Validation du Personal Hub;Créer une métrique personnalisée.
+UA-74-015;UA;74;Validation du Personal Hub;Créer un objectif.
+UA-74-016;UA;74;Validation du Personal Hub;Consulter les événements sources.
+UA-74-017;UA;74;Validation du Personal Hub;Ouvrir un replay 2D.
+UA-74-018;UA;74;Validation du Personal Hub;Basculer en 3D.
+UA-74-019;UA;74;Validation du Personal Hub;Ajouter une note.
+UA-74-020;UA;74;Validation du Personal Hub;Sauvegarder une situation.
+UA-74-021;UA;74;Validation du Personal Hub;Exporter son dashboard.
+UA-74-022;UA;74;Validation du Personal Hub;Importer un autre modèle.
+UA-74-023;UA;74;Validation du Personal Hub;Retrouver son espace après reconnexion.
+UA-74-024;UA;74;Validation du Personal Hub;Utiliser une version mobile.
+UA-74-025;UA;74;Validation du Personal Hub;Restaurer une configuration précédente.
+UA-75-001;UA;75;Validation anti-redondance;Formules dupliquées.
+UA-75-002;UA;75;Validation anti-redondance;Métriques équivalentes.
+UA-75-003;UA;75;Validation anti-redondance;Composants identiques.
+UA-75-004;UA;75;Validation anti-redondance;Graphiques redondants.
+UA-75-005;UA;75;Validation anti-redondance;API concurrentes.
+UA-75-006;UA;75;Validation anti-redondance;Tables inutiles.
+UA-75-007;UA;75;Validation anti-redondance;Services inutiles.
+UA-75-008;UA;75;Validation anti-redondance;Requêtes répétitives.
+UA-75-009;UA;75;Validation anti-redondance;Moteurs de replay parallèles.
+UA-75-010;UA;75;Validation anti-redondance;Systèmes de filtres incompatibles.
+UA-75-011;UA;75;Validation anti-redondance;Dashboards codés indépendamment.
+UA-75-012;UA;75;Validation anti-redondance;Préférences dispersées.
+UA-76-001;UA;76;Ordre de réalisation;Audit et inventaire.
+UA-76-002;UA;76;Ordre de réalisation;Mutualisation de l'existant.
+UA-76-003;UA;76;Ordre de réalisation;Instrumentation native.
+UA-76-004;UA;76;Ordre de réalisation;Synchronisation temporelle.
+UA-76-005;UA;76;Ordre de réalisation;Replay et reconstruction.
+UA-76-006;UA;76;Ordre de réalisation;Metric Registry.
+UA-76-007;UA;76;Ordre de réalisation;Feature extraction.
+UA-76-008;UA;76;Ordre de réalisation;Statistiques déterministes.
+UA-76-009;UA;76;Ordre de réalisation;Analyse mécanique.
+UA-76-010;UA;76;Ordre de réalisation;Analyse spatiale.
+UA-76-011;UA;76;Ordre de réalisation;Analyse collective.
+UA-76-012;UA;76;Ordre de réalisation;Analyse contextuelle.
+UA-76-013;UA;76;Ordre de réalisation;Modèles probabilistes.
+UA-76-014;UA;76;Ordre de réalisation;Rating.
+UA-76-015;UA;76;Ordre de réalisation;Intelligence décisionnelle.
+UA-76-016;UA;76;Ordre de réalisation;Personal Hub.
+UA-76-017;UA;76;Ordre de réalisation;Widget Registry.
+UA-76-018;UA;76;Ordre de réalisation;Dashboard Builder.
+UA-76-019;UA;76;Ordre de réalisation;Profils prédéterminés.
+UA-76-020;UA;76;Ordre de réalisation;Explorateur statistique.
+UA-76-021;UA;76;Ordre de réalisation;Replays intégrés.
+UA-76-022;UA;76;Ordre de réalisation;Coaching.
+UA-76-023;UA;76;Ordre de réalisation;Objectifs.
+UA-76-024;UA;76;Ordre de réalisation;Partage.
+UA-76-025;UA;76;Ordre de réalisation;Optimisation.
+UA-76-026;UA;76;Ordre de réalisation;Validation.
+UA-76-027;UA;76;Ordre de réalisation;Documentation.
+UA-76-028;UA;76;Ordre de réalisation;Audit final.
+UA-77-001;UA;77;Documentation obligatoire;Formule exacte.
+UA-77-002;UA;77;Documentation obligatoire;Pseudocode.
+UA-77-003;UA;77;Documentation obligatoire;Données nécessaires.
+UA-77-004;UA;77;Documentation obligatoire;Conditions.
+UA-77-005;UA;77;Documentation obligatoire;Exclusions.
+UA-77-006;UA;77;Documentation obligatoire;Unité.
+UA-77-007;UA;77;Documentation obligatoire;Agrégation.
+UA-77-008;UA;77;Documentation obligatoire;Normalisation.
+UA-77-009;UA;77;Documentation obligatoire;Incertitude.
+UA-77-010;UA;77;Documentation obligatoire;Limites.
+UA-77-011;UA;77;Documentation obligatoire;Versions.
+UA-77-012;UA;77;Documentation obligatoire;Cas particuliers.
+UA-77-013;UA;77;Documentation obligatoire;Tests.
+UA-77-014;UA;77;Documentation obligatoire;Exemples.
+UA-77-015;UA;77;Documentation obligatoire;Hypothèses.
+UA-77-016;UA;77;Documentation obligatoire;Méthode.
+UA-77-017;UA;77;Documentation obligatoire;Caractéristiques.
+UA-77-018;UA;77;Documentation obligatoire;Entraînement.
+UA-77-019;UA;77;Documentation obligatoire;Validation.
+UA-77-020;UA;77;Documentation obligatoire;Calibration.
+UA-77-021;UA;77;Documentation obligatoire;Résultats.
+UA-77-022;UA;77;Documentation obligatoire;Biais.
+UA-77-023;UA;77;Documentation obligatoire;Limites.
+UA-77-024;UA;77;Documentation obligatoire;Reprocessing.
+UA-77-025;UA;77;Documentation obligatoire;Rollback.
+UA-77-026;UA;77;Documentation obligatoire;Architecture.
+UA-77-027;UA;77;Documentation obligatoire;Catalogue.
+UA-77-028;UA;77;Documentation obligatoire;Schémas.
+UA-77-029;UA;77;Documentation obligatoire;Configuration.
+UA-77-030;UA;77;Documentation obligatoire;Migrations.
+UA-77-031;UA;77;Documentation obligatoire;Permissions.
+UA-77-032;UA;77;Documentation obligatoire;Développement de nouveaux widgets.
+UA-77-033;UA;77;Documentation obligatoire;Développement de nouvelles métriques.
+UA-77-034;UA;77;Documentation obligatoire;Exemples.
+UA-77-035;UA;77;Documentation obligatoire;Procédures de maintenance.
+UA-78-001;UA;78;Rapport final;Inventaire des métriques.
+UA-78-002;UA;78;Rapport final;Nombre de métriques réellement implémentées.
+UA-78-003;UA;78;Rapport final;Nombre de métriques réellement validées.
+UA-78-004;UA;78;Rapport final;Nombre de métriques expérimentales.
+UA-78-005;UA;78;Rapport final;Nombre de métriques en attente de données.
+UA-78-006;UA;78;Rapport final;Algorithmes développés.
+UA-78-007;UA;78;Rapport final;Modèles développés.
+UA-78-008;UA;78;Rapport final;Résultats de précision.
+UA-78-009;UA;78;Rapport final;Résultats de calibration.
+UA-78-010;UA;78;Rapport final;Incertitudes.
+UA-78-011;UA;78;Rapport final;Benchmarks.
+UA-78-012;UA;78;Rapport final;Coût de stockage.
+UA-78-013;UA;78;Rapport final;Coût de calcul.
+UA-78-014;UA;78;Rapport final;Impact serveur.
+UA-78-015;UA;78;Rapport final;Impact frontend.
+UA-78-016;UA;78;Rapport final;Fonctionnalités du Personal Hub.
+UA-78-017;UA;78;Rapport final;Widgets disponibles.
+UA-78-018;UA;78;Rapport final;Profils prédéterminés.
+UA-78-019;UA;78;Rapport final;Fonctionnalités réutilisées.
+UA-78-020;UA;78;Rapport final;Doublons supprimés.
+UA-78-021;UA;78;Rapport final;Dépôts modifiés.
+UA-78-022;UA;78;Rapport final;Commits.
+UA-78-023;UA;78;Rapport final;Tests.
+UA-78-024;UA;78;Rapport final;Risques.
+UA-78-025;UA;78;Rapport final;Limitations.
+UA-78-026;UA;78;Rapport final;Actions restantes.
+UA-78-027;UA;78;Rapport final;Implémenté.
+UA-78-028;UA;78;Rapport final;Testé.
+UA-78-029;UA;78;Rapport final;Validé.
+UA-78-030;UA;78;Rapport final;Expérimental.
+UA-78-031;UA;78;Rapport final;Bloqué.
+UA-78-032;UA;78;Rapport final;Non commencé.
+UA-79-001;UA;79;Exigence finale;Ce qui s'est passé.
+UA-79-002;UA;79;Exigence finale;Comment cela s'est passé.
+UA-79-003;UA;79;Exigence finale;Dans quel contexte.
+UA-79-004;UA;79;Exigence finale;Quelles conséquences cela a produites.
+UA-79-005;UA;79;Exigence finale;Quelles alternatives étaient plausibles.
+UA-79-006;UA;79;Exigence finale;Ce qui peut être amélioré.
+UA-79-007;UA;79;Exigence finale;Comment mesurer cette amélioration.

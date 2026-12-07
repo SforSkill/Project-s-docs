@@ -1,0 +1,6757 @@
+{
+  "catalog_version": 1,
+  "analysis_version": 3,
+  "categories": [
+    {
+      "id": "general",
+      "name": {
+        "fr": "Général",
+        "en": "General"
+      }
+    },
+    {
+      "id": "rating",
+      "name": {
+        "fr": "Ratings",
+        "en": "Ratings"
+      }
+    },
+    {
+      "id": "aim",
+      "name": {
+        "fr": "Visée",
+        "en": "Aim"
+      }
+    },
+    {
+      "id": "crosshair",
+      "name": {
+        "fr": "Placement du viseur",
+        "en": "Crosshair placement"
+      }
+    },
+    {
+      "id": "recoil",
+      "name": {
+        "fr": "Recul et spray",
+        "en": "Recoil and spray"
+      }
+    },
+    {
+      "id": "movement",
+      "name": {
+        "fr": "Déplacement",
+        "en": "Movement"
+      }
+    },
+    {
+      "id": "duels",
+      "name": {
+        "fr": "Duels",
+        "en": "Duels"
+      }
+    },
+    {
+      "id": "opening",
+      "name": {
+        "fr": "Ouvertures",
+        "en": "Openings"
+      }
+    },
+    {
+      "id": "trading",
+      "name": {
+        "fr": "Trades",
+        "en": "Trading"
+      }
+    },
+    {
+      "id": "clutch",
+      "name": {
+        "fr": "Clutchs",
+        "en": "Clutches"
+      }
+    },
+    {
+      "id": "kills",
+      "name": {
+        "fr": "Contexte des kills",
+        "en": "Kill context"
+      }
+    },
+    {
+      "id": "weapons",
+      "name": {
+        "fr": "Armes",
+        "en": "Weapons"
+      }
+    },
+    {
+      "id": "positioning",
+      "name": {
+        "fr": "Positionnement",
+        "en": "Positioning"
+      }
+    },
+    {
+      "id": "space",
+      "name": {
+        "fr": "Création d'espace",
+        "en": "Space creation"
+      }
+    },
+    {
+      "id": "utility",
+      "name": {
+        "fr": "Utilitaires",
+        "en": "Utility"
+      }
+    },
+    {
+      "id": "economy",
+      "name": {
+        "fr": "Économie",
+        "en": "Economy"
+      }
+    },
+    {
+      "id": "teamplay",
+      "name": {
+        "fr": "Jeu collectif",
+        "en": "Teamplay"
+      }
+    },
+    {
+      "id": "awareness",
+      "name": {
+        "fr": "Vigilance",
+        "en": "Awareness"
+      }
+    },
+    {
+      "id": "decision",
+      "name": {
+        "fr": "Décisions",
+        "en": "Decisions"
+      }
+    },
+    {
+      "id": "impact",
+      "name": {
+        "fr": "Impact sur la victoire",
+        "en": "Win impact"
+      }
+    },
+    {
+      "id": "objective",
+      "name": {
+        "fr": "Objectif",
+        "en": "Objective"
+      }
+    },
+    {
+      "id": "death_analysis",
+      "name": {
+        "fr": "Analyse des morts",
+        "en": "Death analysis"
+      }
+    },
+    {
+      "id": "adaptability",
+      "name": {
+        "fr": "Adaptabilité",
+        "en": "Adaptability"
+      }
+    },
+    {
+      "id": "progression",
+      "name": {
+        "fr": "Progression",
+        "en": "Progression"
+      }
+    },
+    {
+      "id": "technical",
+      "name": {
+        "fr": "Technique",
+        "en": "Technical"
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "id": "general.rounds",
+      "version": 1,
+      "category": "general",
+      "subcategory": "volume",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Rounds joués",
+        "en": "Rounds played"
+      },
+      "description": {
+        "fr": "Rounds live où le joueur était dans une équipe au passage en live.",
+        "en": "Live rounds the player was on a team for when the round went live."
+      },
+      "formula": "Σ rounds",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "formulas::kast_adr_kd_and_opening"
+      ]
+    },
+    {
+      "id": "general.matches",
+      "version": 1,
+      "category": "general",
+      "subcategory": "volume",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Matchs",
+        "en": "Matches"
+      },
+      "description": {
+        "fr": "Matchs analysés pour ce joueur.",
+        "en": "Analysed matches of this player."
+      },
+      "formula": "Σ 1",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.win_rate",
+      "version": 1,
+      "category": "general",
+      "subcategory": "results",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Taux de victoire",
+        "en": "Win rate"
+      },
+      "description": {
+        "fr": "Matchs gagnés sur les matchs terminés avec un vainqueur (les nuls et les matchs inachevés sont exclus).",
+        "en": "Matches won out of finished matches with a winner (draws and unfinished matches are left out)."
+      },
+      "formula": "matches won / matches decided",
+      "sample_unit": "matches",
+      "min_sample": 10,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.round_win_rate",
+      "version": 1,
+      "category": "general",
+      "subcategory": "results",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Rounds gagnés",
+        "en": "Round win rate"
+      },
+      "description": {
+        "fr": "Rounds gagnés par l'équipe du joueur sur les rounds joués.",
+        "en": "Rounds won by the player's side out of rounds played."
+      },
+      "formula": "rounds won / rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [
+        "buy"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.kills",
+      "version": 1,
+      "category": "general",
+      "subcategory": "frags",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Kills",
+        "en": "Kills"
+      },
+      "description": {
+        "fr": "Éliminations d'adversaires (les team kills ne comptent pas).",
+        "en": "Enemy eliminations (team kills do not count)."
+      },
+      "formula": "Σ kills",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [
+        "weapon"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": [
+        "formulas::team_kills_are_not_kills"
+      ]
+    },
+    {
+      "id": "general.deaths",
+      "version": 1,
+      "category": "general",
+      "subcategory": "frags",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Morts",
+        "en": "Deaths"
+      },
+      "description": {
+        "fr": "Morts, quelle qu'en soit la cause.",
+        "en": "Deaths, whatever the cause."
+      },
+      "formula": "Σ deaths",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.assists",
+      "version": 1,
+      "category": "general",
+      "subcategory": "frags",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Assistances",
+        "en": "Assists"
+      },
+      "description": {
+        "fr": "Assistances attribuées par la simulation.",
+        "en": "Assists credited by the simulation."
+      },
+      "formula": "Σ assists",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.kd",
+      "version": 1,
+      "category": "general",
+      "subcategory": "frags",
+      "class": "derived",
+      "status": "tested",
+      "unit": "ratio",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "K/D",
+        "en": "K/D"
+      },
+      "description": {
+        "fr": "Kills par mort. Sans mort, la valeur est indisponible plutôt qu'infinie.",
+        "en": "Kills per death. Without a death the value is unavailable, not infinite."
+      },
+      "formula": "Σ kills / Σ deaths",
+      "sample_unit": "deaths",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "formulas::kast_adr_kd_and_opening",
+        "formulas::empty_match_has_no_ratios"
+      ]
+    },
+    {
+      "id": "general.kda",
+      "version": 1,
+      "category": "general",
+      "subcategory": "frags",
+      "class": "derived",
+      "status": "tested",
+      "unit": "ratio",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "KDA",
+        "en": "KDA"
+      },
+      "description": {
+        "fr": "Kills et assistances par mort.",
+        "en": "Kills and assists per death."
+      },
+      "formula": "(Σ kills + Σ assists) / Σ deaths",
+      "sample_unit": "deaths",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.kpr",
+      "version": 1,
+      "category": "general",
+      "subcategory": "frags",
+      "class": "derived",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Kills par round",
+        "en": "Kills per round"
+      },
+      "description": {
+        "fr": "Kills par round joué.",
+        "en": "Kills per round played."
+      },
+      "formula": "Σ kills / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.dpr",
+      "version": 1,
+      "category": "general",
+      "subcategory": "frags",
+      "class": "derived",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "lower_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Morts par round",
+        "en": "Deaths per round"
+      },
+      "description": {
+        "fr": "Morts par round joué.",
+        "en": "Deaths per round played."
+      },
+      "formula": "Σ deaths / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.apr",
+      "version": 1,
+      "category": "general",
+      "subcategory": "frags",
+      "class": "derived",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Assistances par round",
+        "en": "Assists per round"
+      },
+      "description": {
+        "fr": "Assistances par round joué.",
+        "en": "Assists per round played."
+      },
+      "formula": "Σ assists / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.damage",
+      "version": 1,
+      "category": "general",
+      "subcategory": "damage",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Dégâts",
+        "en": "Damage"
+      },
+      "description": {
+        "fr": "Points de vie retirés aux adversaires, plafonnés à la vie restante.",
+        "en": "Health removed from enemies, capped at the health they had."
+      },
+      "formula": "Σ damage",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [
+        "weapon"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.adr",
+      "version": 1,
+      "category": "general",
+      "subcategory": "damage",
+      "class": "derived",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "ADR",
+        "en": "ADR"
+      },
+      "description": {
+        "fr": "Dégâts infligés aux adversaires par round joué.",
+        "en": "Damage dealt to enemies per round played."
+      },
+      "formula": "Σ damage / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "formulas::kast_adr_kd_and_opening"
+      ]
+    },
+    {
+      "id": "general.damage_taken_per_round",
+      "version": 1,
+      "category": "general",
+      "subcategory": "damage",
+      "class": "derived",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "lower_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Dégâts subis par round",
+        "en": "Damage taken per round"
+      },
+      "description": {
+        "fr": "Points de vie perdus par round, toutes sources.",
+        "en": "Health lost per round, all sources."
+      },
+      "formula": "Σ damage taken / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.damage_diff_per_round",
+      "version": 1,
+      "category": "general",
+      "subcategory": "damage",
+      "class": "derived",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Différentiel de dégâts",
+        "en": "Damage differential"
+      },
+      "description": {
+        "fr": "Dégâts infligés moins dégâts subis, par round.",
+        "en": "Damage dealt minus damage taken, per round."
+      },
+      "formula": "(Σ damage − Σ damage taken) / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.kast",
+      "version": 1,
+      "category": "general",
+      "subcategory": "consistency",
+      "class": "contextual",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "KAST",
+        "en": "KAST"
+      },
+      "description": {
+        "fr": "Rounds avec un kill, une assistance, une survie ou une mort vengée (comptés une seule fois).",
+        "en": "Rounds with a kill, an assist, a survival or a traded death (counted once)."
+      },
+      "formula": "rounds with K ∨ A ∨ S ∨ T / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "trade_window = 5 s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "formulas::kast_adr_kd_and_opening"
+      ]
+    },
+    {
+      "id": "general.survival",
+      "version": 1,
+      "category": "general",
+      "subcategory": "consistency",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Survie",
+        "en": "Survival"
+      },
+      "description": {
+        "fr": "Rounds terminés en vie.",
+        "en": "Rounds ended alive."
+      },
+      "formula": "rounds survived / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.hs_kill_rate",
+      "version": 1,
+      "category": "general",
+      "subcategory": "frags",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills à la tête",
+        "en": "Headshot kills"
+      },
+      "description": {
+        "fr": "Part des kills dont le coup fatal touche la tête.",
+        "en": "Share of kills whose killing blow hit the head."
+      },
+      "formula": "Σ headshot kills / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 30,
+      "dims": [
+        "weapon"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.multikill_rate",
+      "version": 1,
+      "category": "general",
+      "subcategory": "impact",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Rounds à multi-kills",
+        "en": "Multi-kill rounds"
+      },
+      "description": {
+        "fr": "Rounds avec au moins deux kills, ventilés de 2k à 5k.",
+        "en": "Rounds with two kills or more, broken down from 2k to 5k."
+      },
+      "formula": "rounds with ≥ 2 kills / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [
+        "round_kills"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.mvp_rate",
+      "version": 1,
+      "category": "general",
+      "subcategory": "impact",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "MVP par round",
+        "en": "MVP rate"
+      },
+      "description": {
+        "fr": "Rounds où la simulation a désigné le joueur MVP.",
+        "en": "Rounds where the simulation named the player MVP."
+      },
+      "formula": "Σ MVPs / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.team_kills",
+      "version": 1,
+      "category": "general",
+      "subcategory": "discipline",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Team kills",
+        "en": "Team kills"
+      },
+      "description": {
+        "fr": "Coéquipiers tués.",
+        "en": "Teammates killed."
+      },
+      "formula": "Σ team kills",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "private",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.team_damage_per_round",
+      "version": 1,
+      "category": "general",
+      "subcategory": "discipline",
+      "class": "direct",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "lower_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Dégâts alliés par round",
+        "en": "Team damage per round"
+      },
+      "description": {
+        "fr": "Dégâts infligés aux coéquipiers par round.",
+        "en": "Damage dealt to teammates per round."
+      },
+      "formula": "Σ team damage / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "private",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "general.suicides",
+      "version": 1,
+      "category": "general",
+      "subcategory": "discipline",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Suicides",
+        "en": "Suicides"
+      },
+      "description": {
+        "fr": "Morts sans tueur (chute, propre grenade).",
+        "en": "Deaths without a killer (fall, own grenade)."
+      },
+      "formula": "Σ suicides",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "rating.s_rating",
+      "version": 1,
+      "category": "rating",
+      "subcategory": "global",
+      "class": "derived",
+      "status": "experimental",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "S-Rating 0.1",
+        "en": "S-Rating 0.1"
+      },
+      "description": {
+        "fr": "Performance globale relative à un joueur de référence fixe (1,00). Non calibré : ne sert à classer personne.",
+        "en": "Overall performance relative to a fixed reference player (1.00). Uncalibrated: never used to rank anyone."
+      },
+      "formula": "Σ(rating × rounds) / Σ rounds (see docs/s-rating.md)",
+      "sample_unit": "rounds",
+      "min_sample": 100,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "formulas::rating_reference_player_is_one"
+      ]
+    },
+    {
+      "id": "aim.shots",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "volume",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Tirs",
+        "en": "Shots"
+      },
+      "description": {
+        "fr": "Balles tirées en round live.",
+        "en": "Bullets fired in live rounds."
+      },
+      "formula": "Σ shots",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [
+        "weapon"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "aim.accuracy",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "precision",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Précision",
+        "en": "Accuracy"
+      },
+      "description": {
+        "fr": "Balles qui touchent un adversaire. Une touche sur un coéquipier est un raté. Ventilée par arme, déplacement au tir et rang de balle.",
+        "en": "Bullets that hit an enemy. A teammate hit is a miss. Broken down by weapon, movement at the shot and bullet rank."
+      },
+      "formula": "Σ enemy hits / Σ shots",
+      "sample_unit": "shots",
+      "min_sample": 200,
+      "dims": [
+        "weapon",
+        "movement",
+        "bullet"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "teammate_hit_is_miss"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": [
+        "detail::movement_spray_and_weapons"
+      ]
+    },
+    {
+      "id": "aim.head_hit_rate",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "precision",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Touches à la tête",
+        "en": "Head hit rate"
+      },
+      "description": {
+        "fr": "Part des touches sur un adversaire qui atteignent la tête.",
+        "en": "Share of enemy hits that land on the head."
+      },
+      "formula": "Σ head hits / Σ enemy hits",
+      "sample_unit": "hits",
+      "min_sample": 100,
+      "dims": [
+        "weapon"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "aim.hit_groups",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "precision",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Zones touchées",
+        "en": "Hit groups"
+      },
+      "description": {
+        "fr": "Touches sur un adversaire par zone du corps.",
+        "en": "Enemy hits by body group."
+      },
+      "formula": "Σ enemy hits, by group",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [
+        "hit_group"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "aim.first_bullet_accuracy",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "precision",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Précision de la première balle",
+        "en": "First bullet accuracy"
+      },
+      "description": {
+        "fr": "Premières balles d'un spray (indice de recul < 1) qui touchent un adversaire.",
+        "en": "First bullets of a spray (recoil index under 1) that hit an enemy."
+      },
+      "formula": "first-bullet enemy hits / first bullets",
+      "sample_unit": "first bullets",
+      "min_sample": 100,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "teammate_hit_is_miss"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "aim.damage_per_hit",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "precision",
+      "class": "derived",
+      "status": "tested",
+      "unit": "ratio",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Dégâts par touche",
+        "en": "Damage per hit"
+      },
+      "description": {
+        "fr": "Dégâts d'arme moyens par touche sur un adversaire (zone, distance et armure comprises).",
+        "en": "Mean weapon damage per enemy hit (group, distance and armor included)."
+      },
+      "formula": "Σ weapon damage / Σ enemy hits",
+      "sample_unit": "hits",
+      "min_sample": 100,
+      "dims": [
+        "weapon"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "aim.time_to_shot",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "acquisition",
+      "class": "contextual",
+      "status": "experimental",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "median",
+      "interval": "median",
+      "name": {
+        "fr": "Délai avant le premier tir",
+        "en": "Time to first shot"
+      },
+      "description": {
+        "fr": "Médiane du temps entre l'entrée d'un adversaire dans la ligne de vue (œil à œil) et le premier tir, sur les apparitions suivies d'un tir dans la fenêtre. Ce n'est pas un temps de réaction biologique.",
+        "en": "Median time from an enemy entering line of sight (eye to eye) to the first shot, over sightings followed by a shot within the window. Not a biological reaction time."
+      },
+      "formula": "median(t_first_shot − t_sighting)",
+      "sample_unit": "sightings with a shot",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "sightings_in_front"
+      ],
+      "parameters": [
+        "sighting_gap = 0.5 s",
+        "reaction_window = 1.5 s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "histogram"
+      ],
+      "tests": [
+        "detail::crosshair_placement"
+      ]
+    },
+    {
+      "id": "aim.shot_response_rate",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "acquisition",
+      "class": "contextual",
+      "status": "experimental",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Apparitions suivies d'un tir",
+        "en": "Sightings answered with a shot"
+      },
+      "description": {
+        "fr": "Part des apparitions en face suivies d'un tir dans la fenêtre : la base du délai avant tir, pour ne pas le lire sur les seuls engagements réussis.",
+        "en": "Share of sightings in front followed by a shot within the window: the base of the time to shot, so that it is not read on successful engagements only."
+      },
+      "formula": "sightings with a shot / sightings in front",
+      "sample_unit": "sightings",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "sightings_in_front"
+      ],
+      "parameters": [
+        "reaction_window = 1.5 s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "aim.time_to_damage",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "acquisition",
+      "class": "contextual",
+      "status": "experimental",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "median",
+      "interval": "median",
+      "name": {
+        "fr": "Délai avant les premiers dégâts",
+        "en": "Time to damage"
+      },
+      "description": {
+        "fr": "Médiane du temps entre l'apparition d'un adversaire et les premiers dégâts infligés à cet adversaire, dans la fenêtre.",
+        "en": "Median time from an enemy's sighting to the first damage dealt to that enemy, within the window."
+      },
+      "formula": "median(t_first_damage − t_sighting)",
+      "sample_unit": "sightings with damage",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "sightings_in_front"
+      ],
+      "parameters": [
+        "sighting_gap = 0.5 s",
+        "reaction_window = 1.5 s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "histogram"
+      ],
+      "tests": [
+        "detail::crosshair_placement"
+      ]
+    },
+    {
+      "id": "aim.damage_response_rate",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "acquisition",
+      "class": "contextual",
+      "status": "experimental",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Apparitions converties en dégâts",
+        "en": "Sightings converted to damage"
+      },
+      "description": {
+        "fr": "Part des apparitions en face suivies de dégâts sur cet adversaire dans la fenêtre.",
+        "en": "Share of sightings in front followed by damage to that enemy within the window."
+      },
+      "formula": "sightings with damage / sightings in front",
+      "sample_unit": "sightings",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "sightings_in_front"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "crosshair.sightings",
+      "version": 1,
+      "category": "crosshair",
+      "subcategory": "volume",
+      "class": "derived",
+      "status": "tested",
+      "unit": "count",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Apparitions d'adversaires",
+        "en": "Enemy sightings"
+      },
+      "description": {
+        "fr": "Entrées d'un adversaire dans la ligne de vue après au moins 0,5 s hors de vue (géométrie et smokes de la simulation).",
+        "en": "An enemy entering line of sight after at least 0.5 s out of it (simulation geometry and smokes)."
+      },
+      "formula": "Σ sightings",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "sighting_gap = 0.5 s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "crosshair.error",
+      "version": 1,
+      "category": "crosshair",
+      "subcategory": "preaim",
+      "class": "derived",
+      "status": "tested",
+      "unit": "degrees",
+      "direction": "lower_is_better",
+      "aggregation": "median",
+      "interval": "median",
+      "name": {
+        "fr": "Erreur de placement",
+        "en": "Crosshair error"
+      },
+      "description": {
+        "fr": "Médiane de l'angle entre la visée et l'œil de l'adversaire à son apparition, atan2(|u×v|, u·v).",
+        "en": "Median angle between the view and the enemy's eye when they appear, atan2(|u×v|, u·v)."
+      },
+      "formula": "median(angle(view, eye_enemy − eye_self))",
+      "sample_unit": "sightings",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "sightings_in_front"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "histogram"
+      ],
+      "tests": [
+        "inference::angle_is_exact_for_small_angles"
+      ]
+    },
+    {
+      "id": "crosshair.preaim_rate",
+      "version": 1,
+      "category": "crosshair",
+      "subcategory": "preaim",
+      "class": "contextual",
+      "status": "experimental",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Pré-visée",
+        "en": "Pre-aim rate"
+      },
+      "description": {
+        "fr": "Apparitions où la visée était déjà à 5° ou moins de l'œil de l'adversaire. Ne tient pas compte de l'angle que le joueur couvrait volontairement.",
+        "en": "Sightings where the view was already within 5° of the enemy's eye. Does not account for an angle the player chose to cover instead."
+      },
+      "formula": "sightings with error ≤ 5° / sightings in front",
+      "sample_unit": "sightings",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "sightings_in_front"
+      ],
+      "parameters": [
+        "preaim = 5°"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::crosshair_placement"
+      ]
+    },
+    {
+      "id": "crosshair.pitch_error",
+      "version": 1,
+      "category": "crosshair",
+      "subcategory": "height",
+      "class": "derived",
+      "status": "tested",
+      "unit": "degrees",
+      "direction": "neutral",
+      "aggregation": "median",
+      "interval": "median",
+      "name": {
+        "fr": "Erreur verticale",
+        "en": "Vertical error"
+      },
+      "description": {
+        "fr": "Médiane de l'écart vertical signé : positif au-dessus de l'œil, négatif en dessous.",
+        "en": "Median signed vertical offset: positive above the eye, negative below."
+      },
+      "formula": "median(pitch_view − pitch_target)",
+      "sample_unit": "sightings",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "sightings_in_front"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "histogram"
+      ],
+      "tests": []
+    },
+    {
+      "id": "crosshair.yaw_error",
+      "version": 1,
+      "category": "crosshair",
+      "subcategory": "height",
+      "class": "derived",
+      "status": "tested",
+      "unit": "degrees",
+      "direction": "lower_is_better",
+      "aggregation": "median",
+      "interval": "median",
+      "name": {
+        "fr": "Erreur horizontale",
+        "en": "Horizontal error"
+      },
+      "description": {
+        "fr": "Médiane de l'écart horizontal absolu (angle replié sur ±180°).",
+        "en": "Median absolute horizontal offset (angle wrapped to ±180°)."
+      },
+      "formula": "median(|wrap(yaw_target − yaw_view)|)",
+      "sample_unit": "sightings",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "sightings_in_front"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "histogram"
+      ],
+      "tests": []
+    },
+    {
+      "id": "crosshair.too_high_rate",
+      "version": 1,
+      "category": "crosshair",
+      "subcategory": "height",
+      "class": "contextual",
+      "status": "experimental",
+      "unit": "proportion",
+      "direction": "lower_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Viseur trop haut",
+        "en": "Crosshair too high"
+      },
+      "description": {
+        "fr": "Apparitions avec la visée plus de 2° au-dessus de l'œil.",
+        "en": "Sightings with the view more than 2° above the eye."
+      },
+      "formula": "sightings with pitch error > 2° / sightings in front",
+      "sample_unit": "sightings",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "height_tolerance = 2°"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "crosshair.too_low_rate",
+      "version": 1,
+      "category": "crosshair",
+      "subcategory": "height",
+      "class": "contextual",
+      "status": "experimental",
+      "unit": "proportion",
+      "direction": "lower_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Viseur trop bas",
+        "en": "Crosshair too low"
+      },
+      "description": {
+        "fr": "Apparitions avec la visée plus de 2° sous l'œil.",
+        "en": "Sightings with the view more than 2° below the eye."
+      },
+      "formula": "sightings with pitch error < −2° / sightings in front",
+      "sample_unit": "sightings",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "height_tolerance = 2°"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "duels.win_rate",
+      "version": 1,
+      "category": "duels",
+      "subcategory": "outcome",
+      "class": "contextual",
+      "status": "experimental",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Duels gagnés",
+        "en": "Duel win rate"
+      },
+      "description": {
+        "fr": "Apparitions en face décidées dans les 3 s : le joueur tue l'adversaire avant d'être tué par lui. Approximation du duel en attendant le moteur de duels.",
+        "en": "Sightings in front decided within 3 s: the player kills the enemy before being killed by them. Approximates a duel until the duel engine exists."
+      },
+      "formula": "won / (won + lost)",
+      "sample_unit": "decided duels",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "duel_window = 3 s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "duels.seen_first_conversion",
+      "version": 1,
+      "category": "duels",
+      "subcategory": "outcome",
+      "class": "contextual",
+      "status": "experimental",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Avantage de vue converti",
+        "en": "Seen-first conversion"
+      },
+      "description": {
+        "fr": "Duels gagnés quand le joueur a vu l'adversaire en premier.",
+        "en": "Duels won when the player saw the enemy first."
+      },
+      "formula": "seen-first won / seen-first decided",
+      "sample_unit": "decided duels",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "opening.attempt_rate",
+      "version": 1,
+      "category": "opening",
+      "subcategory": "entry",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Ouvertures tentées",
+        "en": "Opening attempts"
+      },
+      "description": {
+        "fr": "Rounds où le joueur est impliqué dans le premier kill du round (tueur ou victime).",
+        "en": "Rounds where the player is in the round's first kill (killer or victim)."
+      },
+      "formula": "(opening kills + opening deaths) / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "formulas::kast_adr_kd_and_opening"
+      ]
+    },
+    {
+      "id": "opening.success_rate",
+      "version": 1,
+      "category": "opening",
+      "subcategory": "entry",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Ouvertures gagnées",
+        "en": "Opening success"
+      },
+      "description": {
+        "fr": "Premiers duels du round gagnés.",
+        "en": "First duels of the round won."
+      },
+      "formula": "opening kills / (opening kills + opening deaths)",
+      "sample_unit": "openings",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "formulas::kast_adr_kd_and_opening"
+      ]
+    },
+    {
+      "id": "opening.kills",
+      "version": 1,
+      "category": "opening",
+      "subcategory": "entry",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Kills d'ouverture",
+        "en": "Opening kills"
+      },
+      "description": {
+        "fr": "Premiers kills du round.",
+        "en": "First kills of the round."
+      },
+      "formula": "Σ opening kills",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "opening.deaths",
+      "version": 1,
+      "category": "opening",
+      "subcategory": "entry",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Morts d'ouverture",
+        "en": "Opening deaths"
+      },
+      "description": {
+        "fr": "Premières morts du round (hors team kill).",
+        "en": "First deaths of the round (team kills excluded)."
+      },
+      "formula": "Σ opening deaths",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "trading.trade_kills_per_round",
+      "version": 1,
+      "category": "trading",
+      "subcategory": "trades",
+      "class": "contextual",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Trades par round",
+        "en": "Trade kills per round"
+      },
+      "description": {
+        "fr": "Kills qui vengent un coéquipier : la victime avait tué ce coéquipier dans les 5 s. Fenêtre fixe, en attendant la fenêtre dynamique (trajet, visibilité).",
+        "en": "Kills avenging a teammate: the victim had killed that teammate within 5 s. Fixed window until the dynamic one (path, visibility)."
+      },
+      "formula": "Σ trade kills / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "trade_window = 5 s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "formulas::trade_within_window_only"
+      ]
+    },
+    {
+      "id": "trading.traded_death_rate",
+      "version": 1,
+      "category": "trading",
+      "subcategory": "trades",
+      "class": "contextual",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Morts vengées",
+        "en": "Traded deaths"
+      },
+      "description": {
+        "fr": "Morts vengées par un coéquipier dans les 5 s.",
+        "en": "Deaths avenged by a teammate within 5 s."
+      },
+      "formula": "Σ traded deaths / Σ deaths",
+      "sample_unit": "deaths",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "trade_window = 5 s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "formulas::trade_within_window_only"
+      ]
+    },
+    {
+      "id": "clutch.attempts",
+      "version": 1,
+      "category": "clutch",
+      "subcategory": "clutch",
+      "class": "direct",
+      "status": "tested",
+      "unit": "count",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Clutchs joués",
+        "en": "Clutch attempts"
+      },
+      "description": {
+        "fr": "Rounds où le joueur s'est retrouvé seul en vie face à au moins un adversaire ; un épisode compte une fois, à son nombre d'adversaires initial.",
+        "en": "Rounds where the player was the last alive against at least one enemy; an episode counts once, at its initial number of opponents."
+      },
+      "formula": "Σ clutch episodes",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [
+        "clutch_size"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": [
+        "formulas::clutch_detection"
+      ]
+    },
+    {
+      "id": "clutch.win_rate",
+      "version": 1,
+      "category": "clutch",
+      "subcategory": "clutch",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Clutchs gagnés",
+        "en": "Clutch win rate"
+      },
+      "description": {
+        "fr": "Clutchs dont l'équipe du joueur gagne le round. Non ajusté à la difficulté (1v1 et 1v4 mélangés) : voir la ventilation.",
+        "en": "Clutches whose round the player's side wins. Not adjusted for difficulty (1v1 and 1v4 pooled): see the breakdown."
+      },
+      "formula": "Σ clutches won / Σ clutch episodes",
+      "sample_unit": "clutches",
+      "min_sample": 20,
+      "dims": [
+        "clutch_size"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": [
+        "formulas::clutch_detection"
+      ]
+    },
+    {
+      "id": "recoil.spray_accuracy",
+      "version": 1,
+      "category": "recoil",
+      "subcategory": "spray",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Précision en spray",
+        "en": "Spray accuracy"
+      },
+      "description": {
+        "fr": "Précision des balles de rang 2 et plus d'un spray, ventilée par rang.",
+        "en": "Accuracy of bullets of rank 2 and beyond in a spray, broken down by rank."
+      },
+      "formula": "enemy hits of rank ≥ 2 / shots of rank ≥ 2",
+      "sample_unit": "shots",
+      "min_sample": 200,
+      "dims": [
+        "bullet"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "teammate_hit_is_miss"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": [
+        "detail::movement_spray_and_weapons"
+      ]
+    },
+    {
+      "id": "recoil.spray_share",
+      "version": 1,
+      "category": "recoil",
+      "subcategory": "spray",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Part des tirs en spray",
+        "en": "Spray share"
+      },
+      "description": {
+        "fr": "Part des balles tirées au-delà de la première d'un spray.",
+        "en": "Share of bullets fired beyond the first of a spray."
+      },
+      "formula": "shots of rank ≥ 2 / Σ shots",
+      "sample_unit": "shots",
+      "min_sample": 200,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "movement.counter_strafe_rate",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "shooting",
+      "class": "contextual",
+      "status": "experimental",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Contre-strafe",
+        "en": "Counter-strafe rate"
+      },
+      "description": {
+        "fr": "Parmi les tirs après un arrêt (au-dessus de la vitesse précise dans les 0,3 s), part où une touche opposée à la vitesse a été tenue pendant l'arrêt.",
+        "en": "Among shots after a stop (above the accurate speed within 0.3 s), share where a key opposed to the velocity was held during the stop."
+      },
+      "formula": "counter-strafed shots / (counter-strafed + stopped shots)",
+      "sample_unit": "shots after a stop",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "stop_window = 0.3 s",
+        "accurate_speed = accurate_fraction × max_speed (weapon)"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::movement_spray_and_weapons"
+      ]
+    },
+    {
+      "id": "movement.moving_shot_rate",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "shooting",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "lower_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Tirs en mouvement",
+        "en": "Moving shots"
+      },
+      "description": {
+        "fr": "Balles tirées au-dessus de la vitesse précise de l'arme ou en l'air.",
+        "en": "Bullets fired above the weapon's accurate speed or in the air."
+      },
+      "formula": "(moving + air shots) / Σ shots",
+      "sample_unit": "shots",
+      "min_sample": 200,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::movement_spray_and_weapons"
+      ]
+    },
+    {
+      "id": "movement.accurate_speed_rate",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "shooting",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Tirs à vitesse précise",
+        "en": "Shots at accurate speed"
+      },
+      "description": {
+        "fr": "Balles tirées à la vitesse précise de l'arme ou en dessous (seuil réel de la simulation).",
+        "en": "Bullets fired at or under the weapon's accurate speed (the simulation's own threshold)."
+      },
+      "formula": "shots at accurate speed / Σ shots",
+      "sample_unit": "shots",
+      "min_sample": 200,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "movement.speed_at_shot",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "shooting",
+      "class": "direct",
+      "status": "tested",
+      "unit": "speed",
+      "direction": "lower_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Vitesse au tir",
+        "en": "Speed at shot"
+      },
+      "description": {
+        "fr": "Vitesse horizontale moyenne au moment du tir.",
+        "en": "Mean horizontal speed when firing."
+      },
+      "formula": "Σ speed at shot / Σ shots",
+      "sample_unit": "shots",
+      "min_sample": 200,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "movement.stop_to_shot",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "shooting",
+      "class": "derived",
+      "status": "tested",
+      "unit": "milliseconds",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Délai arrêt → tir",
+        "en": "Stop to shot"
+      },
+      "description": {
+        "fr": "Temps moyen entre le dernier tick au-dessus de la vitesse précise et le tir, sur les tirs après un arrêt. Négatif impossible : un tir trop tôt est classé « en mouvement ».",
+        "en": "Mean time from the last tick above the accurate speed to the shot, over shots after a stop. Cannot be negative: a shot too early is classed « moving »."
+      },
+      "formula": "Σ stop time / shots after a stop",
+      "sample_unit": "shots after a stop",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "stop_window = 0.3 s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "movement.distance_per_round",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "volume",
+      "class": "direct",
+      "status": "tested",
+      "unit": "distance",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Distance par round",
+        "en": "Distance per round"
+      },
+      "description": {
+        "fr": "Distance parcourue sur le plan en round live.",
+        "en": "Distance travelled on the plan in live rounds."
+      },
+      "formula": "Σ distance / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "movement.still_share",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "time",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Temps immobile",
+        "en": "Time still"
+      },
+      "description": {
+        "fr": "Part du temps vivant en round live passée dans cet état, mesurée à chaque tick.",
+        "en": "Share of live time alive spent in this state, measured on every tick."
+      },
+      "formula": "seconds in state / seconds alive",
+      "sample_unit": "seconds alive",
+      "min_sample": 60,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "still_speed = 10 u/s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "golden::components_match_player_stats"
+      ]
+    },
+    {
+      "id": "movement.walk_share",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "time",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Temps en marche",
+        "en": "Time walking"
+      },
+      "description": {
+        "fr": "Part du temps vivant en round live passée dans cet état, mesurée à chaque tick.",
+        "en": "Share of live time alive spent in this state, measured on every tick."
+      },
+      "formula": "seconds in state / seconds alive",
+      "sample_unit": "seconds alive",
+      "min_sample": 60,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "still_speed = 10 u/s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "golden::components_match_player_stats"
+      ]
+    },
+    {
+      "id": "movement.run_share",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "time",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Temps en course",
+        "en": "Time running"
+      },
+      "description": {
+        "fr": "Part du temps vivant en round live passée dans cet état, mesurée à chaque tick.",
+        "en": "Share of live time alive spent in this state, measured on every tick."
+      },
+      "formula": "seconds in state / seconds alive",
+      "sample_unit": "seconds alive",
+      "min_sample": 60,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "still_speed = 10 u/s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "golden::components_match_player_stats"
+      ]
+    },
+    {
+      "id": "movement.crouch_share",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "time",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Temps accroupi",
+        "en": "Time crouched"
+      },
+      "description": {
+        "fr": "Part du temps vivant en round live passée dans cet état, mesurée à chaque tick.",
+        "en": "Share of live time alive spent in this state, measured on every tick."
+      },
+      "formula": "seconds in state / seconds alive",
+      "sample_unit": "seconds alive",
+      "min_sample": 60,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "still_speed = 10 u/s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "golden::components_match_player_stats"
+      ]
+    },
+    {
+      "id": "movement.air_share",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "time",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Temps en l'air",
+        "en": "Time airborne"
+      },
+      "description": {
+        "fr": "Part du temps vivant en round live passée dans cet état, mesurée à chaque tick.",
+        "en": "Share of live time alive spent in this state, measured on every tick."
+      },
+      "formula": "seconds in state / seconds alive",
+      "sample_unit": "seconds alive",
+      "min_sample": 60,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "still_speed = 10 u/s"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "golden::components_match_player_stats"
+      ]
+    },
+    {
+      "id": "movement.blind_share",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "time",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Temps aveuglé",
+        "en": "Time blinded"
+      },
+      "description": {
+        "fr": "Part du temps vivant en round live passée dans cet état, mesurée à chaque tick.",
+        "en": "Share of live time alive spent in this state, measured on every tick."
+      },
+      "formula": "seconds in state / seconds alive",
+      "sample_unit": "seconds alive",
+      "min_sample": 60,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "blind_alpha = 0.5"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "golden::components_match_player_stats"
+      ]
+    },
+    {
+      "id": "movement.white_share",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "time",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Temps écran blanc",
+        "en": "Time fully white"
+      },
+      "description": {
+        "fr": "Part du temps vivant en round live passée dans cet état, mesurée à chaque tick.",
+        "en": "Share of live time alive spent in this state, measured on every tick."
+      },
+      "formula": "seconds in state / seconds alive",
+      "sample_unit": "seconds alive",
+      "min_sample": 60,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "white_alpha = 0.95"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "golden::components_match_player_stats"
+      ]
+    },
+    {
+      "id": "kills.through_smoke_share",
+      "version": 1,
+      "category": "kills",
+      "subcategory": "context",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills à travers une smoke",
+        "en": "Kills through smoke"
+      },
+      "description": {
+        "fr": "Kills dont la ligne œil-victime traverse une smoke active.",
+        "en": "Kills whose eye-to-victim line crosses an active smoke."
+      },
+      "formula": "kills through smoke / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "kills.while_blind_share",
+      "version": 1,
+      "category": "kills",
+      "subcategory": "context",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills en étant aveuglé",
+        "en": "Kills while blind"
+      },
+      "description": {
+        "fr": "Kills avec l'opacité de flash du tueur au-dessus de 0,5.",
+        "en": "Kills with the killer's flash opacity above 0.5."
+      },
+      "formula": "kills while blind / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [
+        "blind_alpha = 0.5"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "kills.blind_victim_share",
+      "version": 1,
+      "category": "kills",
+      "subcategory": "context",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills sur victime aveuglée",
+        "en": "Kills on blind enemies"
+      },
+      "description": {
+        "fr": "Kills sur une victime aveuglée (opacité > 0,5).",
+        "en": "Kills on a blinded victim (opacity > 0.5)."
+      },
+      "formula": "kills on blind victims / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [
+        "blind_alpha = 0.5"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "kills.airborne_share",
+      "version": 1,
+      "category": "kills",
+      "subcategory": "context",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills en l'air",
+        "en": "Airborne kills"
+      },
+      "description": {
+        "fr": "Kills avec le tueur en l'air.",
+        "en": "Kills with the killer in the air."
+      },
+      "formula": "airborne kills / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "kills.crouched_share",
+      "version": 1,
+      "category": "kills",
+      "subcategory": "context",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills accroupi",
+        "en": "Crouched kills"
+      },
+      "description": {
+        "fr": "Kills avec le tueur accroupi.",
+        "en": "Kills with the killer crouched."
+      },
+      "formula": "crouched kills / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "kills.moving_share",
+      "version": 1,
+      "category": "kills",
+      "subcategory": "context",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills en mouvement",
+        "en": "Moving kills"
+      },
+      "description": {
+        "fr": "Kills dont la balle fatale est tirée au-dessus de la vitesse précise ou en l'air.",
+        "en": "Kills whose killing bullet was fired above the accurate speed or in the air."
+      },
+      "formula": "moving kills / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "kills.wallbang_share",
+      "version": 1,
+      "category": "kills",
+      "subcategory": "context",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills à travers un mur",
+        "en": "Wallbang kills"
+      },
+      "description": {
+        "fr": "Kills dont la balle a traversé une surface.",
+        "en": "Kills whose bullet penetrated a surface."
+      },
+      "formula": "wallbang kills / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "kills.close_share",
+      "version": 1,
+      "category": "kills",
+      "subcategory": "distance",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills à courte distance",
+        "en": "Close-range kills"
+      },
+      "description": {
+        "fr": "Kills à moins de 500 u.",
+        "en": "Kills under 500 u."
+      },
+      "formula": "kills < 500 u / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [
+        "close < 500 u"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "kills.mid_share",
+      "version": 1,
+      "category": "kills",
+      "subcategory": "distance",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills à moyenne distance",
+        "en": "Mid-range kills"
+      },
+      "description": {
+        "fr": "Kills de 500 à 1 500 u.",
+        "en": "Kills from 500 to 1,500 u."
+      },
+      "formula": "kills in [500, 1500) u / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [
+        "close < 500 u",
+        "long ≥ 1500 u"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "kills.long_share",
+      "version": 1,
+      "category": "kills",
+      "subcategory": "distance",
+      "class": "derived",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Kills à longue distance",
+        "en": "Long-range kills"
+      },
+      "description": {
+        "fr": "Kills à 1 500 u ou plus.",
+        "en": "Kills at 1,500 u or more."
+      },
+      "formula": "kills ≥ 1500 u / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [
+        "long ≥ 1500 u"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "weapons.kill_share",
+      "version": 1,
+      "category": "weapons",
+      "subcategory": "usage",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Répartition des kills par arme",
+        "en": "Kills by weapon"
+      },
+      "description": {
+        "fr": "Part des kills faite avec chaque arme.",
+        "en": "Share of kills made with each weapon."
+      },
+      "formula": "kills with weapon / Σ kills",
+      "sample_unit": "kills",
+      "min_sample": 20,
+      "dims": [
+        "weapon"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "weapons.shot_share",
+      "version": 1,
+      "category": "weapons",
+      "subcategory": "usage",
+      "class": "direct",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Répartition des tirs par arme",
+        "en": "Shots by weapon"
+      },
+      "description": {
+        "fr": "Part des balles tirées avec chaque arme.",
+        "en": "Share of bullets fired with each weapon."
+      },
+      "formula": "shots with weapon / Σ shots",
+      "sample_unit": "shots",
+      "min_sample": 200,
+      "dims": [
+        "weapon"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "utility.thrown_per_round",
+      "version": 1,
+      "category": "utility",
+      "subcategory": "usage",
+      "class": "direct",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Grenades lancées par round",
+        "en": "Grenades thrown per round"
+      },
+      "description": {
+        "fr": "Grenades lancées par round, ventilées par type.",
+        "en": "Grenades thrown per round, broken down by kind."
+      },
+      "formula": "Σ grenades thrown / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [
+        "grenade"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "utility.damage_per_round",
+      "version": 1,
+      "category": "utility",
+      "subcategory": "damage",
+      "class": "direct",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Dégâts d'utilitaires par round",
+        "en": "Utility damage per round"
+      },
+      "description": {
+        "fr": "Dégâts sans zone du corps (grenades, feu) infligés aux adversaires, par round.",
+        "en": "Damage without a hit group (grenades, fire) dealt to enemies, per round."
+      },
+      "formula": "Σ utility damage / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data",
+        "no_team_credit"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "utility.enemies_flashed_per_round",
+      "version": 1,
+      "category": "utility",
+      "subcategory": "flash",
+      "class": "direct",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Adversaires aveuglés par round",
+        "en": "Enemies flashed per round"
+      },
+      "description": {
+        "fr": "Adversaires aveuglés par les flashs du joueur, par round.",
+        "en": "Enemies blinded by the player's flashes, per round."
+      },
+      "formula": "Σ enemies flashed / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "utility.blind_time_per_flash",
+      "version": 1,
+      "category": "utility",
+      "subcategory": "flash",
+      "class": "derived",
+      "status": "tested",
+      "unit": "seconds",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Aveuglement par flash",
+        "en": "Blind time per flash"
+      },
+      "description": {
+        "fr": "Secondes d'aveuglement infligées aux adversaires par flash lancée (durée simulée de l'effet).",
+        "en": "Seconds of blindness dealt to enemies per flash thrown (simulated effect duration)."
+      },
+      "formula": "Σ enemy blind seconds / flashes thrown",
+      "sample_unit": "flashes",
+      "min_sample": 20,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "utility.flash_assists",
+      "version": 1,
+      "category": "utility",
+      "subcategory": "flash",
+      "class": "contextual",
+      "status": "tested",
+      "unit": "count",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Assistances flash",
+        "en": "Flash assists"
+      },
+      "description": {
+        "fr": "Kills d'un coéquipier sur un adversaire aveuglé par une flash du joueur.",
+        "en": "Teammate kills on an enemy blinded by the player's flash."
+      },
+      "formula": "Σ flash assists",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "blind_alpha = 0.5 (victim's flash opacity at the kill)"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": [
+        "detail::kill_context_entry_and_flash_assist"
+      ]
+    },
+    {
+      "id": "utility.teammates_flashed_per_round",
+      "version": 1,
+      "category": "utility",
+      "subcategory": "flash",
+      "class": "direct",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "lower_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Coéquipiers aveuglés par round",
+        "en": "Teammates flashed per round"
+      },
+      "description": {
+        "fr": "Coéquipiers aveuglés par les flashs du joueur, par round.",
+        "en": "Teammates blinded by the player's flashes, per round."
+      },
+      "formula": "Σ teammates flashed / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "utility.unused_value_per_death",
+      "version": 1,
+      "category": "utility",
+      "subcategory": "waste",
+      "class": "derived",
+      "status": "tested",
+      "unit": "credits",
+      "direction": "lower_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Utilitaires perdus à la mort",
+        "en": "Unused utility at death"
+      },
+      "description": {
+        "fr": "Valeur des grenades encore portées à la mort, par mort (seules les grenades achetées dans le round sont connues).",
+        "en": "Value of grenades still carried at death, per death (only grenades bought in that round are known)."
+      },
+      "formula": "Σ grenade value at death / Σ deaths",
+      "sample_unit": "deaths",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "economy.spent_per_round",
+      "version": 1,
+      "category": "economy",
+      "subcategory": "spending",
+      "class": "direct",
+      "status": "tested",
+      "unit": "credits",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Dépenses par round",
+        "en": "Spent per round"
+      },
+      "description": {
+        "fr": "Argent dépensé pendant le freeze time, par round.",
+        "en": "Money spent during freeze time, per round."
+      },
+      "formula": "Σ spent / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "economy.equipment_per_round",
+      "version": 1,
+      "category": "economy",
+      "subcategory": "spending",
+      "class": "direct",
+      "status": "tested",
+      "unit": "credits",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Équipement engagé par round",
+        "en": "Equipment per round"
+      },
+      "description": {
+        "fr": "Valeur de l'équipement porté au passage en live, au prix catalogue.",
+        "en": "Value of the equipment carried when the round goes live, at catalog prices."
+      },
+      "formula": "Σ equipment value / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "economy.damage_per_1000",
+      "version": 1,
+      "category": "economy",
+      "subcategory": "efficiency",
+      "class": "derived",
+      "status": "tested",
+      "unit": "ratio",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Dégâts pour 1 000 crédits",
+        "en": "Damage per 1,000 credits"
+      },
+      "description": {
+        "fr": "Dégâts infligés pour 1 000 crédits d'équipement engagé.",
+        "en": "Damage dealt per 1,000 credits of equipment engaged."
+      },
+      "formula": "Σ damage / (Σ equipment value / 1000)",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "economy.value_ratio",
+      "version": 1,
+      "category": "economy",
+      "subcategory": "efficiency",
+      "class": "derived",
+      "status": "tested",
+      "unit": "ratio",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Valeur tuée / perdue",
+        "en": "Value killed / lost"
+      },
+      "description": {
+        "fr": "Valeur d'équipement des adversaires tués rapportée à la valeur perdue à ses propres morts.",
+        "en": "Equipment value of enemies killed over the value lost at one's own deaths."
+      },
+      "formula": "Σ value killed / Σ value lost",
+      "sample_unit": "deaths",
+      "min_sample": 30,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution"
+      ],
+      "tests": []
+    },
+    {
+      "id": "economy.buy_share",
+      "version": 1,
+      "category": "economy",
+      "subcategory": "buys",
+      "class": "contextual",
+      "status": "tested",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "ratio",
+      "interval": "proportion",
+      "name": {
+        "fr": "Types d'achat",
+        "en": "Buy types"
+      },
+      "description": {
+        "fr": "Rounds par type d'achat (éco, force, complet) selon la valeur portée au passage en live.",
+        "en": "Rounds by buy type (eco, force, full) from the value carried when the round goes live."
+      },
+      "formula": "rounds of buy type / Σ rounds",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [
+        "buy"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [
+        "eco < helmet + armor",
+        "full ≥ rifle + helmet + armor"
+      ],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "economy.kpr_by_buy",
+      "version": 1,
+      "category": "economy",
+      "subcategory": "buys",
+      "class": "derived",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "Kills par round selon l'achat",
+        "en": "Kills per round by buy"
+      },
+      "description": {
+        "fr": "Kills par round selon le type d'achat du joueur.",
+        "en": "Kills per round by the player's buy type."
+      },
+      "formula": "Σ kills in buy type / rounds of buy type",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [
+        "buy"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "economy.adr_by_buy",
+      "version": 1,
+      "category": "economy",
+      "subcategory": "buys",
+      "class": "derived",
+      "status": "tested",
+      "unit": "per_round",
+      "direction": "higher_is_better",
+      "aggregation": "ratio",
+      "interval": "rate",
+      "name": {
+        "fr": "ADR par type d'achat",
+        "en": "ADR by buy"
+      },
+      "description": {
+        "fr": "Dégâts par round selon le type d'achat du joueur.",
+        "en": "Damage per round by the player's buy type."
+      },
+      "formula": "Σ damage in buy type / rounds of buy type",
+      "sample_unit": "rounds",
+      "min_sample": 50,
+      "dims": [
+        "buy"
+      ],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [],
+      "privacy": "performance",
+      "views": [
+        "stat",
+        "trend",
+        "compare",
+        "by_match_field",
+        "per_match_distribution",
+        "breakdown"
+      ],
+      "tests": []
+    },
+    {
+      "id": "aim.time_to_kill",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "acquisition",
+      "class": "derived",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Temps pour tuer",
+        "en": "Time to kill"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.acquisition_time",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "acquisition",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Temps d'acquisition",
+        "en": "Target acquisition time"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory",
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.target_switch_time",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "acquisition",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Changement de cible",
+        "en": "Target switching time"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory",
+        "duel_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.min_hitbox_error",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "precision",
+      "class": "derived",
+      "status": "planned",
+      "unit": "degrees",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Erreur vers la hitbox visible",
+        "en": "Error to nearest visible hitbox"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.angular_size",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "precision",
+      "class": "derived",
+      "status": "planned",
+      "unit": "degrees",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Taille angulaire de la cible",
+        "en": "Target angular size"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.flick_speed",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "flick",
+      "class": "derived",
+      "status": "planned",
+      "unit": "degrees",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Vitesse de flick",
+        "en": "Flick speed"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.flick_accuracy",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "flick",
+      "class": "derived",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Précision des flicks",
+        "en": "Flick accuracy"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.overshoot",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "flick",
+      "class": "derived",
+      "status": "planned",
+      "unit": "degrees",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Dépassement",
+        "en": "Overshoot"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.undershoot",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "flick",
+      "class": "derived",
+      "status": "planned",
+      "unit": "degrees",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Sous-visée",
+        "en": "Undershoot"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.correction_count",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "flick",
+      "class": "derived",
+      "status": "planned",
+      "unit": "count",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Corrections",
+        "en": "Correction count"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.path_efficiency",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "flick",
+      "class": "derived",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Efficacité de trajectoire de visée",
+        "en": "Aim path efficiency"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.tracking_rms_error",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "tracking",
+      "class": "derived",
+      "status": "planned",
+      "unit": "degrees",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Erreur RMS de tracking",
+        "en": "Tracking RMS error"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory",
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.tracking_lag",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "tracking",
+      "class": "derived",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Retard de tracking",
+        "en": "Tracking lag"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "aim.time_on_target",
+      "version": 1,
+      "category": "aim",
+      "subcategory": "tracking",
+      "class": "derived",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Temps sur la cible",
+        "en": "Time on target"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory",
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "crosshair.angle_readiness",
+      "version": 1,
+      "category": "crosshair",
+      "subcategory": "preaim",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Préparation des angles",
+        "en": "Angle readiness"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "information_state"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "crosshair.relevant_angle_coverage",
+      "version": 1,
+      "category": "crosshair",
+      "subcategory": "preaim",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Couverture des angles pertinents",
+        "en": "Relevant angle coverage"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "information_state"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "crosshair.unnecessary_movement",
+      "version": 1,
+      "category": "crosshair",
+      "subcategory": "preaim",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "degrees",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Mouvements de visée inutiles",
+        "en": "Unnecessary aim movement"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory",
+        "information_state"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "recoil.residual_error",
+      "version": 1,
+      "category": "recoil",
+      "subcategory": "compensation",
+      "class": "derived",
+      "status": "planned",
+      "unit": "degrees",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Erreur résiduelle de recul",
+        "en": "Recoil residual error"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "recoil_decomposition"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "recoil.vertical_control",
+      "version": 1,
+      "category": "recoil",
+      "subcategory": "compensation",
+      "class": "derived",
+      "status": "planned",
+      "unit": "degrees",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Contrôle vertical",
+        "en": "Vertical control"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "recoil_decomposition"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "recoil.horizontal_control",
+      "version": 1,
+      "category": "recoil",
+      "subcategory": "compensation",
+      "class": "derived",
+      "status": "planned",
+      "unit": "degrees",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Contrôle horizontal",
+        "en": "Horizontal control"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "recoil_decomposition"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "recoil.overcompensation_rate",
+      "version": 1,
+      "category": "recoil",
+      "subcategory": "compensation",
+      "class": "derived",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Surcompensation",
+        "en": "Overcompensation rate"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "recoil_decomposition"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "recoil.spray_transfer_time",
+      "version": 1,
+      "category": "recoil",
+      "subcategory": "spray",
+      "class": "derived",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Transfert de spray",
+        "en": "Spray transfer time"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "recoil_decomposition",
+        "duel_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "recoil.unnecessary_bullets",
+      "version": 1,
+      "category": "recoil",
+      "subcategory": "discipline",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "per_round",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Balles inutiles",
+        "en": "Unnecessary bullets"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "duel_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "movement.counter_strafe_timing",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "shooting",
+      "class": "derived",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Timing du contre-strafe",
+        "en": "Counter-strafe timing error"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "aim_trajectory"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "movement.peek_exposure",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "peek",
+      "class": "derived",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Exposition au peek",
+        "en": "Peek exposure time"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "movement.path_efficiency",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "routes",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Efficacité des trajets",
+        "en": "Path efficiency"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "movement.predictability",
+      "version": 1,
+      "category": "movement",
+      "subcategory": "routes",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Prévisibilité des déplacements",
+        "en": "Movement predictability"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "human_data"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "duels.expected_wins",
+      "version": 1,
+      "category": "duels",
+      "subcategory": "model",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "count",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Duels attendus (xD)",
+        "en": "Expected duel wins (xD)"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "duel_engine",
+        "duel_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "duels.wins_above_expected",
+      "version": 1,
+      "category": "duels",
+      "subcategory": "model",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "count",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Duels au-dessus de l'attendu",
+        "en": "Duel wins above expected"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "duel_engine",
+        "duel_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "duels.favorable_conversion",
+      "version": 1,
+      "category": "duels",
+      "subcategory": "model",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Conversion des duels favorables",
+        "en": "Favorable duel conversion"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "duel_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "duels.unfavorable_conversion",
+      "version": 1,
+      "category": "duels",
+      "subcategory": "model",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Conversion des duels défavorables",
+        "en": "Unfavorable duel conversion"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "duel_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "duels.selection_quality",
+      "version": 1,
+      "category": "duels",
+      "subcategory": "model",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Choix des duels",
+        "en": "Duel selection quality"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "duel_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "trading.opportunities",
+      "version": 1,
+      "category": "trading",
+      "subcategory": "dynamic",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "count",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Occasions de trade",
+        "en": "Trade opportunities"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "trading.attempt_rate",
+      "version": 1,
+      "category": "trading",
+      "subcategory": "dynamic",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Tentatives de trade",
+        "en": "Trade attempt rate"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "trading.reaction_time",
+      "version": 1,
+      "category": "trading",
+      "subcategory": "dynamic",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Réaction au trade",
+        "en": "Trade reaction time"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "trading.tradeable_death_rate",
+      "version": 1,
+      "category": "trading",
+      "subcategory": "dynamic",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Morts tradables",
+        "en": "Tradeable death rate"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "clutch.expected_winrate",
+      "version": 1,
+      "category": "clutch",
+      "subcategory": "model",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Clutch attendu (xC)",
+        "en": "Expected clutch win rate (xC)"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "round_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "clutch.above_expected",
+      "version": 1,
+      "category": "clutch",
+      "subcategory": "model",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "count",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Clutchs au-dessus de l'attendu",
+        "en": "Clutch above expected"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "round_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "positioning.exposure",
+      "version": 1,
+      "category": "positioning",
+      "subcategory": "exposure",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "score",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Exposition",
+        "en": "Exposure score"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "positioning.cover_availability",
+      "version": 1,
+      "category": "positioning",
+      "subcategory": "cover",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Couverture disponible",
+        "en": "Cover availability"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "positioning.isolation_time",
+      "version": 1,
+      "category": "positioning",
+      "subcategory": "spacing",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "seconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Temps isolé",
+        "en": "Isolation time"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "positioning.tradeability",
+      "version": 1,
+      "category": "positioning",
+      "subcategory": "spacing",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Tradabilité",
+        "en": "Tradeability"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "positioning.crossfire_quality",
+      "version": 1,
+      "category": "positioning",
+      "subcategory": "spacing",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Qualité des crossfires",
+        "en": "Crossfire quality"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "positioning.overextension",
+      "version": 1,
+      "category": "positioning",
+      "subcategory": "risk",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Surextension",
+        "en": "Overextension"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "information_state"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "teamplay.interference_score",
+      "version": 1,
+      "category": "teamplay",
+      "subcategory": "interference",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "score",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Interférence entre alliés (TIS)",
+        "en": "Teammate Interference Score"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "teamplay.synergy",
+      "version": 1,
+      "category": "teamplay",
+      "subcategory": "synergy",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Synergie",
+        "en": "Team synergy"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "human_data"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "teamplay.ping_accuracy",
+      "version": 1,
+      "category": "teamplay",
+      "subcategory": "comms",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Précision des pings",
+        "en": "Ping accuracy"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "comms_events"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "space.created",
+      "version": 1,
+      "category": "space",
+      "subcategory": "control",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Espace créé",
+        "en": "Space created"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "information_state"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "space.secured",
+      "version": 1,
+      "category": "space",
+      "subcategory": "control",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Espace sécurisé",
+        "en": "Space secured"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "space.territory_progression",
+      "version": 1,
+      "category": "space",
+      "subcategory": "control",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Progression territoriale",
+        "en": "Territory progression"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "utility.smoke_coverage",
+      "version": 1,
+      "category": "utility",
+      "subcategory": "smoke",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "seconds",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Lignes bloquées par smoke",
+        "en": "Smoke line blocking"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "visibility_engine",
+        "navmesh"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "utility.flash_conversion",
+      "version": 1,
+      "category": "utility",
+      "subcategory": "flash",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Conversion des flashs",
+        "en": "Flash conversion"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "duel_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "utility.overlap",
+      "version": 1,
+      "category": "utility",
+      "subcategory": "waste",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Utilitaires redondants",
+        "en": "Utility overlap"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "visibility_engine"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "economy.purchase_decision_quality",
+      "version": 1,
+      "category": "economy",
+      "subcategory": "decisions",
+      "class": "counterfactual",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Qualité des achats",
+        "en": "Purchase decision quality"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "round_model",
+        "human_data"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "economy.upset_rate",
+      "version": 1,
+      "category": "economy",
+      "subcategory": "outcome",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Victoires à désavantage économique",
+        "en": "Economic upset rate"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "round_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "impact.wpa",
+      "version": 1,
+      "category": "impact",
+      "subcategory": "wpa",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Probabilité de victoire ajoutée (WPA)",
+        "en": "Win Probability Added"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "round_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "impact.kill_value",
+      "version": 1,
+      "category": "impact",
+      "subcategory": "wpa",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Valeur des kills",
+        "en": "Kill value"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "round_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "impact.death_cost",
+      "version": 1,
+      "category": "impact",
+      "subcategory": "wpa",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "score",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Coût des morts",
+        "en": "Death cost"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "round_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "impact.high_leverage",
+      "version": 1,
+      "category": "impact",
+      "subcategory": "wpa",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Impact dans les moments décisifs",
+        "en": "High-leverage impact"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "round_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "objective.plant_rate",
+      "version": 1,
+      "category": "objective",
+      "subcategory": "bomb",
+      "class": "direct",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Poses de bombe",
+        "en": "Plant rate"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "history"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "objective.defuse_rate",
+      "version": 1,
+      "category": "objective",
+      "subcategory": "bomb",
+      "class": "direct",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Désamorçages",
+        "en": "Defuse rate"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "history"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "awareness.unaddressed_threats",
+      "version": 1,
+      "category": "awareness",
+      "subcategory": "threats",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "per_round",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Menaces visibles non traitées",
+        "en": "Unaddressed visible threats"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "visibility_engine",
+        "information_state"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "awareness.audio_cue_response",
+      "version": 1,
+      "category": "awareness",
+      "subcategory": "audio",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Réaction aux sons",
+        "en": "Audio cue response"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "information_state"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "decision.rotation_timing",
+      "version": 1,
+      "category": "decision",
+      "subcategory": "rotation",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "seconds",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Timing des rotations",
+        "en": "Rotation timing"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "information_state"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "decision.regret",
+      "version": 1,
+      "category": "decision",
+      "subcategory": "counterfactual",
+      "class": "counterfactual",
+      "status": "planned",
+      "unit": "score",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Regret décisionnel",
+        "en": "Decision regret"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "round_model",
+        "information_state",
+        "human_data"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "death.primary_cause",
+      "version": 1,
+      "category": "death_analysis",
+      "subcategory": "causes",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Causes de mort",
+        "en": "Death causes"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "duel_engine",
+        "annotated_data"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "adapt.position_diversity",
+      "version": 1,
+      "category": "adaptability",
+      "subcategory": "diversity",
+      "class": "derived",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "neutral",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Diversité des positions",
+        "en": "Position diversity"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "adapt.predictability",
+      "version": 1,
+      "category": "adaptability",
+      "subcategory": "predictability",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Prévisibilité tactique",
+        "en": "Tactical predictability"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "human_data"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "progression.skill_growth",
+      "version": 1,
+      "category": "progression",
+      "subcategory": "trend",
+      "class": "derived",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Vitesse de progression",
+        "en": "Skill growth rate"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "history",
+        "human_data"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "progression.training_transfer",
+      "version": 1,
+      "category": "progression",
+      "subcategory": "training",
+      "class": "derived",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Transfert de l'entraînement",
+        "en": "Training transfer"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "history",
+        "human_data"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "technical.fps_p1_low",
+      "version": 1,
+      "category": "technical",
+      "subcategory": "client",
+      "class": "direct",
+      "status": "planned",
+      "unit": "count",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "FPS 1 % low",
+        "en": "FPS 1% low"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "client_telemetry"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "technical.frametime_p99",
+      "version": 1,
+      "category": "technical",
+      "subcategory": "client",
+      "class": "direct",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Frametime P99",
+        "en": "Frametime P99"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "client_telemetry"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "technical.ping",
+      "version": 1,
+      "category": "technical",
+      "subcategory": "network",
+      "class": "direct",
+      "status": "planned",
+      "unit": "milliseconds",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Ping",
+        "en": "Ping"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "client_telemetry"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "technical.packet_loss",
+      "version": 1,
+      "category": "technical",
+      "subcategory": "network",
+      "class": "direct",
+      "status": "planned",
+      "unit": "proportion",
+      "direction": "lower_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "Perte de paquets",
+        "en": "Packet loss"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "client_telemetry"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "rating.s_aim",
+      "version": 1,
+      "category": "rating",
+      "subcategory": "components",
+      "class": "derived",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "S-Aim",
+        "en": "S-Aim"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "human_data"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "rating.s_position",
+      "version": 1,
+      "category": "rating",
+      "subcategory": "components",
+      "class": "contextual",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "S-Position",
+        "en": "S-Position"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "navmesh",
+        "human_data"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    },
+    {
+      "id": "rating.s_impact",
+      "version": 1,
+      "category": "rating",
+      "subcategory": "components",
+      "class": "probabilistic",
+      "status": "planned",
+      "unit": "score",
+      "direction": "higher_is_better",
+      "aggregation": "sum",
+      "interval": "none",
+      "name": {
+        "fr": "S-Impact",
+        "en": "S-Impact"
+      },
+      "description": {
+        "fr": "Prévue : pas encore calculée (voir « bloquée par »).",
+        "en": "Planned: not computed yet (see « blocked by »)."
+      },
+      "formula": "",
+      "sample_unit": "",
+      "min_sample": 0,
+      "dims": [],
+      "rules": [
+        "live_rounds_only",
+        "bots_are_test_data"
+      ],
+      "parameters": [],
+      "blocked_by": [
+        "round_model"
+      ],
+      "privacy": "performance",
+      "views": [],
+      "tests": []
+    }
+  ]
+}

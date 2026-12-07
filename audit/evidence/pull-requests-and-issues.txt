@@ -1,0 +1,124 @@
+=== Project-S
+#39 MERGED 2026-12-06 [release-please--branches--main--components--projet-s] chore(main): release 0.1.0-alpha.10
+#38 MERGED 2026-12-05 [feat/training-commands] feat(console): commandes d'entraînement setpos, setang, setstance, getpos
+#37 MERGED 2026-12-04 [fix/content-v0.6.1] fix(content): contenu v0.6.1, modèles d'armes et personnage liquide
+#36 MERGED 2026-12-04 [release-please--branches--main--components--projet-s] chore(main): release 0.1.0-alpha.9
+#35 MERGED 2026-12-04 [chore/simulation-v0.3.1] fix(deps): simulation v0.3.1 et serveur v0.2.0
+#34 MERGED 2026-12-04 [dependabot/dependencies-e8d45b0099] chore(deps): Bump the "dependencies" group with 2 updates across multiple ecosystems
+#33 MERGED 2026-12-03 [feat/armes-sons-liquide] feat: armes texturées, sons enregistrés, ragdoll et personnage liquide
+#32 MERGED 2026-12-03 [fix/numerotation-alpha] ci(release): garder la numérotation alpha et marquer Latest après publication
+#31 MERGED 2026-12-03 [release-please--branches--main--components--projet-s] chore(main): release 0.1.0-alpha.8
+#30 MERGED 2026-12-03 [feat/autotest-turn] feat(autotest): option --turn pour la rotation de la vue
+#29 MERGED 2026-12-03 [ci/signal-site] ci(release): prévenir le site à chaque release
+#28 MERGED 2026-12-02 [chore/releases-latest] ci(release): releases GitHub marquées Latest au lieu de pre-release
+#27 MERGED 2026-12-02 [perf/ci-v0.2] ci: CI v0.2.0 — tests sans LTO, release-check parallèle, release sans barrière
+#26 MERGED 2026-12-01 [release-please--branches--main--components--projet-s] chore(main): release 0.1.0-alpha.7
+#25 MERGED 2026-12-01 [feat/shouldered-inspect-2] feat(character): fusil épaulé et inspection d'arme visible des autres joueurs
+#24 CLOSED  [feat/shouldered-inspect] feat(character): fusil épaulé et inspection d'arme visible des autres joueurs
+#23 MERGED 2026-12-01 [release-please--branches--main--components--projet-s] chore(main): release 0.1.0-alpha.6
+#22 MERGED 2026-12-01 [feat/procedural-glb-poses] feat(client): poses procédurales des personnages GLB et captures réelles
+#21 MERGED 2026-12-01 [release-please--branches--main--components--projet-s] chore(main): release 0.1.0-alpha.5
+#20 MERGED 2026-11-30 [fix/package-assets] fix(release): embarquer les assets du contenu dans les archives client
+#19 MERGED 2026-11-30 [release-please--branches--main--components--projet-s] chore(main): release 0.1.0-alpha.4
+#18 MERGED 2026-11-30 [feat/visual-upgrade] feat(client): habillage GLB des cartes, personnages animés, sélection des cartes
+#17 MERGED 2026-11-29 [chore/deps-sim-0.2.0] fix(deps): simulation v0.2.0, serveur v0.2.0-alpha.2 et contenu v0.3.0
+#16 MERGED 2026-11-29 [release-please--branches--main--components--projet-s] chore(main): release 0.1.0-alpha.3
+#15 MERGED 2026-11-28 [feat/gameplay-qol] feat(client): console développeur, réglages audio et copier-coller de l'adresse
+#14 MERGED 2026-11-28 [feat/content-v0.2.0] feat(content): embarque le contenu v0.2.0
+#13 MERGED 2026-11-28 [ci/bump-actions] ci: monte checkout v7, create-github-app-token v3 et release-please-action v5
+#12 MERGED 2026-11-28 [release-please--branches--main--components--projet-s] chore(main): release 0.1.0-alpha.2
+#11 MERGED 2026-11-28 [feat/client-keybindings] feat(client): touches configurables depuis les paramètres
+#10 MERGED 2026-11-28 [feat/brand-ui-textures] feat(client): textures, ciel, modèles d'armes, sons et charte UI
+#9 MERGED 2026-11-27 [refactor/repo-split] refactor: ne garde que le client (séparation multi-dépôts)
+#8 CLOSED  [dependabot/dependencies-d4b46e65b5] chore(deps): Bump the "dependencies" group with 1 update across multiple ecosystems
+#7 MERGED 2026-11-27 [ci/dependabot-glam-bevy] ci: Dependabot ne monte plus glam ni Bevy d'une version mineure
+#6 MERGED 2026-11-27 [docs/identite-visuelle] docs: identité visuelle (logo, bannière README, charte)
+#5 CLOSED  [dependabot/dependencies-f1b24a8c7c] chore(deps): Bump the "dependencies" group with 2 updates across multiple ecosystems
+#4 MERGED 2026-11-27 [ci/dependabot-groupe-unique] ci: regroupe les mises à jour Dependabot dans une seule PR
+#3 MERGED 2026-11-27 [release-please--branches--main--components--projet-s] chore(main): release 0.1.0-alpha.1
+#2 CLOSED  [dependabot/cargo/cargo-9f47449cd7] chore(deps): Bump glam from 0.33.12 to 0.34.3 in the cargo group
+#1 CLOSED  [dependabot/github_actions/actions-d4b46e65b5] ci: Bump the actions group with 3 updates
+=== Project-s-analytics
+#6 MERGED 2026-12-04 [feat/intelligence-output] feat(analytics): retries contrefactuels et modules d'intelligence dans la sortie d'analyse
+#5 MERGED 2026-12-04 [feat/intelligence] feat(analytics): expériences A/B, ADN joueur, rôles, compétences, exercices et qualité des données
+#4 MERGED 2026-12-04 [chore/pin-release-tags] fix(deps): protocol v0.1.1 et simulation v0.3.1 au lieu de révisions épinglées
+#3 MERGED 2026-12-04 [feat/metric-registry] feat(registry): registre central des métriques, composantes agrégeables et incertitude
+#2 MERGED 2026-12-04 [feat/stats-v2] feat(stats): statistiques détaillées mesurées à chaque tick
+#1 MERGED 2026-12-04 [feat/match-analysis] feat: analyse des matchs par re-simulation des replays
+=== Project-s-content
+#16 MERGED 2026-12-04 [release-please--branches--main--components--project-s-content] chore(main): release 0.6.1
+#15 MERGED 2026-12-04 [dependabot/dependencies-8ff3d7540d] chore(deps): Bump the "dependencies" group with 2 updates across multiple ecosystems
+#14 MERGED 2026-12-03 [feat/kovna-armes-liquide] feat: carte de_kovna, armes texturées, ambiance et personnage liquide
+#13 MERGED 2026-12-03 [feat/captures-site] feat(site): scènes des captures prises à chaque release
+#12 MERGED 2026-12-03 [release-please--branches--main--components--project-s-content] chore(main): release 0.6.0
+#11 MERGED 2026-12-03 [feat/textes-site] feat(site): textes et captures des armes et cartes pour le site
+#10 MERGED 2026-12-02 [perf/ci-v0.2] ci: CI commune v0.2.0 et actions épinglées par SHA
+#9 MERGED 2026-12-01 [release-please--branches--main--components--project-s-content] chore(main): release 0.5.0
+#8 MERGED 2026-12-01 [feat/ual-clips] feat(animations): clips UAL retargetés pour le rig procédural
+#7 MERGED 2026-11-30 [release-please--branches--main--components--project-s-content] chore(main): release 0.4.0
+#6 MERGED 2026-11-30 [feat/visual-upgrade] feat: bibliothèque d'assets CC0, cartes Redline et Foundry
+#5 MERGED 2026-11-28 [release-please--branches--main--components--project-s-content] chore(main): release 0.3.0
+#4 MERGED 2026-11-28 [feat/map-scale-recoil] feat(maps): proportions des cartes et récupération du recul
+#3 MERGED 2026-11-28 [release-please--branches--main--components--project-s-content] chore(main): release 0.2.0
+#2 MERGED 2026-11-28 [feat/aim-duel-map] feat(maps): ajoute ps_aim_duel, arène de duel aim
+#1 MERGED 2026-11-28 [feat/weapon-speed-tuning] feat(weapons): ajuste la vitesse max de l'AR-7 et du HX-50
+=== Project-s-docs
+#8 MERGED 2026-12-05 [docs/training-protocol] docs: protocole de jeu 2 et état du plan intelligence
+#7 MERGED 2026-12-04 [docs/audit-2026-12-04] docs(audit): audit critique intelligence, replay et lineups (4/12/2026)
+#6 MERGED 2026-12-04 [docs/intelligence-plan] docs: audit et plan intelligence, replay et lineups
+#5 MERGED 2026-12-02 [chore/releases-latest] docs(release): releases GitHub non cochées pre-release
+#4 MERGED 2026-12-02 [perf/ci-v0.2] ci: workflow Rust v0.2.0 et suivi des performances CI
+#3 MERGED 2026-11-27 [dependabot/github_actions/actions/setup-python-7] chore(deps): Bump actions/setup-python from 5 to 7
+#2 MERGED 2026-11-27 [dependabot/github_actions/amannn/action-semantic-pull-request-6] chore(deps): Bump amannn/action-semantic-pull-request from 5 to 6
+#1 MERGED 2026-11-27 [dependabot/github_actions/actions/checkout-7] chore(deps): Bump actions/checkout from 4 to 7
+=== Project-s-engine
+#4 MERGED 2026-12-02 [perf/ci-v0.2] ci: CI commune v0.2.0 et actions épinglées par SHA
+#3 MERGED 2026-12-01 [release-please--branches--main--components--project-s-engine] chore(main): release 0.2.0
+#2 MERGED 2026-12-01 [feat/visual-upgrade-anim] feat(character): clips retargetés et rotation sur place
+#1 MERGED 2026-11-27 [dependabot/dependencies-8b0e5387ec] chore(deps): Bump the "dependencies" group with 1 update across multiple ecosystems
+=== Project-s-infra (dépôt privé : détail omis dans ce dépôt public)
+=== Project-s-lab (dépôt privé : détail omis dans ce dépôt public)
+=== Project-s-netcode
+#4 MERGED 2026-12-04 [dependabot/dependencies-1524abc796] chore(deps): Bump the "dependencies" group with 1 update across multiple ecosystems
+#3 MERGED 2026-12-02 [perf/ci-v0.2] ci: CI commune v0.2.0 et actions épinglées par SHA
+#2 MERGED 2026-12-01 [release-please--branches--main--components--project-s-netcode] chore(main): release 0.1.1
+#1 MERGED 2026-12-01 [fix/deps-advisory] fix(deps): curve25519-dalek 5.1.0 (RUSTSEC-2026-0620), sha2 0.11.3
+=== Project-s-protocol
+#4 MERGED 2026-12-04 [release-please--branches--main--components--project-s-protocol] chore(main): release 0.1.1
+#3 MERGED 2026-12-04 [fix/deterministic-math] fix(types): fonctions trigonométriques indépendantes de la plateforme (DetMath)
+#2 MERGED 2026-12-04 [dependabot/dependencies-1524abc796] chore(deps): Bump the "dependencies" group with 1 update across multiple ecosystems
+#1 MERGED 2026-12-02 [perf/ci-v0.2] ci: CI commune v0.2.0 et actions épinglées par SHA
+=== Project-s-server
+#14 MERGED 2026-12-06 [release-please--branches--main--components--project-s-server] chore(main): release 0.3.0
+#13 MERGED 2026-12-05 [feat/training-commands] feat(training): commandes setpos, setang, setstance et getpos
+#12 MERGED 2026-12-04 [release-please--branches--main--components--project-s-server] chore(main): release 0.2.1
+#11 MERGED 2026-12-04 [fix/messages-after-refused-join] fix(server): ignorer les messages d'une connexion retirée dans le même lot
+#10 CLOSED  [dependabot/dependencies-9a6a98ea14] chore(deps): Bump the "dependencies" group with 2 updates across multiple ecosystems
+#9 MERGED 2026-12-04 [release-please--branches--main--components--project-s-server] chore(main): release 0.2.0
+#8 MERGED 2026-12-04 [chore/simulation-v0.3.1] fix(deps): simulation v0.3.1 (calcul déterministe entre plateformes)
+#7 MERGED 2026-12-02 [chore/releases-latest] ci(release): releases GitHub marquées Latest au lieu de pre-release
+#6 MERGED 2026-12-02 [perf/ci-v0.2] ci: CI v0.2.0, image Docker avec cargo-chef et cache de couches
+#5 MERGED 2026-12-01 [release-please--branches--main--components--project-s-server] chore(main): release 0.2.0-alpha.3
+#4 MERGED 2026-12-01 [feat/inspect] feat(server): inspection d'arme diffusée aux autres joueurs
+#3 MERGED 2026-11-28 [release-please--branches--main--components--project-s-server] chore(main): release 0.2.0-alpha.2
+#2 MERGED 2026-11-27 [ci/fix-docker-workflow] ci: corrige la syntaxe YAML du workflow Docker
+#1 MERGED 2026-11-27 [ci/ghcr-image] ci: publie l'image du serveur sur ghcr.io à chaque release
+=== Project-s-simulation
+#15 MERGED 2026-12-04 [fix/robustness-denominator] fix(lineup): la robustesse ne retire plus les essais ratés du dénominateur
+#14 MERGED 2026-12-04 [release-please--branches--main--components--project-s-simulation] chore(main): release 0.5.0
+#13 MERGED 2026-12-04 [feat/training-protocol] feat(proto): commandes d'entraînement sur le réseau (GAME_PROTOCOL 2)
+#12 MERGED 2026-12-04 [release-please--branches--main--components--project-s-simulation] chore(main): release 0.4.0
+#11 MERGED 2026-12-04 [feat/lineup-engine] feat: moteur de lineups, WebAssembly, commandes d'entraînement et branchement de replays
+#10 MERGED 2026-12-04 [chore/protocol-v0.1.1] fix(deps): protocol v0.1.1 au lieu d'une révision épinglée
+#9 MERGED 2026-12-04 [release-please--branches--main--components--project-s-simulation] chore(main): release 0.3.1
+#8 MERGED 2026-12-04 [fix/deterministic-math] fix(sim): calculs trigonométriques déterministes entre plateformes
+#7 MERGED 2026-12-04 [dependabot/dependencies-1524abc796] chore(deps): Bump the "dependencies" group with 1 update across multiple ecosystems
+#6 MERGED 2026-12-02 [perf/ci-v0.2] ci: CI commune v0.2.0 et actions épinglées par SHA
+#5 MERGED 2026-12-01 [release-please--branches--main--components--project-s-simulation] chore(main): release 0.3.0
+#4 MERGED 2026-12-01 [feat/inspect-flag] feat(net): drapeau d'entité INSPECTING (inspection d'arme visible)
+#3 MERGED 2026-11-28 [release-please--branches--main--components--project-s-simulation] chore(main): release 0.2.0
+#2 MERGED 2026-11-28 [feat/recoil-recovery] feat(weapons): récupération exponentielle + linéaire du recul
+#1 MERGED 2026-11-27 [build/release-profile] build: profil release identique aux binaires livrés
+=== Project-s-website (dépôt privé : détail omis dans ce dépôt public)
+=== Projet-S-old (dépôt privé : détail omis dans ce dépôt public)
+(issues du dépôt privé Project-s-website omises : #14 et #15 « Game content update blocked » pour alpha.9 et alpha.10)

@@ -1,0 +1,45 @@
+# Sondage HTTP de la production, 2026-12-07T07:34:17Z
+/ -> 302 370B
+/robots.txt -> 200 26B
+/sitemap.xml -> 200 19614B
+/en -> 200 98797B
+/en/gameplay -> 200 83968B
+/en/arsenal -> 200 70765B
+/en/maps -> 200 58107B
+/en/maps/de_foundry -> 200 84627B
+/en/maps/de_kovna -> 404 30897B
+/en/lineups -> 200 72443B
+/en/lineups/de_foundry -> 200 72637B
+/en/stats -> 200 59870B
+/en/matches -> 301 394B
+/en/app -> 200 29439B
+/en/app/hub -> 302 386B
+/en/app/stats -> 404 30737B
+/en/player -> 301 386B
+/en/technology -> 200 79479B
+/en/development -> 200 66625B
+/en/roadmap -> 200 77112B
+/en/community -> 200 41924B
+/en/download -> 200 69671B
+/en/press -> 200 81452B
+/auth/steam -> 302 1954B
+/api -> 404 30663B
+/api/v1 -> 404 30683B
+/openapi.json -> 404 30717B
+/en/academy -> 404 30691B
+/en/meta -> 404 30673B
+/en/teams -> 404 30679B
+/en/search -> 404 30685B
+/build/assets/ps_lineup_wasm-6oBEmpt3.wasm -> 200 978343B
+
+## robots.txt
+User-agent: *
+Disallow: /
+
+## props Inertia de /en/stats
+"matches":[],"example":null
+## facts de /en
+"facts":{"contentVersion":"0.5.0","weapons":5,"maps":6,"tickRate":128}
+"facts":{"weapons":"Firearms","maps":"Maps","tick":"Hz server"}
+## meta robots de /en
+<meta name="robots" content="noindex, follow">
