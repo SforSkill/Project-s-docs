@@ -1,5 +1,9 @@
 # Audit du 4 décembre 2026 : intelligence, replay et lineups
 
+> **Remplacé par l'audit de complétude du 7 décembre 2026** :
+> [../../audit/AUDIT_SUMMARY.md](../../audit/AUDIT_SUMMARY.md). Sa matrice
+> (`requirements-matrix.csv`) y est reprise, sections revues (§2, §6, §23, §53).
+
 Audit critique de l'implémentation des deux cahiers des charges « Ultimate
 Analytics Engine, Statistical Intelligence & Personal Hub » (n° 1) et
 « Advanced Intelligence, Replay & Smart Lineup Engine » (n° 2). Plan de
