@@ -1,0 +1,55 @@
+=== .github
+branches: 1: main 
+tags: 
+commits: 1 last: b604e53 2026-11-27 docs: profil de l'organisation (présentation animée de Project S)
+PRs open: 0 total: 0  issues open: 0 total: 0 releases: 
+=== Project-S
+branches: 3: feat/shouldered-inspect feat/visual-upgrade-anim main 
+tags: backup/pre-repo-split v0.1.0-alpha v0.1.0-alpha.1 v0.1.0-alpha.10 v0.1.0-alpha.2 v0.1.0-alpha.3 v0.1.0-alpha.4 v0.1.0-alpha.5 v0.1.0-alpha.6 v0.1.0-alpha.7 v0.1.0-alpha.8 v0.1.0-alpha.9 
+commits: 44 last: 3ca60e2 2026-12-06 chore(main): release 0.1.0-alpha.10 (#39)
+PRs open: 0 total: 39  issues open: 0 total: 0 releases: v0.1.0-alpha.10,v0.1.0-alpha.9,v0.1.0-alpha.8,v0.1.0-alpha.7,v0.1.0-alpha.6,v0.1.0-alpha.5,v0.1.0-alpha.4,v0.1.0-alpha.3,v0.1.0-alpha.2,v0.1.0-alpha.1,v0.1.0-alpha
+=== Project-s-analytics
+branches: 6: exp/deterministic-math feat/intelligence-output feat/match-analysis feat/metric-registry feat/stats-v2 main 
+tags: 
+commits: 22 last: bf86b6a 2026-12-04 feat(analytics): retries contrefactuels et modules d'intelligence dans la sortie d'analyse (#6)
+PRs open: 0 total: 6  issues open: 0 total: 0 releases: 
+=== Project-s-content
+branches: 9: feat/captures-site feat/kovna-armes-liquide feat/textes-site feat/ual-clips feat/visual-upgrade feat/visual-upgrade-anim main perf/ci-v0.2 release-please--branches--main--components--project-s-content 
+tags: v0.1.0 v0.2.0 v0.3.0 v0.4.0 v0.5.0 v0.6.0 v0.6.1 
+commits: 25 last: 14cd383 2026-12-04 chore(main): release 0.6.1 (#16)
+PRs open: 0 total: 16  issues open: 0 total: 0 releases: v0.6.1,v0.6.0,v0.5.0,v0.4.0,v0.3.0,v0.2.0
+=== Project-s-docs
+branches: 3: dependabot/github_actions/amannn/action-semantic-pull-request-6 main perf/ci-v0.2 
+tags: v0.1.0 v0.2.0 
+commits: 13 last: 70cc07e 2026-12-05 docs: protocole de jeu 2 (commandes d'entraînement) et état du plan intelligence (#8)
+PRs open: 0 total: 8  issues open: 0 total: 0 releases: 
+=== Project-s-engine
+branches: 4: feat/visual-upgrade-anim main perf/ci-v0.2 release-please--branches--main--components--project-s-engine 
+tags: v0.1.0 v0.1.1 v0.2.0 
+commits: 14 last: a53079c 2026-12-02 ci: CI commune v0.2.0 et actions épinglées par SHA (#4)
+PRs open: 0 total: 4  issues open: 0 total: 0 releases: v0.2.0
+=== Project-s-infra (dépôt privé : détail omis dans ce dépôt public)
+=== Project-s-lab (dépôt privé : détail omis dans ce dépôt public)
+=== Project-s-netcode
+branches: 4: fix/deps-advisory main perf/ci-v0.2 release-please--branches--main--components--project-s-netcode 
+tags: v0.1.0 v0.1.1 
+commits: 13 last: dd2c5d8 2026-12-04 Merge pull request #4 from SforSkill/dependabot/dependencies-1524abc796
+PRs open: 0 total: 4  issues open: 0 total: 0 releases: v0.1.1
+=== Project-s-protocol
+branches: 4: fix/deterministic-math main perf/ci-v0.2 release-please--branches--main--components--project-s-protocol 
+tags: v0.1.0 v0.1.1 
+commits: 16 last: de8ee6d 2026-12-04 Merge pull request #2 from SforSkill/dependabot/dependencies-1524abc796
+PRs open: 0 total: 4  issues open: 0 total: 0 releases: v0.1.1
+=== Project-s-server
+branches: 7: ci/fix-docker-workflow ci/ghcr-image dependabot/dependencies-9a6a98ea14 feat/inspect main perf/ci-v0.2 release-please--branches--main--components--project-s-server 
+tags: v0.2.0 v0.2.0-alpha.1 v0.2.0-alpha.2 v0.2.0-alpha.3 v0.2.1 v0.3.0 
+commits: 31 last: 50dd458 2026-12-06 chore(main): release 0.3.0 (#14)
+PRs open: 0 total: 14  issues open: 0 total: 0 releases: v0.3.0,v0.2.1,v0.2.0,v0.2.0-alpha.3,v0.2.0-alpha.2
+=== Project-s-simulation
+branches: 6: build/release-profile feat/inspect-flag feat/training-protocol fix/deterministic-math main perf/ci-v0.2 
+tags: v0.1.0 v0.2.0 v0.3.0 v0.3.1 v0.4.0 v0.5.0 
+commits: 32 last: 99a6795 2026-12-04 chore(main): release 0.5.0 (#14)
+PRs open: 0 total: 15  issues open: 0 total: 0 releases: v0.5.0,v0.4.0,v0.3.1,v0.3.0,v0.2.0
+=== Project-s-studio (dépôt privé : détail omis dans ce dépôt public)
+=== Project-s-website (dépôt privé : détail omis dans ce dépôt public)
+=== Projet-S-old (dépôt privé : détail omis dans ce dépôt public)

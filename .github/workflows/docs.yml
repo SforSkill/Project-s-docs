@@ -19,7 +19,9 @@ jobs:
       - name: Liens relatifs
         run: python tools/check_links.py
       - name: Scripts Python
-        run: python -m py_compile tools/*.py
+        run: python -m py_compile tools/*.py audit/tools/*.py
+      - name: Registre de l'audit à jour
+        run: python audit/tools/build_registry.py --check
       - name: Workflows (actionlint)
         run: |
           bash <(curl -sSfL https://raw.githubusercontent.com/rhysd/actionlint/v1.7.7/scripts/download-actionlint.bash) 1.7.7

@@ -1,0 +1,440 @@
+id;spec;section;section_title;requirement
+VU-02-001;VU;2;Optimisation des crédits;Ne transmets que le contexte nécessaire à chaque agent.
+VU-02-002;VU;2;Optimisation des crédits;Ne réalise pas plusieurs audits du même repository.
+VU-02-003;VU;2;Optimisation des crédits;Utilise des recherches ciblées.
+VU-02-004;VU;2;Optimisation des crédits;Réutilise les assets et systèmes existants.
+VU-02-005;VU;2;Optimisation des crédits;Mutualise les téléchargements.
+VU-02-006;VU;2;Optimisation des crédits;Mutualise les conversions Blender.
+VU-02-007;VU;2;Optimisation des crédits;Mutualise les compilations.
+VU-02-008;VU;2;Optimisation des crédits;Réutilise les caches Cargo.
+VU-02-009;VU;2;Optimisation des crédits;N'utilise Opus qu'en cas de blocage réellement complexe.
+VU-02-010;VU;2;Optimisation des crédits;Évite les rapports intermédiaires volumineux.
+VU-02-011;VU;2;Optimisation des crédits;Ne génère pas de milliers d'assets inutilisés.
+VU-02-012;VU;2;Optimisation des crédits;Ne télécharge pas intégralement toutes les bibliothèques disponibles.
+VU-03-001;VU;3;Respect de l'architecture existante;`Project-s-content` : modèles, animations, matériaux, maps, configurations et manifestes.
+VU-03-002;VU;3;Respect de l'architecture existante;`Project-s-engine` : chargement des assets, rendu, animations, shaders et éclairage.
+VU-03-003;VU;3;Respect de l'architecture existante;`Project-s-simulation` : collisions et dimensions physiques partagées.
+VU-03-004;VU;3;Respect de l'architecture existante;`Project-s-server` : chargement des données physiques des maps et navigation des bots.
+VU-03-005;VU;3;Respect de l'architecture existante;`Project-s` : sélection des maps, présentation et intégration utilisateur.
+VU-03-006;VU;3;Respect de l'architecture existante;`Project-s-lab` : benchmarks et tests ciblés.
+VU-04-001;VU;4;Bibliothèques d'assets à utiliser;https://kenney.nl/assets/modular-buildings
+VU-04-002;VU;4;Bibliothèques d'assets à utiliser;https://kenney.nl/assets/city-kit-industrial
+VU-04-003;VU;4;Bibliothèques d'assets à utiliser;https://kenney.nl/assets/prototype-kit
+VU-04-004;VU;4;Bibliothèques d'assets à utiliser;Bâtiments.
+VU-04-005;VU;4;Bibliothèques d'assets à utiliser;Entrepôts.
+VU-04-006;VU;4;Bibliothèques d'assets à utiliser;Structures modulaires.
+VU-04-007;VU;4;Bibliothèques d'assets à utiliser;Façades.
+VU-04-008;VU;4;Bibliothèques d'assets à utiliser;Portes.
+VU-04-009;VU;4;Bibliothèques d'assets à utiliser;Fenêtres.
+VU-04-010;VU;4;Bibliothèques d'assets à utiliser;Murs.
+VU-04-011;VU;4;Bibliothèques d'assets à utiliser;Escaliers.
+VU-04-012;VU;4;Bibliothèques d'assets à utiliser;Passerelles.
+VU-04-013;VU;4;Bibliothèques d'assets à utiliser;Plateformes.
+VU-04-014;VU;4;Bibliothèques d'assets à utiliser;Obstacles.
+VU-04-015;VU;4;Bibliothèques d'assets à utiliser;Éléments industriels.
+VU-04-016;VU;4;Bibliothèques d'assets à utiliser;Décorations.
+VU-04-017;VU;4;Bibliothèques d'assets à utiliser;https://quaternius.com/packs/universalbasecharacters.html
+VU-04-018;VU;4;Bibliothèques d'assets à utiliser;https://quaternius.com/packs/universalanimationlibrary.html
+VU-04-019;VU;4;Bibliothèques d'assets à utiliser;https://quaternius.com/packs/modularscifimegakit.html
+VU-04-020;VU;4;Bibliothèques d'assets à utiliser;Personnages humanoïdes.
+VU-04-021;VU;4;Bibliothèques d'assets à utiliser;Rigging.
+VU-04-022;VU;4;Bibliothèques d'assets à utiliser;Animations.
+VU-04-023;VU;4;Bibliothèques d'assets à utiliser;Structures modulaires.
+VU-04-024;VU;4;Bibliothèques d'assets à utiliser;Armes stylisées si disponibles.
+VU-04-025;VU;4;Bibliothèques d'assets à utiliser;Éléments de décor.
+VU-04-026;VU;4;Bibliothèques d'assets à utiliser;Environnements.
+VU-04-027;VU;4;Bibliothèques d'assets à utiliser;https://poly.pizza/
+VU-04-028;VU;4;Bibliothèques d'assets à utiliser;https://polyhaven.com/
+VU-04-029;VU;4;Bibliothèques d'assets à utiliser;https://ambientcg.com/
+VU-04-030;VU;4;Bibliothèques d'assets à utiliser;https://opengameart.org/
+VU-04-031;VU;4;Bibliothèques d'assets à utiliser;https://itch.io/game-assets/free/tag-3d
+VU-05-001;VU;5;Gestion des licences;Nom de l'asset.
+VU-05-002;VU;5;Gestion des licences;Auteur.
+VU-05-003;VU;5;Gestion des licences;URL d'origine.
+VU-05-004;VU;5;Gestion des licences;Licence.
+VU-05-005;VU;5;Gestion des licences;Version.
+VU-05-006;VU;5;Gestion des licences;Date de récupération.
+VU-05-007;VU;5;Gestion des licences;Modifications effectuées.
+VU-05-008;VU;5;Gestion des licences;Empreinte du fichier.
+VU-05-009;VU;5;Gestion des licences;Droits de redistribution.
+VU-05-010;VU;5;Gestion des licences;D'assets extraits de CS:GO ou CS2.
+VU-05-011;VU;5;Gestion des licences;De fichiers Valve non autorisés.
+VU-05-012;VU;5;Gestion des licences;De modèles provenant de jeux commerciaux sans licence appropriée.
+VU-05-013;VU;5;Gestion des licences;De textures propriétaires récupérées illégalement.
+VU-05-014;VU;5;Gestion des licences;De ressources dont la licence est inconnue.
+VU-06-001;VU;6;Pipeline d'importation des modèles 3D;GLB.
+VU-06-002;VU;6;Pipeline d'importation des modèles 3D;glTF.
+VU-06-003;VU;6;Pipeline d'importation des modèles 3D;Blender en mode headless pour les conversions nécessaires.
+VU-06-004;VU;6;Pipeline d'importation des modèles 3D;FBX comme format intermédiaire lorsque nécessaire.
+VU-06-005;VU;6;Pipeline d'importation des modèles 3D;Récupération de l'asset.
+VU-06-006;VU;6;Pipeline d'importation des modèles 3D;Vérification de la licence.
+VU-06-007;VU;6;Pipeline d'importation des modèles 3D;Importation.
+VU-06-008;VU;6;Pipeline d'importation des modèles 3D;Normalisation de l'échelle.
+VU-06-009;VU;6;Pipeline d'importation des modèles 3D;Correction des orientations.
+VU-06-010;VU;6;Pipeline d'importation des modèles 3D;Correction des pivots.
+VU-06-011;VU;6;Pipeline d'importation des modèles 3D;Nettoyage de la géométrie.
+VU-06-012;VU;6;Pipeline d'importation des modèles 3D;Optimisation des matériaux.
+VU-06-013;VU;6;Pipeline d'importation des modèles 3D;Génération des collisions.
+VU-06-014;VU;6;Pipeline d'importation des modèles 3D;Export GLB.
+VU-06-015;VU;6;Pipeline d'importation des modèles 3D;Génération des métadonnées.
+VU-06-016;VU;6;Pipeline d'importation des modèles 3D;Validation.
+VU-06-017;VU;6;Pipeline d'importation des modèles 3D;Intégration dans le catalogue.
+VU-06-018;VU;6;Pipeline d'importation des modèles 3D;Collision.
+VU-06-019;VU;6;Pipeline d'importation des modèles 3D;Matériau physique.
+VU-06-020;VU;6;Pipeline d'importation des modèles 3D;Pénétration des balles.
+VU-06-021;VU;6;Pipeline d'importation des modèles 3D;Occlusion visuelle.
+VU-06-022;VU;6;Pipeline d'importation des modèles 3D;Occlusion sonore.
+VU-06-023;VU;6;Pipeline d'importation des modèles 3D;Surface praticable.
+VU-06-024;VU;6;Pipeline d'importation des modèles 3D;Navigation.
+VU-06-025;VU;6;Pipeline d'importation des modèles 3D;Objet décoratif.
+VU-06-026;VU;6;Pipeline d'importation des modèles 3D;Objet bloquant.
+VU-07-001;VU;7;Bibliothèque interne de contenu;Catégorie.
+VU-07-002;VU;7;Bibliothèque interne de contenu;Dimensions.
+VU-07-003;VU;7;Bibliothèque interne de contenu;Licence.
+VU-07-004;VU;7;Bibliothèque interne de contenu;Chemin du modèle.
+VU-07-005;VU;7;Bibliothèque interne de contenu;Matériaux.
+VU-07-006;VU;7;Bibliothèque interne de contenu;Informations de collision.
+VU-07-007;VU;7;Bibliothèque interne de contenu;Propriétés physiques.
+VU-07-008;VU;7;Bibliothèque interne de contenu;Miniature si utile.
+VU-07-009;VU;7;Bibliothèque interne de contenu;Compatibilité client et serveur.
+VU-08-001;VU;8;Direction artistique de Project S;Silhouettes humanoïdes.
+VU-08-002;VU;8;Direction artistique de Project S;Matière liquide opaque.
+VU-08-003;VU;8;Direction artistique de Project S;Visages abstraits et minimalistes.
+VU-08-004;VU;8;Direction artistique de Project S;Proportions humaines cohérentes.
+VU-08-005;VU;8;Direction artistique de Project S;Rendu 3D proche d'une illustration 2D.
+VU-08-006;VU;8;Direction artistique de Project S;Contours légèrement nuancés.
+VU-08-007;VU;8;Direction artistique de Project S;Couleurs d'équipes facilement identifiables.
+VU-08-008;VU;8;Direction artistique de Project S;Effets liquides subtils.
+VU-08-009;VU;8;Direction artistique de Project S;Quelques gouttes occasionnelles.
+VU-08-010;VU;8;Direction artistique de Project S;Animations humaines.
+VU-08-011;VU;8;Direction artistique de Project S;Absence de détails militaires réalistes inutiles.
+VU-08-012;VU;8;Direction artistique de Project S;Industriels.
+VU-08-013;VU;8;Direction artistique de Project S;Stylisés.
+VU-08-014;VU;8;Direction artistique de Project S;Modernes.
+VU-08-015;VU;8;Direction artistique de Project S;Propres.
+VU-08-016;VU;8;Direction artistique de Project S;Minimalistes.
+VU-08-017;VU;8;Direction artistique de Project S;Visuellement cohérents.
+VU-08-018;VU;8;Direction artistique de Project S;Lisibles à grande vitesse.
+VU-08-019;VU;8;Direction artistique de Project S;Suffisamment détaillés pour ne plus ressembler à un prototype.
+VU-08-020;VU;8;Direction artistique de Project S;Le photoréalisme.
+VU-08-021;VU;8;Direction artistique de Project S;Les textures excessivement détaillées.
+VU-08-022;VU;8;Direction artistique de Project S;Les couleurs criardes.
+VU-08-023;VU;8;Direction artistique de Project S;Les reflets inutiles.
+VU-08-024;VU;8;Direction artistique de Project S;Les effets visuels gênant la visibilité.
+VU-08-025;VU;8;Direction artistique de Project S;Les surfaces visuellement confuses.
+VU-08-026;VU;8;Direction artistique de Project S;Les décors excessivement chargés.
+VU-09-001;VU;9;Animations des personnages;Idle.
+VU-09-002;VU;9;Animations des personnages;Marche avant.
+VU-09-003;VU;9;Animations des personnages;Marche arrière.
+VU-09-004;VU;9;Animations des personnages;Déplacement latéral gauche.
+VU-09-005;VU;9;Animations des personnages;Déplacement latéral droit.
+VU-09-006;VU;9;Animations des personnages;Déplacements diagonaux.
+VU-09-007;VU;9;Animations des personnages;Déplacement normal rapide.
+VU-09-008;VU;9;Animations des personnages;Marche silencieuse.
+VU-09-009;VU;9;Animations des personnages;Accroupissement.
+VU-09-010;VU;9;Animations des personnages;Déplacement accroupi.
+VU-09-011;VU;9;Animations des personnages;Saut.
+VU-09-012;VU;9;Animations des personnages;Chute.
+VU-09-013;VU;9;Animations des personnages;Atterrissage.
+VU-09-014;VU;9;Animations des personnages;Changement de direction.
+VU-09-015;VU;9;Animations des personnages;Arrêt rapide.
+VU-09-016;VU;9;Animations des personnages;Rotation sur place.
+VU-09-017;VU;9;Animations des personnages;Position avec pistolet.
+VU-09-018;VU;9;Animations des personnages;Position avec rifle.
+VU-09-019;VU;9;Animations des personnages;Position avec sniper.
+VU-09-020;VU;9;Animations des personnages;Position avec couteau.
+VU-09-021;VU;9;Animations des personnages;Tir.
+VU-09-022;VU;9;Animations des personnages;Rechargement.
+VU-09-023;VU;9;Animations des personnages;Changement d'arme.
+VU-09-024;VU;9;Animations des personnages;Inspection.
+VU-09-025;VU;9;Animations des personnages;Lancer de grenade.
+VU-09-026;VU;9;Animations des personnages;Préparation de grenade.
+VU-09-027;VU;9;Animations des personnages;Pose de bombe.
+VU-09-028;VU;9;Animations des personnages;Désamorçage.
+VU-09-029;VU;9;Animations des personnages;Réaction visuelle aux impacts.
+VU-09-030;VU;9;Animations des personnages;Mort.
+VU-09-031;VU;9;Animations des personnages;Chute du personnage.
+VU-09-032;VU;9;Animations des personnages;Dissolution ou effondrement liquide.
+VU-09-033;VU;9;Animations des personnages;Réapparition dans les modes concernés.
+VU-09-034;VU;9;Animations des personnages;Utilise un squelette humanoïde commun.
+VU-09-035;VU;9;Animations des personnages;Prévois le retargeting.
+VU-09-036;VU;9;Animations des personnages;Utilise des animations in-place pour les déplacements.
+VU-09-037;VU;9;Animations des personnages;La simulation reste responsable du mouvement réel.
+VU-09-038;VU;9;Animations des personnages;Utilise des transitions fluides.
+VU-09-039;VU;9;Animations des personnages;Utilise du blending directionnel.
+VU-09-040;VU;9;Animations des personnages;Adapte la vitesse des animations à la vitesse réelle du personnage.
+VU-09-041;VU;9;Animations des personnages;Évite le foot sliding.
+VU-09-042;VU;9;Animations des personnages;Évite les animations qui déplacent artificiellement les hitboxes.
+VU-09-043;VU;9;Animations des personnages;Sépare les animations du haut et du bas du corps lorsque pertinent.
+VU-09-044;VU;9;Animations des personnages;Utilise des animations additives si le moteur les supporte correctement.
+VU-09-045;VU;9;Animations des personnages;Synchronise les animations avec les événements autoritaires.
+VU-10-001;VU;10;Map 1 — Redline;Son échelle.
+VU-10-002;VU;10;Map 1 — Redline;Son organisation.
+VU-10-003;VU;10;Map 1 — Redline;Ses distances d'engagement.
+VU-10-004;VU;10;Map 1 — Redline;Ses couvertures.
+VU-10-005;VU;10;Map 1 — Redline;Sa symétrie.
+VU-10-006;VU;10;Map 1 — Redline;Ses possibilités de duel.
+VU-10-007;VU;10;Map 1 — Redline;Ses lignes de vision.
+VU-10-008;VU;10;Map 1 — Redline;Son rythme de jeu.
+VU-10-009;VU;10;Map 1 — Redline;Arène industrielle.
+VU-10-010;VU;10;Map 1 — Redline;Conteneurs.
+VU-10-011;VU;10;Map 1 — Redline;Structures métalliques.
+VU-10-012;VU;10;Map 1 — Redline;Caisses.
+VU-10-013;VU;10;Map 1 — Redline;Couvertures.
+VU-10-014;VU;10;Map 1 — Redline;Murs.
+VU-10-015;VU;10;Map 1 — Redline;Quelques différences de hauteur.
+VU-10-016;VU;10;Map 1 — Redline;Sol lisible.
+VU-10-017;VU;10;Map 1 — Redline;Éclairage uniforme.
+VU-10-018;VU;10;Map 1 — Redline;Aim training.
+VU-10-019;VU;10;Map 1 — Redline;Duel 1v1.
+VU-10-020;VU;10;Map 1 — Redline;Duel en équipe.
+VU-10-021;VU;10;Map 1 — Redline;Deathmatch si disponible.
+VU-10-022;VU;10;Map 1 — Redline;Entraînement contre les bots.
+VU-10-023;VU;10;Map 1 — Redline;Hit registration.
+VU-10-024;VU;10;Map 1 — Redline;Recul.
+VU-10-025;VU;10;Map 1 — Redline;Spray recovery.
+VU-10-026;VU;10;Map 1 — Redline;Counter-strafe.
+VU-10-027;VU;10;Map 1 — Redline;Précision.
+VU-10-028;VU;10;Map 1 — Redline;Temps de réaction.
+VU-10-029;VU;10;Map 1 — Redline;Bots.
+VU-10-030;VU;10;Map 1 — Redline;Extrapolation.
+VU-10-031;VU;10;Map 1 — Redline;Interpolation.
+VU-10-032;VU;10;Map 1 — Redline;Flux réseau urgent.
+VU-10-033;VU;10;Map 1 — Redline;Différences de latence.
+VU-10-034;VU;10;Map 1 — Redline;Visibilité prédictive.
+VU-11-001;VU;11;Map 2 — Cache;https://capdisk.com/csgo/maps/cache
+VU-11-002;VU;11;Map 2 — Cache;Captures d'écran publiques.
+VU-11-003;VU;11;Map 2 — Cache;Vues radar publiques.
+VU-11-004;VU;11;Map 2 — Cache;Vidéos de parties.
+VU-11-005;VU;11;Map 2 — Cache;Guides de positions et de gameplay.
+VU-11-006;VU;11;Map 2 — Cache;Deux spawns d'équipes.
+VU-11-007;VU;11;Map 2 — Cache;Deux sites de bombe.
+VU-11-008;VU;11;Map 2 — Cache;Une zone centrale importante.
+VU-11-009;VU;11;Map 2 — Cache;Plusieurs chemins d'accès.
+VU-11-010;VU;11;Map 2 — Cache;Des possibilités de rotation.
+VU-11-011;VU;11;Map 2 — Cache;Des connexions entre les zones.
+VU-11-012;VU;11;Map 2 — Cache;Des zones ouvertes et fermées.
+VU-11-013;VU;11;Map 2 — Cache;Des positions de défense.
+VU-11-014;VU;11;Map 2 — Cache;Des possibilités de retake.
+VU-11-015;VU;11;Map 2 — Cache;Des couvertures tactiques.
+VU-11-016;VU;11;Map 2 — Cache;Des différences de hauteur pertinentes.
+VU-11-017;VU;11;Map 2 — Cache;Kenney Modular Buildings.
+VU-11-018;VU;11;Map 2 — Cache;Kenney Industrial.
+VU-11-019;VU;11;Map 2 — Cache;Quaternius Modular Sci-Fi MegaKit lorsque pertinent.
+VU-11-020;VU;11;Map 2 — Cache;Modèles de conteneurs.
+VU-11-021;VU;11;Map 2 — Cache;Portes industrielles.
+VU-11-022;VU;11;Map 2 — Cache;Entrepôts.
+VU-11-023;VU;11;Map 2 — Cache;Passerelles.
+VU-11-024;VU;11;Map 2 — Cache;Structures métalliques.
+VU-11-025;VU;11;Map 2 — Cache;Conduits.
+VU-11-026;VU;11;Map 2 — Cache;Caisses.
+VU-11-027;VU;11;Map 2 — Cache;Machines stylisées.
+VU-11-028;VU;11;Map 2 — Cache;Matériaux industriels.
+VU-11-029;VU;11;Map 2 — Cache;Parties 5v5.
+VU-11-030;VU;11;Map 2 — Cache;MR15.
+VU-11-031;VU;11;Map 2 — Cache;Économie.
+VU-11-032;VU;11;Map 2 — Cache;Prises de sites.
+VU-11-033;VU;11;Map 2 — Cache;Défense.
+VU-11-034;VU;11;Map 2 — Cache;Rotations.
+VU-11-035;VU;11;Map 2 — Cache;Retakes.
+VU-11-036;VU;11;Map 2 — Cache;Smokes.
+VU-11-037;VU;11;Map 2 — Cache;Flashbangs.
+VU-11-038;VU;11;Map 2 — Cache;Molotovs.
+VU-11-039;VU;11;Map 2 — Cache;HE.
+VU-11-040;VU;11;Map 2 — Cache;Wallbang.
+VU-11-041;VU;11;Map 2 — Cache;Snipers.
+VU-11-042;VU;11;Map 2 — Cache;Duels à différentes distances.
+VU-11-043;VU;11;Map 2 — Cache;Coordination des bots.
+VU-11-044;VU;11;Map 2 — Cache;Visibilité prédictive.
+VU-11-045;VU;11;Map 2 — Cache;Réplication réseau.
+VU-11-046;VU;11;Map 2 — Cache;Replays.
+VU-11-047;VU;11;Map 2 — Cache;Shot Inspector.
+VU-11-048;VU;11;Map 2 — Cache;Hauteur des personnages.
+VU-11-049;VU;11;Map 2 — Cache;Hauteur des portes.
+VU-11-050;VU;11;Map 2 — Cache;Largeur des passages.
+VU-11-051;VU;11;Map 2 — Cache;Hauteur des caisses.
+VU-11-052;VU;11;Map 2 — Cache;Hauteur des couvertures.
+VU-11-053;VU;11;Map 2 — Cache;Taille des escaliers.
+VU-11-054;VU;11;Map 2 — Cache;Temps de déplacement.
+VU-11-055;VU;11;Map 2 — Cache;Distances d'engagement.
+VU-11-056;VU;11;Map 2 — Cache;Hauteur des positions de tir.
+VU-11-057;VU;11;Map 2 — Cache;Franchissement des obstacles.
+VU-12-001;VU;12;Pipeline de construction des maps;Position.
+VU-12-002;VU;12;Pipeline de construction des maps;Rotation.
+VU-12-003;VU;12;Pipeline de construction des maps;Échelle.
+VU-12-004;VU;12;Pipeline de construction des maps;Identifiant d'asset.
+VU-12-005;VU;12;Pipeline de construction des maps;Matériau.
+VU-12-006;VU;12;Pipeline de construction des maps;Collision.
+VU-12-007;VU;12;Pipeline de construction des maps;Propriétés physiques.
+VU-12-008;VU;12;Pipeline de construction des maps;Spawns.
+VU-12-009;VU;12;Pipeline de construction des maps;Sites de bombe.
+VU-12-010;VU;12;Pipeline de construction des maps;Zones d'achat.
+VU-12-011;VU;12;Pipeline de construction des maps;Zones de déclenchement.
+VU-12-012;VU;12;Pipeline de construction des maps;Navigation.
+VU-12-013;VU;12;Pipeline de construction des maps;Points tactiques.
+VU-12-014;VU;12;Pipeline de construction des maps;Surfaces pénétrables.
+VU-12-015;VU;12;Pipeline de construction des maps;Données de visibilité.
+VU-12-016;VU;12;Pipeline de construction des maps;Données d'occlusion.
+VU-12-017;VU;12;Pipeline de construction des maps;Limites de map.
+VU-12-018;VU;12;Pipeline de construction des maps;Éclairage.
+VU-13-001;VU;13;Navigation des bots;Navmesh.
+VU-13-002;VU;13;Navigation des bots;Points de navigation.
+VU-13-003;VU;13;Navigation des bots;Zones de couverture.
+VU-13-004;VU;13;Navigation des bots;Points tactiques.
+VU-13-005;VU;13;Navigation des bots;Positions de défense.
+VU-13-006;VU;13;Navigation des bots;Positions de passage.
+VU-13-007;VU;13;Navigation des bots;Objectifs.
+VU-13-008;VU;13;Navigation des bots;Sites de bombe.
+VU-13-009;VU;13;Navigation des bots;Zones de regroupement.
+VU-13-010;VU;13;Navigation des bots;Se bloquer contre les objets.
+VU-13-011;VU;13;Navigation des bots;Se téléporter.
+VU-13-012;VU;13;Navigation des bots;Traverser les murs.
+VU-13-013;VU;13;Navigation des bots;Rester indéfiniment au spawn.
+VU-13-014;VU;13;Navigation des bots;Ignorer les objectifs.
+VU-13-015;VU;13;Navigation des bots;Connaître les positions des adversaires cachés.
+VU-14-001;VU;14;Amélioration du rendu;Éclairage environnemental cohérent.
+VU-14-002;VU;14;Amélioration du rendu;Lumière directionnelle.
+VU-14-003;VU;14;Amélioration du rendu;Ombres lisibles.
+VU-14-004;VU;14;Amélioration du rendu;Absence de zones excessivement sombres.
+VU-14-005;VU;14;Amélioration du rendu;Contraste adapté aux personnages.
+VU-14-006;VU;14;Amélioration du rendu;Éclairage intérieur et extérieur cohérent.
+VU-14-007;VU;14;Amélioration du rendu;Béton stylisé.
+VU-14-008;VU;14;Amélioration du rendu;Métal.
+VU-14-009;VU;14;Amélioration du rendu;Métal peint.
+VU-14-010;VU;14;Amélioration du rendu;Bois.
+VU-14-011;VU;14;Amélioration du rendu;Verre.
+VU-14-012;VU;14;Amélioration du rendu;Caoutchouc.
+VU-14-013;VU;14;Amélioration du rendu;Surfaces industrielles.
+VU-14-014;VU;14;Amélioration du rendu;Matériaux liquides des personnages.
+VU-14-015;VU;14;Amélioration du rendu;Impacts sur les surfaces.
+VU-14-016;VU;14;Amélioration du rendu;Effets liquides des personnages.
+VU-14-017;VU;14;Amélioration du rendu;Particules légères.
+VU-14-018;VU;14;Amélioration du rendu;Trajectoires visuelles cohérentes.
+VU-14-019;VU;14;Amélioration du rendu;Effets de grenade.
+VU-14-020;VU;14;Amélioration du rendu;Smokes.
+VU-14-021;VU;14;Amélioration du rendu;Flashs.
+VU-14-022;VU;14;Amélioration du rendu;Molotovs.
+VU-14-023;VU;14;Amélioration du rendu;Motion blur.
+VU-14-024;VU;14;Amélioration du rendu;Film grain.
+VU-14-025;VU;14;Amélioration du rendu;Aberration chromatique.
+VU-14-026;VU;14;Amélioration du rendu;Profondeur de champ en plein gameplay.
+VU-14-027;VU;14;Amélioration du rendu;Bloom excessif.
+VU-14-028;VU;14;Amélioration du rendu;Reflets aveuglants.
+VU-14-029;VU;14;Amélioration du rendu;Effets de caméra perturbants.
+VU-15-001;VU;15;Optimisation des assets;Instancing.
+VU-15-002;VU;15;Optimisation des assets;Frustum culling.
+VU-15-003;VU;15;Optimisation des assets;Occlusion culling.
+VU-15-004;VU;15;Optimisation des assets;LOD.
+VU-15-005;VU;15;Optimisation des assets;Réutilisation des matériaux.
+VU-15-006;VU;15;Optimisation des assets;Atlas de textures.
+VU-15-007;VU;15;Optimisation des assets;Compression des textures.
+VU-15-008;VU;15;Optimisation des assets;Colliders simplifiés.
+VU-15-009;VU;15;Optimisation des assets;Réduction des draw calls.
+VU-15-010;VU;15;Optimisation des assets;Réutilisation des meshes.
+VU-15-011;VU;15;Optimisation des assets;Chargement asynchrone.
+VU-15-012;VU;15;Optimisation des assets;Cache des assets.
+VU-15-013;VU;15;Optimisation des assets;Préchargement avant le début du match.
+VU-16-001;VU;16;Séparation client et serveur;Modèles.
+VU-16-002;VU;16;Séparation client et serveur;Textures.
+VU-16-003;VU;16;Séparation client et serveur;Matériaux.
+VU-16-004;VU;16;Séparation client et serveur;Animations.
+VU-16-005;VU;16;Séparation client et serveur;Éclairage.
+VU-16-006;VU;16;Séparation client et serveur;Sons.
+VU-16-007;VU;16;Séparation client et serveur;Effets visuels.
+VU-16-008;VU;16;Séparation client et serveur;Décorations.
+VU-16-009;VU;16;Séparation client et serveur;Collisions.
+VU-16-010;VU;16;Séparation client et serveur;Géométrie physique.
+VU-16-011;VU;16;Séparation client et serveur;Zones.
+VU-16-012;VU;16;Séparation client et serveur;Spawns.
+VU-16-013;VU;16;Séparation client et serveur;Navigation.
+VU-16-014;VU;16;Séparation client et serveur;Hitboxes.
+VU-16-015;VU;16;Séparation client et serveur;Matériaux physiques.
+VU-16-016;VU;16;Séparation client et serveur;Occlusion.
+VU-16-017;VU;16;Séparation client et serveur;Données de visibilité.
+VU-16-018;VU;16;Séparation client et serveur;Configurations.
+VU-17-001;VU;17;Sélection des maps;Nom.
+VU-17-002;VU;17;Sélection des maps;Miniature réelle.
+VU-17-003;VU;17;Sélection des maps;Description.
+VU-17-004;VU;17;Sélection des maps;Modes compatibles.
+VU-17-005;VU;17;Sélection des maps;Nombre de joueurs.
+VU-17-006;VU;17;Sélection des maps;Possibilité de jouer avec des bots.
+VU-17-007;VU;17;Sélection des maps;Une partie locale.
+VU-17-008;VU;17;Sélection des maps;Une partie avec bots.
+VU-17-009;VU;17;Sélection des maps;Un serveur dédié.
+VU-17-010;VU;17;Sélection des maps;Une session d'entraînement.
+VU-18-001;VU;18;Validation visuelle;Les proportions.
+VU-18-002;VU;18;Validation visuelle;La lisibilité.
+VU-18-003;VU;18;Validation visuelle;Les matériaux.
+VU-18-004;VU;18;Validation visuelle;Les animations.
+VU-18-005;VU;18;Validation visuelle;Les éclairages.
+VU-18-006;VU;18;Validation visuelle;Les collisions.
+VU-18-007;VU;18;Validation visuelle;Les personnages.
+VU-18-008;VU;18;Validation visuelle;Les transitions.
+VU-18-009;VU;18;Validation visuelle;Les perspectives.
+VU-18-010;VU;18;Validation visuelle;Le rendu général.
+VU-18-011;VU;18;Validation visuelle;Vue générale de Redline.
+VU-18-012;VU;18;Validation visuelle;Zone de duel de Redline.
+VU-18-013;VU;18;Validation visuelle;Site A de Foundry.
+VU-18-014;VU;18;Validation visuelle;Site B de Foundry.
+VU-18-015;VU;18;Validation visuelle;Zone centrale de Foundry.
+VU-18-016;VU;18;Validation visuelle;Personnage en mouvement.
+VU-18-017;VU;18;Validation visuelle;Personnage équipé d'une arme.
+VU-18-018;VU;18;Validation visuelle;Vue FPS réelle.
+VU-19-001;VU;19;Validation technique;Chargement des modèles GLB.
+VU-19-002;VU;19;Validation technique;Chargement des matériaux.
+VU-19-003;VU;19;Validation technique;Animations.
+VU-19-004;VU;19;Validation technique;Changement d'armes.
+VU-19-005;VU;19;Validation technique;Déplacements.
+VU-19-006;VU;19;Validation technique;Collisions.
+VU-19-007;VU;19;Validation technique;Navigation.
+VU-19-008;VU;19;Validation technique;Spawn.
+VU-19-009;VU;19;Validation technique;Respawn.
+VU-19-010;VU;19;Validation technique;Pose de bombe.
+VU-19-011;VU;19;Validation technique;Désamorçage.
+VU-19-012;VU;19;Validation technique;Grenades.
+VU-19-013;VU;19;Validation technique;Wallbang.
+VU-19-014;VU;19;Validation technique;Parties avec bots.
+VU-19-015;VU;19;Validation technique;Partie multijoueur.
+VU-19-016;VU;19;Validation technique;Compatibilité client-serveur.
+VU-19-017;VU;19;Validation technique;Replays lorsque disponibles.
+VU-19-018;VU;19;Validation technique;Hit registration.
+VU-19-019;VU;19;Validation technique;Visibilité prédictive.
+VU-19-020;VU;19;Validation technique;FPS.
+VU-19-021;VU;19;Validation technique;Frametime P95 et P99.
+VU-19-022;VU;19;Validation technique;Draw calls.
+VU-19-023;VU;19;Validation technique;RAM.
+VU-19-024;VU;19;Validation technique;VRAM si mesurable.
+VU-19-025;VU;19;Validation technique;Temps de chargement.
+VU-19-026;VU;19;Validation technique;Consommation CPU serveur.
+VU-19-027;VU;19;Validation technique;Stabilité des ticks à 128 Hz.
+VU-19-028;VU;19;Validation technique;Taille des distributions.
+VU-20-001;VU;20;Compilation et livraison;Client Windows actualisé.
+VU-20-002;VU;20;Compilation et livraison;Serveur Linux actualisé si nécessaire.
+VU-20-003;VU;20;Compilation et livraison;Assets compatibles.
+VU-20-004;VU;20;Compilation et livraison;Map Redline jouable.
+VU-20-005;VU;20;Compilation et livraison;Map Foundry jouable.
+VU-20-006;VU;20;Compilation et livraison;Animations intégrées.
+VU-20-007;VU;20;Compilation et livraison;Catalogue d'assets.
+VU-20-008;VU;20;Compilation et livraison;Scripts d'importation.
+VU-20-009;VU;20;Compilation et livraison;Manifestes.
+VU-20-010;VU;20;Compilation et livraison;Licences.
+VU-20-011;VU;20;Compilation et livraison;Captures réelles.
+VU-20-012;VU;20;Compilation et livraison;Résultats des tests.
+VU-20-013;VU;20;Compilation et livraison;Commits et références GitHub.
+VU-21-001;VU;21;Priorités;Bibliothèques d'assets réellement intégrées.
+VU-21-002;VU;21;Priorités;Pipeline GLB fonctionnel.
+VU-21-003;VU;21;Priorités;Map Redline jouable.
+VU-21-004;VU;21;Priorités;Proportions correctes.
+VU-21-005;VU;21;Priorités;Animations principales.
+VU-21-006;VU;21;Priorités;Personnages visuellement cohérents.
+VU-21-007;VU;21;Priorités;Collisions.
+VU-21-008;VU;21;Priorités;Map Foundry complète.
+VU-21-009;VU;21;Priorités;Navigation des bots.
+VU-21-010;VU;21;Priorités;Animations de combat.
+VU-21-011;VU;21;Priorités;Matériaux et éclairages.
+VU-21-012;VU;21;Priorités;Sélection des maps.
+VU-21-013;VU;21;Priorités;Animations avancées.
+VU-21-014;VU;21;Priorités;Effets liquides.
+VU-21-015;VU;21;Priorités;Optimisations supplémentaires.
+VU-21-016;VU;21;Priorités;Catalogue enrichi.
+VU-21-017;VU;21;Priorités;Finitions visuelles.

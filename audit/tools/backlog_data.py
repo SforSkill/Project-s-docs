@@ -1,0 +1,121 @@
+"""Cross-cutting phase-2 tasks (hand-written). build_registry.py appends one
+task per registry line that is not done; those depend on these through
+`unblocks_domains`. Order = suggested execution order."""
+
+# Number of duplicates confirmed in DUPLICATION_REPORT.md.
+DUPLICATES = 7
+
+TASKS = [
+    {
+        "id": "X-P0-01", "title": "Mettre le serveur officiel à la version publiée (serveur v0.3.0, contenu v0.6.1, protocole 2)",
+        "types": ["not_deployed", "security"], "priority": "P0", "complexity": "S", "repos": ["server", "infra"],
+        "problem": "F1 : le seul serveur officiel refuse le client publié alpha.10.",
+        "depends_on": [], "unblocks_domains": ["B", "T"],
+        "acceptance": "un client alpha.10 rejoint le serveur officiel ; `projet-s-server --version` = 0.3.0 ; empreinte de contenu identique",
+        "expected_evidence": "sortie de --version sur le VPS, journal « Joueur a rejoint » avec un client alpha.10",
+        "note": "action sur la production : à faire par le propriétaire (l'agent n'a pas les droits root sur le VPS).",
+    },
+    {
+        "id": "X-P0-02", "title": "Réparer la capture « redline-vue-fps » du workflow Game content et republier le contenu du site",
+        "types": ["not_deployed"], "priority": "P0", "complexity": "S", "repos": ["website", "client"],
+        "problem": "F4 : contenu du site bloqué en 0.5.0 depuis alpha.9 (issues #14, #15), de_kovna absente.",
+        "depends_on": [], "unblocks_domains": ["C", "W", "P"],
+        "acceptance": "workflow Game content vert pour alpha.10 ; /en/maps/de_kovna → 200 ; facts.contentVersion = 0.6.1",
+        "expected_evidence": "run GitHub vert, PR game-content fusionnée, URL de production",
+    },
+    {
+        "id": "X-P0-03", "title": "Écrire le Steam ID (ou l'identifiant de compte) des joueurs dans l'en-tête des replays",
+        "types": ["absent", "data_missing"], "priority": "P0", "complexity": "M", "repos": ["protocol", "sim", "server", "client"],
+        "problem": "F3 : aucun match ne peut être relié à un compte ; espace joueur, hub et profils restent vides.",
+        "depends_on": ["X-P0-01"], "unblocks_domains": ["G", "N"],
+        "acceptance": "un match joué sur un serveur officiel produit un .psrp dont match.json contient players[].steam_id ; test de bout en bout",
+        "expected_evidence": "test d'intégration serveur + extrait de match.json réel",
+        "note": "sans le Core, l'identité vient d'une déclaration du client : non fiable pour un classement ; acceptable pour des statistiques privées.",
+    },
+    {
+        "id": "X-P0-04", "title": "Pipeline replay → ps-analyze → site (collecte, file de jobs, MATCHES_PATH)",
+        "types": ["absent"], "priority": "P0", "complexity": "M", "repos": ["server", "analytics", "website", "infra"],
+        "problem": "F3 : ps-analyze est lancé à la main ; aucun replay n'atteint le site.",
+        "depends_on": ["X-P0-03", "X-P1-01"], "unblocks_domains": ["D", "E", "F", "G", "J", "N", "O"],
+        "acceptance": "un match terminé sur le serveur officiel apparaît dans /app du joueur en moins de N minutes, sans intervention",
+        "expected_evidence": "journal du job, URL de production avec le match",
+    },
+    {
+        "id": "X-P0-05", "title": "Avertir sur /download tant que le serveur officiel est incompatible ; tenir COMPATIBILITY_MATRIX.md à jour",
+        "types": ["documentation"], "priority": "P0", "complexity": "S", "repos": ["website", "docs"],
+        "problem": "F1 et matrice arrêtée à 2026.11-alpha.1 malgré la règle d'AGENTS.md.",
+        "depends_on": [], "unblocks_domains": ["T"],
+        "acceptance": "matrice : client alpha.10 ↔ serveur v0.3.0 ↔ simulation v0.5.0 ↔ contenu v0.6.1 ↔ protocole 2",
+        "expected_evidence": "PR fusionnée",
+    },
+    {
+        "id": "X-P1-01", "title": "Aligner les versions : analytics et .wasm du site sur simulation v0.5.0 / contenu 0.6.1 ; lab sur les versions publiées",
+        "types": ["partial", "algorithm"], "priority": "P1", "complexity": "S", "repos": ["analytics", "website", "lab"],
+        "problem": "F6 : un replay du client publié n'est pas garanti analysable par analytics v0.4.0 ; le calculateur ne simule pas le jeu publié.",
+        "depends_on": [], "unblocks_domains": ["D", "P"],
+        "acceptance": "Cargo.toml d'analytics et engine.json du site citent simulation v0.5.0 ; goldens réenregistrés ; test de fidélité .wasm vert",
+        "expected_evidence": "PR + CI verte",
+    },
+    {
+        "id": "X-P1-02", "title": "Décider de l'indexation du site (SITE_INDEXABLE)",
+        "types": ["deployed_with_gap"], "priority": "P1", "complexity": "S", "repos": ["website"],
+        "problem": "F5 : tout le SEO est en place mais le site est en noindex et robots Disallow: /.",
+        "depends_on": [], "unblocks_domains": ["C"],
+        "acceptance": "décision écrite ; si indexation : robots.txt Allow + Sitemap, meta index",
+        "expected_evidence": "curl de robots.txt en production",
+        "note": "décision du propriétaire.",
+    },
+    {
+        "id": "X-P1-03", "title": "Core minimal : comptes, tickets signés, sessions, reconnexion",
+        "types": ["absent"], "priority": "P1", "complexity": "XL", "repos": ["core (nouveau)", "server", "protocol", "client"],
+        "problem": "F7 : rien de l'écosystème compétitif (MMR, files, rangs, équipes, API) ne peut exister sans lui.",
+        "depends_on": ["X-P0-01"], "unblocks_domains": ["B", "O", "U", "V", "X"],
+        "acceptance": "un serveur officiel refuse une connexion sans ticket valide ; ticket lié au match ; tests de contrat ps-core-protocol consommés",
+        "expected_evidence": "nouveau dépôt Project-s-core, CI, test de bout en bout client ↔ Core ↔ serveur",
+        "note": "création d'un dépôt : à valider par le propriétaire (docs/planned/core.md).",
+    },
+    {
+        "id": "X-P1-04", "title": "Supprimer la copie TypeScript de damage.rs (ballistics.ts) au profit du .wasm",
+        "types": ["duplicate"], "priority": "P2", "complexity": "S", "repos": ["website", "sim"],
+        "problem": "DUP-1 : deux implémentations des dégâts et de la pénétration.",
+        "depends_on": ["X-P1-01"], "unblocks_domains": [],
+        "acceptance": "WallbangCalculator appelle ps-weapons via WebAssembly ; ballistics.ts supprimé ou réduit à l'affichage",
+        "expected_evidence": "PR + test comparant 1 000 tirs natif/site",
+    },
+    {
+        "id": "X-P1-05", "title": "Remplacer ps-lab-netclient (copie de b586317) par la dépendance ps-netclient publiée",
+        "types": ["duplicate"], "priority": "P2", "complexity": "S", "repos": ["lab", "client"],
+        "problem": "DUP-2 : le labo mesure un client réseau figé, plus celui du jeu.",
+        "depends_on": [], "unblocks_domains": [],
+        "acceptance": "Project-s-lab dépend de ps-netclient par tag ; scénarios relancés",
+        "expected_evidence": "PR + résultats netlab",
+    },
+    {
+        "id": "X-P1-06", "title": "Une seule source de statut : ce registre ; roadmap du site, status.md, docs/planned et docs/audit y renvoient",
+        "types": ["duplicate", "documentation"], "priority": "P2", "complexity": "S", "repos": ["docs", "website", "client"],
+        "problem": "DUP-5 : six documents de statut divergents (status.md dit encore « cartes primitives »).",
+        "depends_on": [], "unblocks_domains": [],
+        "acceptance": "build_registry.py --check en CI de Project-s-docs ; les autres documents citent les identifiants du registre",
+        "expected_evidence": "PR",
+    },
+    {
+        "id": "X-P1-07", "title": "Tester robust::tolerance_map ; tests dédiés flash et molotov",
+        "types": ["tests_missing"], "priority": "P1", "complexity": "S", "repos": ["sim"],
+        "problem": "code sans test (R-006, A-016).", "depends_on": [], "unblocks_domains": [],
+        "acceptance": "tests avec valeurs calculées à la main", "expected_evidence": "PR + CI",
+    },
+    {
+        "id": "X-P1-08", "title": "Profil « Utility Specialist » du hub et widget lineups",
+        "types": ["absent"], "priority": "P2", "complexity": "S", "repos": ["website"],
+        "problem": "16 profils sur 17 (N-057) ; aucun widget lineup.", "depends_on": [], "unblocks_domains": [],
+        "acceptance": "presets.json contient utility ; HubTest couvre 17 profils", "expected_evidence": "PR + capture",
+    },
+    {
+        "id": "X-P2-01", "title": "Supprimer les branches fusionnées et archiver Projet-S-old",
+        "types": ["duplicate"], "priority": "P3", "complexity": "S", "repos": ["all"],
+        "problem": "DUP-6 : ≈30 branches distantes fusionnées ou abandonnées ; dépôt hérité privé.",
+        "depends_on": [], "unblocks_domains": [],
+        "acceptance": "seules main et les branches ouvertes restent", "expected_evidence": "liste des branches",
+        "note": "suppression de branches distantes : à confirmer par le propriétaire.",
+    },
+]

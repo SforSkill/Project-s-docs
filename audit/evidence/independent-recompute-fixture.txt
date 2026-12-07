@@ -1,0 +1,10 @@
+kill keys ['tick', 'round', 'killer', 'victim', 'assister', 'weapon', 'headshot', 'penetrated', 'team_kill', 'killer_side', 'victim_side', 'killer_pos', 'victim_pos', 'distance', 'victim_value', 'context']
+nrounds 6 round keys ['number', 'freeze_tick', 'live_tick', 'end_tick', 'winner', 'winner_squad', 'reason', 'mvp', 'squad0_side', 'score_after', 'roster']
+damage.json type list ['tick', 'round', 'attacker', 'victim', 'amount', 'group', 'team_damage']
+36 checks, 0 mismatches, players=4
+validation: {"checks": [{"name": "complete_file", "ok": true, "detail": "every frame checksum is valid"}, {"name": "counters_match_simulation", "ok": true, "detail": "kills, deaths, assists, headshots and damage of 4 players"}, {"name": "score_matches_rounds", "ok": true, "detail": "round winners [2, 3], final 
+quality: {"version": "0.1", "issues": [{"code": "bots_only", "severity": "exclude", "detail": "aucun humain"}, {"code": "unfinished", "severity": "exclude", "detail": "match non termin\u00e9"}], "stats": true, "population": false, "population_pids": []}
+Bot 1 damage stats 461 sum damage.json 461 | taken 381 381
+Bot 2 damage stats 662 sum damage.json 662 | taken 357 357
+Bot 3 damage stats 196 sum damage.json 196 | taken 577 577
+Bot 4 damage stats 296 sum damage.json 296 | taken 300 300
