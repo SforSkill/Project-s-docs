@@ -16,6 +16,41 @@ Cette branche (`to-do`) est la seule liste du travail restant de l'écosystème 
 - **Liste globale** : les fonctionnalités absentes du [Master Feature Registry](https://github.com/SforSkill/Project-s-docs/tree/main/audit) restent suivies dans le registre (`audit/AUDIT_SUMMARY.md`). Ce fichier liste le travail concret qui reste, chantier par chantier.
 - **Dépôt public** : pas de secrets, pas de mots de passe, pas d'extraits de dépôts privés.
 
+## Phase 1/5, jeu, Core, matchmaking et infrastructure (état au 7 décembre 2026)
+
+Journal : [docs/phase1/JOURNAL.md](https://github.com/SforSkill/Project-s-docs/blob/phase1/game-core-infra/docs/phase1/JOURNAL.md) (PR Project-s-docs#11).
+
+### À fusionner et à publier (propriétaire)
+
+- [ ] Project-s-protocol#5 (allocation, présence) → ps-core-protocol v0.2.0. Ensuite, retirer l'épinglage `rev = 4d437cd` du serveur et du Core.
+- [ ] Project-s-simulation : taguer `ClientMsg::Authenticate` (5327d81, PR de release #17).
+- [ ] Project-s-server#17 (tickets, lien Core) → v0.4.0 (PR de release #16).
+- [ ] Project-s-docs#11, puis passer `releases/2026.12-alpha.1.toml` de `draft` à publiée, avec les tags.
+- [ ] Project-S#40 (le client transmet le ticket).
+- [ ] Project-s-core : ouvrir au dépôt privé les secrets de l'App Release Please (« appId option is required »), comme pour lab et infra. C'est un changement de droits, à faire par le propriétaire.
+
+### Core : non fait
+
+- [ ] **PostgreSQL** : le Core tourne sur un journal JSONL à écrivain unique (ADR 0001 de Project-s-core). Le passage se fera quand la charge ou la haute disponibilité l'exigeront.
+- [ ] **Instantanés du journal** : le démarrage rejoue tout le journal, et sa durée croît avec l'historique.
+- [ ] **Limites de débit** dans le Core lui-même : aujourd'hui, elles ne sont qu'au reverse proxy (`docs/deployment.md` de Project-s-core).
+- [ ] **Service `core` dans l'infra** (compose ou Kubernetes de Project-s-infra), avec réseau privé vers les serveurs de jeu : le lien serveur ↔ Core est en HTTP sans TLS.
+- [ ] **Limites connues** de sécurité, listées dans `SECURITY.md` de Project-s-core (privé). À traiter avant l'ouverture au public.
+- [ ] **RetireServer** : l'état le gère, mais aucune route de l'API ne l'expose.
+
+### Client et site
+
+- [ ] Le client parle au Core : code d'appareil, file, acceptation, ticket. Seul Project-S#40 (transmission du ticket) existe.
+- [ ] Site : approbation du code d'appareil après la connexion Steam (`POST /v1/service/*`), classement public.
+- [ ] X-P0-05 : avertissement sur /download (client et serveur officiel incompatibles, fait F1 du registre).
+
+### Reste du périmètre de la phase 1
+
+- [ ] Domaine A (jeu et moteur), domaine Y (environnement créatif), reste du domaine Z, benchmarks à 128 Hz.
+- [ ] X-P1-05, X-P1-06.
+- [ ] X-P2-01 : archive un dépôt. C'est une action destructive, à confirmer par le propriétaire.
+- [ ] Smoke test `tools/smoke_core_server.py` en CI : il faut publier les binaires du Core (dépôt privé).
+
 ## Phase 2/5, Ultimate Analytics Engine (état au 7 décembre 2026)
 
 ### À fusionner et à publier
