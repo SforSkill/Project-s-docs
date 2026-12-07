@@ -76,30 +76,18 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 
 ## D — Ultimate Analytics Engine
 
-**Absent** (15)
+**Absent** (6)
 
-- `D-004` Flick — détection non écrite
-- `D-005` Tracking — aim/tracking : 3 planned
 - `D-009` Positioning — nécessite une représentation de carte (zones, navmesh)
-- `D-016` Game Sense — dépend de l'Information State Engine
-- `D-017` Decision Making — decision/rotation, decision/counterfactual planned
-- `D-018` Awareness — aucune donnée audio dans le replay
-- `D-019` Space Creation — space : 3 planned
-- `D-020` Teamplay — teamplay : 3 planned
 - `D-021` Communication — aucun canal instrumenté
-- `D-022` Objectives — les événements bombe existent (match.json bomb)
 - `D-023` Adaptability — adaptability : 2 planned
 - `D-024` Predictability — adaptability/predictability planned
-- `D-026` Win Impact — dépend de xR / WPA
 - `D-027` Technical Performance — technical : 4 planned ; pas de télémétrie client dans le replay
 - `D-028` Learning & Progression — progression : 2 planned
 
-**Partiel ou code seul** (4)
+**Partiel ou code seul** (1)
 
-- `D-007` Recoil — compensation non mesurée
-- `D-012` Trading — UA §20 : fenêtre dynamique et faisabilité
-- `D-015` Clutch — clutch : 2 tested, 2 planned (xC)
-- `D-031` Couverture 300–500 métriques — il manque au moins 207 métriques calculées pour le seuil bas
+- `D-031` Couverture 300–500 métriques — il manque au moins 49 déclarations ; zones de carte et télémétrie client nécessaires
 
 **En production sans données réelles** (15)
 
@@ -107,74 +95,61 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 - `D-002` Aim — précision (premier tir, tête, précision) — aim/precision 5 tested, 2 planned
 - `D-003` Acquisition (réaction, temps jusqu'aux dégâts) — seuils non calibrés (F8)
 - `D-006` Crosshair Placement — pré-visée sans modèle de visibilité complet
-- `D-007` Recoil — compensation non mesurée
+- `D-007` Recoil — F10 ; aim::shot_errors, sprays : compensation, vertical/horizontal, surcompensation, transferts
 - `D-008` Movement — peek et routes non mesurés
-- `D-010` Duel Efficiency — duels : 2 experimental, 5 planned (xD)
+- `D-010` Duel Efficiency — modèle experimental : 200 matchs humains requis (F8)
 - `D-011` Opening — opening/entry 4 tested
-- `D-012` Trading — UA §20 : fenêtre dynamique et faisabilité
+- `D-012` Trading — F10 ; réaction à l'échange censurée, faisabilité par ligne de vue
 - `D-013` Utility — fumée : aucune métrique calculée
 - `D-014` Economy — economy : 7 tested, 2 planned ; correctif money_spent=0 (analytics#2)
-- `D-015` Clutch — clutch : 2 tested, 2 planned (xC)
+- `D-015` Clutch — modèle win experimental (F8)
 - `D-025` Consistency — general/consistency 2 tested
 - `D-029` Contexte des kills (distance, pénétration, fumée, flash) — kills : 10 tested
 - `D-030` Usage des armes — weapons/usage 2 tested
 
-**Non calibré ou en attente de données humaines** (3)
+**Non calibré ou en attente de données humaines** (15)
 
 - `D-003` Acquisition (réaction, temps jusqu'aux dégâts) — seuils non calibrés (F8)
+- `D-004` Flick — seuils non calibrés (F8)
+- `D-005` Tracking — seuils non calibrés (F8)
 - `D-006` Crosshair Placement — pré-visée sans modèle de visibilité complet
-- `D-010` Duel Efficiency — duels : 2 experimental, 5 planned (xD)
+- `D-007` Recoil — F10 ; aim::shot_errors, sprays : compensation, vertical/horizontal, surcompensation, transferts
+- `D-010` Duel Efficiency — modèle experimental : 200 matchs humains requis (F8)
+- `D-012` Trading — F10 ; réaction à l'échange censurée, faisabilité par ligne de vue
+- `D-015` Clutch — modèle win experimental (F8)
+- `D-016` Game Sense — hypothèse d'information partagée non vérifiable
+- `D-017` Decision Making — contrefactuel joueur non branché (F8)
+- `D-018` Awareness — F10 ; info.rs : son reconstitué depuis les portées du serveur ; causes « awareness »
+- `D-019` Space Creation — navmesh absente
+- `D-020` Teamplay — F10 ; TIS (tactics::interference), non accusatoire
+- `D-022` Objectives — F10 ; poses, désamorçages, post-plant
+- `D-026` Win Impact — modèle win experimental (F8)
 
-**Implémenté sans aucun test** (15)
+**Implémenté sans aucun test** (5)
 
-- `D-004` Flick — détection non écrite
-- `D-005` Tracking — aim/tracking : 3 planned
 - `D-009` Positioning — nécessite une représentation de carte (zones, navmesh)
-- `D-016` Game Sense — dépend de l'Information State Engine
-- `D-017` Decision Making — decision/rotation, decision/counterfactual planned
-- `D-018` Awareness — aucune donnée audio dans le replay
-- `D-019` Space Creation — space : 3 planned
-- `D-020` Teamplay — teamplay : 3 planned
-- `D-022` Objectives — les événements bombe existent (match.json bomb)
 - `D-023` Adaptability — adaptability : 2 planned
 - `D-024` Predictability — adaptability/predictability planned
-- `D-026` Win Impact — dépend de xR / WPA
 - `D-027` Technical Performance — technical : 4 planned ; pas de télémétrie client dans le replay
 - `D-028` Learning & Progression — progression : 2 planned
-- `D-031` Couverture 300–500 métriques — il manque au moins 207 métriques calculées pour le seuil bas
 
 ## E — Algorithmes propriétaires
 
-**Absent** (17)
+**Absent** (7)
 
-- `E-002` Model Registry — 0 occurrence
 - `E-004` Feature Store — 0 occurrence ; calcul mutualisé = collect.rs par tick
-- `E-011` Flick Detection — aim/flick planned
-- `E-012` Tracking (algorithme) — aucun code trouvé dans les 15 dépôts
 - `E-015` Positioning Intelligence — aucune zone ni navmesh
-- `E-018` Space Creation (algorithme) — aucun code trouvé dans les 15 dépôts
-- `E-021` Information State Engine — aucun code trouvé dans les 15 dépôts
-- `E-022` Decision Intelligence — aucun code trouvé dans les 15 dépôts
-- `E-024` Death Cause Analysis — death_analysis/causes planned
 - `E-025` Adaptability Engine — aucun code trouvé dans les 15 dépôts
-- `E-026` Teamplay Intelligence — aucun code trouvé dans les 15 dépôts
 - `E-027` Learning Engine — aucun code trouvé dans les 15 dépôts
 - `E-028` Technical Performance Engine — pas de FPS, ping ni pertes dans le replay
 - `E-030` Normalisation contextuelle — aucune normalisation par carte, rôle ou rang
 - `E-034` Gestion du cold start — 0 occurrence
-- `E-035` Détection des dérives — aucun code trouvé dans les 15 dépôts
-- `E-036` Protection contre le farming — règle bots_are_test_data seulement
 
-**Partiel ou code seul** (8)
+**Partiel ou code seul** (3)
 
-- `E-007` Visibility Engine (analytics) — pas de visibilité perceptive (fumée, flash, FOV) unifiée
-- `E-009` Interaction Detection Engine — kills, trades, clutch, openings ; peek, rotation, utilisation d'équipement non
-- `E-010` Aim Reconstruction — detail.rs (erreur angulaire par tir) ; ShotAnalyzer
-- `E-013` Recoil Reconstruction — compensation idéale vs réelle non calculée
-- `E-017` Trading Intelligence — fenêtre fixe
+- `E-007` Visibility Engine (analytics) — fumée et FOV perceptif non pris en compte
 - `E-019` Utility Intelligence — flash : ennemis aveuglés, durée ; fumée non analysée
 - `E-020` Economy Intelligence — economy/decisions planned
-- `E-033` Reprocessing historique — aucun job de retraitement
 
 **En production sans données réelles** (17)
 
@@ -182,34 +157,40 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 - `E-003` Widget Registry — aucun type lineup ni expérience
 - `E-005` Data Quality Engine — pas de quarantaine
 - `E-006` Data Lineage — non exploité par le site
-- `E-007` Visibility Engine (analytics) — pas de visibilité perceptive (fumée, flash, FOV) unifiée
+- `E-007` Visibility Engine (analytics) — fumée et FOV perceptif non pris en compte
 - `E-008` Reconstruction temporelle — re-simulation tick à tick (collect.rs) ; final_state_hash vérifié
-- `E-009` Interaction Detection Engine — kills, trades, clutch, openings ; peek, rotation, utilisation d'équipement non
-- `E-010` Aim Reconstruction — detail.rs (erreur angulaire par tir) ; ShotAnalyzer
-- `E-013` Recoil Reconstruction — compensation idéale vs réelle non calculée
+- `E-009` Interaction Detection Engine — peek et rotation non détectés
+- `E-010` Aim Reconstruction — F10 ; aim.rs, atan2, décomposition visée/recul/dispersion (ShotError) ; tests advanced.rs
+- `E-013` Recoil Reconstruction — F10 ; compensation idéale vs réelle (aim::sprays)
 - `E-014` Movement Analytics — movement 12 tested
-- `E-016` Duel Detection — duels/outcome experimental
-- `E-017` Trading Intelligence — fenêtre fixe
+- `E-016` Duel Detection — F10 ; duel.rs ; test duel_winners_killed_the_other
+- `E-017` Trading Intelligence — F10 ; faisabilité de l'échange par ligne de vue
 - `E-019` Utility Intelligence — flash : ennemis aveuglés, durée ; fumée non analysée
 - `E-020` Economy Intelligence — economy/decisions planned
 - `E-023` Counterfactual Analysis — bots uniquement
 - `E-029` Query Planner — agrégation PHP à la requête
 - `E-031` Intervalles d'incertitude — inference.rs ; App\Stats\Inference ; vecteurs partagés tests/vectors/inference.json
 
-**Non calibré ou en attente de données humaines** (3)
+**Non calibré ou en attente de données humaines** (14)
 
-- `E-016` Duel Detection — duels/outcome experimental
+- `E-002` Model Registry — drift ; statut affiché sur la page de match
+- `E-009` Interaction Detection Engine — peek et rotation non détectés
+- `E-011` Flick Detection — seuils non calibrés
+- `E-012` Tracking (algorithme) — F10 ; aim::tracking
+- `E-017` Trading Intelligence — F10 ; faisabilité de l'échange par ligne de vue
+- `E-018` Space Creation (algorithme) — navmesh absente
+- `E-021` Information State Engine — F10 ; info.rs InfoIndex
+- `E-022` Decision Intelligence — F8
 - `E-023` Counterfactual Analysis — bots uniquement
-- `E-032` Calibration — F8
-
-**Implémenté sans aucun test** (2)
-
-- `E-024` Death Cause Analysis — death_analysis/causes planned
-- `E-032` Calibration — F8
+- `E-024` Death Cause Analysis — confiance = force de règle, non calibrée
+- `E-026` Teamplay Intelligence — F10 ; TIS
+- `E-032` Calibration — aucune donnée humaine (F8)
+- `E-035` Détection des dérives — F10 ; models drift (PSI, Brier)
+- `E-036` Protection contre le farming — F10 ; S-Rating 0.2 : kill de farm = 0,5 ; identité vérifiée requise pour l'officiel
 
 ## F — Scores et modèles
 
-**Absent** (21)
+**Absent** (13)
 
 - `F-002` S-Aim — rating/components planned
 - `F-003` S-Movement — aucun code trouvé dans les 15 dépôts
@@ -224,42 +205,29 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 - `F-012` S-Adapt — aucun code trouvé dans les 15 dépôts
 - `F-013` S-Consistency — aucun code trouvé dans les 15 dépôts
 - `F-014` S-Growth — aucun code trouvé dans les 15 dépôts
-- `F-015` Expected Duel — xD — F8
-- `F-016` Expected Round — xR — F8
-- `F-017` Expected Clutch — xC — F8
-- `F-018` Win Probability Added — WPA — F8
-- `F-019` Duel Above Expected — DAE — dépend de xD
-- `F-020` Teammate Interference Score — TIS — teamplay/interference planned
-- `F-021` Decision Regret — DR — decision/counterfactual planned
-- `F-022` Death Cause Analysis — DCA — death_analysis/causes planned
 
 **En production sans données réelles** (1)
 
-- `F-001` S-Rating — références (KPR 0,68, ADR 75…) non calibrées ; composantes kills, survie, dégâts non bornées
+- `F-001` S-Rating — poids non ajustés (F8)
 
-**Non calibré ou en attente de données humaines** (1)
+**Non calibré ou en attente de données humaines** (9)
 
-- `F-001` S-Rating — références (KPR 0,68, ADR 75…) non calibrées ; composantes kills, survie, dégâts non bornées
-
-**Implémenté sans aucun test** (7)
-
-- `F-015` Expected Duel — xD — F8
-- `F-016` Expected Round — xR — F8
-- `F-017` Expected Clutch — xC — F8
-- `F-018` Win Probability Added — WPA — F8
-- `F-020` Teammate Interference Score — TIS — teamplay/interference planned
-- `F-021` Decision Regret — DR — decision/counterfactual planned
-- `F-022` Death Cause Analysis — DCA — death_analysis/causes planned
+- `F-001` S-Rating — poids non ajustés (F8)
+- `F-015` Expected Duel — xD — experimental (bots)
+- `F-016` Expected Round — xR — experimental (bots)
+- `F-017` Expected Clutch — xC — experimental (bots)
+- `F-018` Win Probability Added — WPA — experimental (bots)
+- `F-019` Duel Above Expected — DAE — experimental (bots)
+- `F-020` Teammate Interference Score — TIS — F10 ; tactics::interference ; n'accuse personne
+- `F-021` Decision Regret — DR — F8
+- `F-022` Death Cause Analysis — DCA — F10 ; 10 facteurs avec preuves
 
 ## G — Profils et analyses des matchs
 
-**Absent** (5)
+**Absent** (2)
 
 - `G-005` Radar de compétences — 0 occurrence
 - `G-007` Records — aucun code trouvé dans les 15 dépôts
-- `G-011` Heatmaps — 0 occurrence
-- `G-012` Matrice des duels — les données existent (kills killer/victim)
-- `G-013` Probabilité de victoire — dépend de xR / WPA
 
 **Partiel ou code seul** (5)
 
@@ -284,6 +252,11 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 - `G-016` Highlights — pas de clip
 - `G-017` Liens vers les événements sources — pas d'URL partageable par événement
 - `G-018` Page de match publique (vitrine) — aucun match en production (example=null)
+
+**Non calibré ou en attente de données humaines** (2)
+
+- `G-011` Heatmaps — F10 ; cellules comptées par l'analyse, rendues en SVG (MatchAdvanced.tsx)
+- `G-013` Probabilité de victoire — experimental (bots)
 
 **Implémenté sans aucun test** (1)
 
@@ -599,20 +572,11 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 
 ## O — Meta Analytics
 
-**Absent** (14)
+**Absent** (5)
 
-- `O-001` Statistiques globales — dépend de données réelles (F3)
-- `O-002` Statistiques des armes — weapons/usage par joueur seulement
-- `O-003` Statistiques des maps — aucun code trouvé dans les 15 dépôts
-- `O-004` Statistiques des équipements — aucun code trouvé dans les 15 dépôts
-- `O-005` Statistiques des positions — aucun code trouvé dans les 15 dépôts
 - `O-006` Statistiques des stratégies — aucun code trouvé dans les 15 dépôts
 - `O-008` Statistiques par rôle — aucun code trouvé dans les 15 dépôts
-- `O-009` Statistiques par côté — aucun code trouvé dans les 15 dépôts
-- `O-010` Tendances — aucun code trouvé dans les 15 dépôts
-- `O-011` Comparaisons entre patchs — aucun code trouvé dans les 15 dépôts
 - `O-013` Classements (meta) — aucun code trouvé dans les 15 dépôts
-- `O-014` Heatmaps communautaires — aucun code trouvé dans les 15 dépôts
 - `O-015` Explorateur statistique avancé — aucun code trouvé dans les 15 dépôts
 - `O-016` Dashboard d'équilibrage pour les développeurs — aucun code trouvé dans les 15 dépôts
 
@@ -620,6 +584,21 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 
 - `O-007` Statistiques par rang — pas de rangs (domaine B)
 - `O-012` Comparaisons entre saisons — pas de saisons (domaine B)
+
+**Partiel ou code seul** (3)
+
+- `O-005` Statistiques des positions — non affiché ; pas de zones
+- `O-011` Comparaisons entre patchs — pas de taux par version
+- `O-014` Heatmaps communautaires — non affichées
+
+**Non calibré ou en attente de données humaines** (6)
+
+- `O-001` Statistiques globales — aucune donnée réelle (F3)
+- `O-002` Statistiques des armes — F10 ; part des kills, HS, précision, dégâts par tir, avec intervalles groupés
+- `O-003` Statistiques des maps — F10 ; victoires attaque, poses, post-plant par carte
+- `O-004` Statistiques des équipements — F10 ; confrontations d'achats, courbe d'écart d'équipement
+- `O-009` Statistiques par côté — F10 ; victoires de l'attaque par carte et global
+- `O-010` Tendances — F10 ; volumes par mois
 
 ## P — Smart Lineup Engine
 

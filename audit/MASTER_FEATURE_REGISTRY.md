@@ -20,6 +20,7 @@ Fichier généré par `python audit/tools/build_registry.py` : ne pas éditer à
 | F7 | Le Core (comptes, sessions, matchmaking, classement) n'existe pas : docs/planned/core.md. ps-core-protocol (446 lignes, 9 modules de types) n'a aucun consommateur hors de ses propres tests. |
 | F8 | Aucun joueur humain, aucun match humain enregistré pour l'analyse : tous les tests et fixtures sont des matchs de bots. |
 | F9 | Registre de métriques (Project-s-analytics registry.rs, catalogue v3) : 170 métriques, 82 tested, 11 experimental, 77 planned. |
+| F10 | Phase 2 (mise à jour du 07/12/2026, PR brouillon non fusionnées : analytics#7, website#16, server#15, Project-S#40) : analyse v4, 251 métriques (82 tested, 113 experimental, 22 needs_data, 34 planned) ; moteurs aim.rs, duel.rs, winprob.rs, info.rs, tactics.rs, models.rs, meta.rs ; tests tests/advanced.rs ; ingestion de bout en bout et retraitement 24/24 sur 24 matchs de bots simulés ; modèles win/duel experimental (bots). Rien n'est déployé. |
 
 ## Sources
 
@@ -41,10 +42,10 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | A — Jeu et moteur | 33 | 32 | 24 | 33 | 33 | 0 | 0 |
 | B — Netcode et matchmaking | 31 | 10 | 8 | 19 | 11 | 0 | 12 |
 | C — Site officiel | 31 | 20 | 16 | 21 | 22 | 0 | 8 |
-| D — Ultimate Analytics Engine | 31 | 13 | 7 | 15 | 0 | 0 | 15 |
-| E — Algorithmes propriétaires | 36 | 11 | 8 | 18 | 0 | 0 | 17 |
-| F — Scores et modèles | 22 | 1 | 1 | 1 | 0 | 0 | 21 |
-| G — Profils et analyses des matchs | 18 | 8 | 7 | 12 | 0 | 0 | 5 |
+| D — Ultimate Analytics Engine | 31 | 23 | 16 | 25 | 0 | 0 | 6 |
+| E — Algorithmes propriétaires | 36 | 26 | 14 | 29 | 0 | 0 | 7 |
+| F — Scores et modèles | 22 | 8 | 7 | 9 | 0 | 0 | 13 |
+| G — Profils et analyses des matchs | 18 | 11 | 10 | 15 | 0 | 0 | 2 |
 | H — Replays | 34 | 11 | 6 | 11 | 3 | 0 | 17 |
 | I — Replay & Retry | 13 | 5 | 3 | 4 | 0 | 0 | 7 |
 | J — Coaching | 14 | 1 | 1 | 5 | 0 | 0 | 8 |
@@ -52,7 +53,7 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | L — Project S Lab | 12 | 4 | 0 | 4 | 0 | 0 | 7 |
 | M — Player DNA, Role Intelligence et Skill Tree | 18 | 3 | 0 | 8 | 0 | 0 | 8 |
 | N — Personal Hub | 54 | 44 | 38 | 45 | 0 | 0 | 8 |
-| O — Meta Analytics | 16 | 0 | 0 | 0 | 0 | 0 | 14 |
+| O — Meta Analytics | 16 | 6 | 5 | 9 | 0 | 0 | 5 |
 | P — Smart Lineup Engine | 33 | 26 | 24 | 28 | 28 | 0 | 5 |
 | Q — Smart Landmark Engine | 24 | 6 | 3 | 13 | 13 | 0 | 11 |
 | R — Robustness Engine | 15 | 9 | 5 | 9 | 9 | 0 | 3 |
@@ -64,19 +65,19 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | X — Developer Platform | 14 | 1 | 0 | 1 | 1 | 0 | 13 |
 | Y — Environnement créatif | 18 | 14 | 4 | 15 | 4 | 0 | 3 |
 | Z — Architecture et qualité technique | 26 | 17 | 12 | 20 | 21 | 0 | 5 |
-| **Total** | **635** | **253** | **180** | **313** | **172** | **0** | **294** |
+| **Total** | **635** | **294** | **209** | **354** | **172** | **0** | **255** |
 
 | Statut | Exigences |
 |---|---:|
-| ABSENT | 294 |
-| PARTIAL | 101 |
+| ABSENT | 255 |
+| PARTIAL | 96 |
 | CODE_ONLY | 10 |
 | FRONTEND_READY | 10 |
 | INTEGRATED | 7 |
-| TESTED | 94 |
+| TESTED | 99 |
 | DEPLOYED | 94 |
-| EXPERIMENTAL | 9 |
-| DATA_REQUIRED | 12 |
+| EXPERIMENTAL | 36 |
+| DATA_REQUIRED | 24 |
 | BLOCKED | 4 |
 | NOT_APPLICABLE | 1 |
 
@@ -196,82 +197,82 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 |---|---|---|---|---|---|---|---|
 | D-001 | Statistiques générales (K, D, A, ADR, KAST, HS %, K/D, survie, MVP) | TESTED | `221F1` | analytics, website | general 24/24 tested (F9) ; recalcul indépendant de 36 valeurs sur la fixture, 0 écart (evidence/independent-recompute-fixture.txt) | aucune donnée réelle en production (F3) | P0 |
 | D-002 | Aim — précision (premier tir, tête, précision) | TESTED | `221F1` | analytics | aim/precision 5 tested, 2 planned | — | P1 |
-| D-003 | Acquisition (réaction, temps jusqu'aux dégâts) | EXPERIMENTAL | `211F1` | analytics | aim/acquisition 4 experimental, 3 planned | seuils non calibrés (F8) | P1 |
-| D-004 | Flick | ABSENT | `10000` | analytics | aim/flick : 6 planned, 0 calculée | détection non écrite | P1 |
-| D-005 | Tracking | ABSENT | `10000` | analytics | aim/tracking : 3 planned | — | P1 |
+| D-003 | Acquisition (réaction, temps jusqu'aux dégâts) | EXPERIMENTAL | `222F1` | analytics | F10 ; aim.rs engagements, médiane de Kaplan–Meier (temps censurés) | seuils non calibrés (F8) | P1 |
+| D-004 | Flick | EXPERIMENTAL | `22201` | analytics, website | F10 ; aim::flicks (300/60 °/s), dépassement/arrêt court ; tests aim::tests | seuils non calibrés (F8) | P1 |
+| D-005 | Tracking | EXPERIMENTAL | `22201` | analytics | F10 ; aim::tracking (retard par décalage optimal, micro-ajustements) | seuils non calibrés (F8) | P1 |
 | D-006 | Crosshair Placement | EXPERIMENTAL | `211F1` | analytics | crosshair : 4 tested, 3 experimental, 3 planned | pré-visée sans modèle de visibilité complet | P1 |
-| D-007 | Recoil | PARTIAL | `111F1` | analytics, website | recoil : 2 tested, 6 planned ; ShotAnalyzer | compensation non mesurée | P2 |
+| D-007 | Recoil | EXPERIMENTAL | `222F1` | analytics | F10 ; aim::shot_errors, sprays : compensation, vertical/horizontal, surcompensation, transferts | — | P2 |
 | D-008 | Movement | TESTED | `221F1` | analytics | movement : 12 tested, 1 experimental, 4 planned | peek et routes non mesurés | P1 |
 | D-009 | Positioning | ABSENT | `10000` | analytics | positioning : 6 planned | nécessite une représentation de carte (zones, navmesh) | P2 |
-| D-010 | Duel Efficiency | EXPERIMENTAL | `111F1` | analytics | duels : 2 experimental, 5 planned (xD) | — | P1 |
+| D-010 | Duel Efficiency | DATA_REQUIRED | `222F1` | analytics, website | F10 ; duel.rs (duels, matrice), xD/DAE avec modèle duel | modèle experimental : 200 matchs humains requis (F8) | P1 |
 | D-011 | Opening | TESTED | `221F1` | analytics | opening/entry 4 tested | — | P1 |
-| D-012 | Trading | PARTIAL | `211F1` | analytics | trading : 2 tested (fenêtre fixe), 4 planned | UA §20 : fenêtre dynamique et faisabilité | P2 |
+| D-012 | Trading | EXPERIMENTAL | `222F1` | analytics | F10 ; réaction à l'échange censurée, faisabilité par ligne de vue | — | P2 |
 | D-013 | Utility | TESTED | `211F1` | analytics | utility : 7 tested, 3 planned | fumée : aucune métrique calculée | P1 |
 | D-014 | Economy | TESTED | `211F1` | analytics | economy : 7 tested, 2 planned ; correctif money_spent=0 (analytics#2) | — | P1 |
-| D-015 | Clutch | PARTIAL | `211F1` | analytics | clutch : 2 tested, 2 planned (xC) | — | P1 |
-| D-016 | Game Sense | ABSENT | `10000` | analytics | awareness et decision : 4 planned | dépend de l'Information State Engine | P2 |
-| D-017 | Decision Making | ABSENT | `10000` | analytics | decision/rotation, decision/counterfactual planned | — | P2 |
-| D-018 | Awareness | ABSENT | `10000` | analytics | awareness/audio, awareness/threats planned | aucune donnée audio dans le replay | P2 |
-| D-019 | Space Creation | ABSENT | `10000` | analytics | space : 3 planned | — | P2 |
-| D-020 | Teamplay | ABSENT | `10000` | analytics | teamplay : 3 planned | — | P2 |
+| D-015 | Clutch | DATA_REQUIRED | `222F1` | analytics | F10 ; winprob::expected_clutches (xC) | modèle win experimental (F8) | P1 |
+| D-016 | Game Sense | EXPERIMENTAL | `21201` | analytics | F10 ; info.rs (vu, mémoire 3 s, équipe 2 s, son) | hypothèse d'information partagée non vérifiable | P2 |
+| D-017 | Decision Making | DATA_REQUIRED | `11101` | analytics | F10 ; menaces ignorées, décisions évaluées par modèle limité ; Decision Regret « indéterminé » sans données | contrefactuel joueur non branché (F8) | P2 |
+| D-018 | Awareness | EXPERIMENTAL | `21201` | analytics | F10 ; info.rs : son reconstitué depuis les portées du serveur ; causes « awareness » | — | P2 |
+| D-019 | Space Creation | EXPERIMENTAL | `11101` | analytics | F10 ; tactics::space (sans zones) | navmesh absente | P2 |
+| D-020 | Teamplay | EXPERIMENTAL | `22201` | analytics, website | F10 ; TIS (tactics::interference), non accusatoire | — | P2 |
 | D-021 | Communication | ABSENT | `00000` | — | teamplay/comms planned ; ni chat vocal ni ping dans le jeu | aucun canal instrumenté | P3 |
-| D-022 | Objectives | ABSENT | `10000` | analytics | objective/bomb 2 planned | les événements bombe existent (match.json bomb) | P1 |
+| D-022 | Objectives | EXPERIMENTAL | `21201` | analytics | F10 ; poses, désamorçages, post-plant | — | P1 |
 | D-023 | Adaptability | ABSENT | `10000` | analytics | adaptability : 2 planned | — | P3 |
 | D-024 | Predictability | ABSENT | `10000` | analytics | adaptability/predictability planned | — | P3 |
 | D-025 | Consistency | TESTED | `221F1` | analytics | general/consistency 2 tested | — | P1 |
-| D-026 | Win Impact | ABSENT | `10000` | analytics | impact/wpa : 4 planned | dépend de xR / WPA | P2 |
+| D-026 | Win Impact | DATA_REQUIRED | `22201` | analytics, website | F10 ; WPA conservée (Shapley exact), test wpa_is_conserved_round_by_round | modèle win experimental (F8) | P2 |
 | D-027 | Technical Performance | ABSENT | `10000` | analytics | technical : 4 planned ; pas de télémétrie client dans le replay | — | P2 |
 | D-028 | Learning & Progression | ABSENT | `10000` | analytics | progression : 2 planned | — | P2 |
 | D-029 | Contexte des kills (distance, pénétration, fumée, flash) | TESTED | `221F1` | analytics | kills : 10 tested | — | P1 |
 | D-030 | Usage des armes | TESTED | `221F1` | analytics | weapons/usage 2 tested | — | P1 |
-| D-031 | Couverture 300–500 métriques | PARTIAL | `10000` | analytics | F9 : 93 calculées (82 + 11) sur 170 déclarées | il manque au moins 207 métriques calculées pour le seuil bas | P1 |
+| D-031 | Couverture 300–500 métriques | PARTIAL | `21100` | analytics | F10 : 217 calculées sur 251 déclarées, sans doublon | il manque au moins 49 déclarations ; zones de carte et télémétrie client nécessaires | P1 |
 
 ### E — Algorithmes propriétaires
 
 | Id | Fonctionnalité | Statut | IGTDV | Dépôts | Preuve | Écart | Prio |
 |---|---|---|---|---|---|---|---|
 | E-001 | Metric Registry | TESTED | `221F1` | analytics, website | registry.rs (2 253 lignes) ; catalog.json ; App\Stats\Catalog ; 0 identifiant dupliqué | — | P1 |
-| E-002 | Model Registry | ABSENT | `00000` | — | 0 occurrence | — | P2 |
+| E-002 | Model Registry | EXPERIMENTAL | `22201` | analytics, website | F10 ; models.rs (data_required/experimental/validated), ps-analyze models fit | drift ; statut affiché sur la page de match | M |
 | E-003 | Widget Registry | TESTED | `221F1` | website | resources/hub/widgets.json (11 types) ; App\Hub\WidgetRegistry ; HubTest | aucun type lineup ni expérience | P2 |
 | E-004 | Feature Store | ABSENT | `00000` | — | 0 occurrence ; calcul mutualisé = collect.rs par tick | — | P3 |
 | E-005 | Data Quality Engine | TESTED | `221F1` | analytics, website | quality.rs ; data_quality_rules ; affiché (MatchIntelligence) | pas de quarantaine | P2 |
 | E-006 | Data Lineage | TESTED | `211F0` | analytics | lineage_finds_stale_analyses ; champ lineage de match.json | non exploité par le site | P2 |
-| E-007 | Visibility Engine (analytics) | PARTIAL | `111F1` | analytics, sim | sightings.json depuis sim.visible (LOS) ; doublon partiel avec ps-visibility | pas de visibilité perceptive (fumée, flash, FOV) unifiée | P2 |
+| E-007 | Visibility Engine (analytics) | PARTIAL | `211F1` | analytics, sim | F10 ; info.rs unifie vue, mémoire, son | fumée et FOV perceptif non pris en compte | P2 |
 | E-008 | Reconstruction temporelle | TESTED | `222F1` | analytics, sim | re-simulation tick à tick (collect.rs) ; final_state_hash vérifié | — | P2 |
-| E-009 | Interaction Detection Engine | PARTIAL | `111F1` | analytics | kills, trades, clutch, openings ; peek, rotation, utilisation d'équipement non | — | P2 |
-| E-010 | Aim Reconstruction | PARTIAL | `211F1` | analytics, website | detail.rs (erreur angulaire par tir) ; ShotAnalyzer | — | P2 |
-| E-011 | Flick Detection | ABSENT | `00000` | analytics | aim/flick planned | — | P1 |
-| E-012 | Tracking (algorithme) | ABSENT | `00000` | analytics | — | — | P1 |
-| E-013 | Recoil Reconstruction | PARTIAL | `111F1` | analytics | recoil/spray 2 tested | compensation idéale vs réelle non calculée | P2 |
+| E-009 | Interaction Detection Engine | EXPERIMENTAL | `212F1` | analytics | F10 ; duels, engagements, changements de cible, incidents d'équipe | peek et rotation non détectés | P2 |
+| E-010 | Aim Reconstruction | TESTED | `222F1` | analytics | F10 ; aim.rs, atan2, décomposition visée/recul/dispersion (ShotError) ; tests advanced.rs | — | P2 |
+| E-011 | Flick Detection | EXPERIMENTAL | `21201` | analytics | F10 ; aim::flicks | seuils non calibrés | P1 |
+| E-012 | Tracking (algorithme) | EXPERIMENTAL | `21201` | analytics | F10 ; aim::tracking | — | P1 |
+| E-013 | Recoil Reconstruction | TESTED | `222F1` | analytics | F10 ; compensation idéale vs réelle (aim::sprays) | — | P2 |
 | E-014 | Movement Analytics | TESTED | `221F1` | analytics | movement 12 tested | — | P2 |
 | E-015 | Positioning Intelligence | ABSENT | `00000` | — | aucune zone ni navmesh | — | P2 |
-| E-016 | Duel Detection | EXPERIMENTAL | `111F1` | analytics | duels/outcome experimental | — | P2 |
-| E-017 | Trading Intelligence | PARTIAL | `111F1` | analytics | fenêtre fixe | — | P2 |
-| E-018 | Space Creation (algorithme) | ABSENT | `00000` | — | — | — | P3 |
+| E-016 | Duel Detection | TESTED | `222F1` | analytics | F10 ; duel.rs ; test duel_winners_killed_the_other | — | P2 |
+| E-017 | Trading Intelligence | EXPERIMENTAL | `212F1` | analytics | F10 ; faisabilité de l'échange par ligne de vue | — | P2 |
+| E-018 | Space Creation (algorithme) | EXPERIMENTAL | `11101` | analytics | F10 ; tactics::space | navmesh absente | P3 |
 | E-019 | Utility Intelligence | PARTIAL | `111F1` | analytics | flash : ennemis aveuglés, durée ; fumée non analysée | — | P2 |
 | E-020 | Economy Intelligence | PARTIAL | `211F1` | analytics | economy/buys, efficiency | economy/decisions planned | P2 |
-| E-021 | Information State Engine | ABSENT | `00000` | — | — | — | P3 |
-| E-022 | Decision Intelligence | ABSENT | `00000` | — | — | — | P3 |
+| E-021 | Information State Engine | EXPERIMENTAL | `21201` | analytics | F10 ; info.rs InfoIndex | — | P3 |
+| E-022 | Decision Intelligence | DATA_REQUIRED | `11101` | analytics | F10 ; modèle win_limited (information de l'interface) | F8 | P3 |
 | E-023 | Counterfactual Analysis | EXPERIMENTAL | `222F1` | sim, analytics, website | ps-sim-net branch.rs (divergence déterministe) ; whatif.rs ; « Et si ? » (website#13) | bots uniquement | P2 |
-| E-024 | Death Cause Analysis | ABSENT | `10000` | analytics | death_analysis/causes planned | — | P2 |
+| E-024 | Death Cause Analysis | EXPERIMENTAL | `22201` | analytics, website | F10 ; tactics::death_causes, multi-facteurs avec preuves, « undetermined » sans preuve | confiance = force de règle, non calibrée | P2 |
 | E-025 | Adaptability Engine | ABSENT | `00000` | — | — | — | P3 |
-| E-026 | Teamplay Intelligence | ABSENT | `00000` | — | — | — | P3 |
+| E-026 | Teamplay Intelligence | EXPERIMENTAL | `21201` | analytics | F10 ; TIS | — | P3 |
 | E-027 | Learning Engine | ABSENT | `00000` | — | — | — | P3 |
 | E-028 | Technical Performance Engine | ABSENT | `00000` | — | pas de FPS, ping ni pertes dans le replay | — | P2 |
 | E-029 | Query Planner | TESTED | `221F1` | website | App\Hub\HubQuery ; useHubData (dédoublonnage) | agrégation PHP à la requête | P2 |
 | E-030 | Normalisation contextuelle | ABSENT | `00000` | — | aucune normalisation par carte, rôle ou rang | — | P2 |
 | E-031 | Intervalles d'incertitude | TESTED | `221F1` | analytics, website | inference.rs ; App\Stats\Inference ; vecteurs partagés tests/vectors/inference.json | — | P2 |
-| E-032 | Calibration | DATA_REQUIRED | `10000` | analytics | S-Rating « 0.1-uncalibrated » ; aucun modèle calibré | F8 | P2 |
-| E-033 | Reprocessing historique | PARTIAL | `11100` | analytics | ANALYSIS_VERSION + lignage détectent les analyses périmées | aucun job de retraitement | P2 |
+| E-032 | Calibration | DATA_REQUIRED | `21101` | analytics | F10 ; Brier, log loss, AUC, pente/ordonnée, fiabilité, bootstrap par match (models.rs) | aucune donnée humaine (F8) | P2 |
+| E-033 | Reprocessing historique | TESTED | `22201` | analytics | F10 ; ps-analyze ingest reprocess --all (24/24) | non déployé | P2 |
 | E-034 | Gestion du cold start | ABSENT | `00000` | — | 0 occurrence | — | P3 |
-| E-035 | Détection des dérives | ABSENT | `00000` | — | — | — | P3 |
-| E-036 | Protection contre le farming | ABSENT | `00000` | — | règle bots_are_test_data seulement | — | P2 |
+| E-035 | Détection des dérives | EXPERIMENTAL | `21101` | analytics | F10 ; models drift (PSI, Brier) | — | P3 |
+| E-036 | Protection contre le farming | EXPERIMENTAL | `21101` | analytics | F10 ; S-Rating 0.2 : kill de farm = 0,5 ; identité vérifiée requise pour l'officiel | — | P2 |
 
 ### F — Scores et modèles
 
 | Id | Fonctionnalité | Statut | IGTDV | Dépôts | Preuve | Écart | Prio |
 |---|---|---|---|---|---|---|---|
-| F-001 | S-Rating | EXPERIMENTAL | `221F1` | analytics, website | rating.rs v0.1-uncalibrated ; recalcul indépendant identique sur la fixture | références (KPR 0,68, ADR 75…) non calibrées ; composantes kills, survie, dégâts non bornées | P1 |
+| F-001 | S-Rating | EXPERIMENTAL | `222F1` | analytics, website | F10 ; rating.rs 0.2-uncalibrated : borné, sans double comptage, anti-farm, rétréci (10 rounds) | poids non ajustés (F8) | P1 |
 | F-002 | S-Aim | ABSENT | `00000` | — | rating/components planned | — | P2 |
 | F-003 | S-Movement | ABSENT | `00000` | — | — | — | P2 |
 | F-004 | S-Position | ABSENT | `00000` | — | — | — | P3 |
@@ -285,14 +286,14 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | F-012 | S-Adapt | ABSENT | `00000` | — | — | — | P3 |
 | F-013 | S-Consistency | ABSENT | `00000` | — | — | — | P3 |
 | F-014 | S-Growth | ABSENT | `00000` | — | — | — | P3 |
-| F-015 | Expected Duel — xD | ABSENT | `10000` | analytics | duels/model 5 planned | F8 | P2 |
-| F-016 | Expected Round — xR | ABSENT | `10000` | analytics | planned | F8 | P2 |
-| F-017 | Expected Clutch — xC | ABSENT | `10000` | analytics | clutch/model 2 planned | F8 | P3 |
-| F-018 | Win Probability Added — WPA | ABSENT | `10000` | analytics | impact/wpa 4 planned | F8 | P2 |
-| F-019 | Duel Above Expected — DAE | ABSENT | `00000` | — | dépend de xD | — | P3 |
-| F-020 | Teammate Interference Score — TIS | ABSENT | `10000` | analytics | teamplay/interference planned | — | P3 |
-| F-021 | Decision Regret — DR | ABSENT | `10000` | analytics | decision/counterfactual planned | — | P3 |
-| F-022 | Death Cause Analysis — DCA | ABSENT | `10000` | analytics | death_analysis/causes planned | — | P2 |
+| F-015 | Expected Duel — xD | DATA_REQUIRED | `22201` | analytics | F10 ; modèle duel (12 variables), xD symétrisé | experimental (bots) | P2 |
+| F-016 | Expected Round — xR | DATA_REQUIRED | `22201` | analytics, website | F10 ; modèle win (9 variables) | experimental (bots) | P2 |
+| F-017 | Expected Clutch — xC | DATA_REQUIRED | `22201` | analytics | F10 ; expected_clutches | experimental (bots) | P3 |
+| F-018 | Win Probability Added — WPA | DATA_REQUIRED | `22201` | analytics, website | F10 ; WPA conservée, Shapley exact, dérive et résidu non répartis | experimental (bots) | P2 |
+| F-019 | Duel Above Expected — DAE | DATA_REQUIRED | `21201` | analytics | F10 ; Σ(issue − xD) | experimental (bots) | P3 |
+| F-020 | Teammate Interference Score — TIS | EXPERIMENTAL | `22201` | analytics, website | F10 ; tactics::interference ; n'accuse personne | — | P3 |
+| F-021 | Decision Regret — DR | DATA_REQUIRED | `10100` | analytics | F10 ; « indéterminé » tant que le contrefactuel joueur et les données manquent | F8 | P3 |
+| F-022 | Death Cause Analysis — DCA | EXPERIMENTAL | `22201` | analytics, website | F10 ; 10 facteurs avec preuves | — | P2 |
 
 ### G — Profils et analyses des matchs
 
@@ -308,9 +309,9 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | G-008 | Scoreboards personnalisables | PARTIAL | `111F1` | website | scoreboard de la page match | colonnes fixes | P3 |
 | G-009 | Statistiques par round | TESTED | `221F1` | analytics, website | rounds[] de match.json | — | P1 |
 | G-010 | Timeline | PARTIAL | `111F1` | website | timeline du lecteur (kills par round) | pas de timeline annotée (MP §15.2) | P2 |
-| G-011 | Heatmaps | ABSENT | `00000` | — | 0 occurrence | — | P2 |
-| G-012 | Matrice des duels | ABSENT | `00000` | — | 0 occurrence | les données existent (kills killer/victim) | P2 |
-| G-013 | Probabilité de victoire | ABSENT | `00000` | — | dépend de xR / WPA | — | P2 |
+| G-011 | Heatmaps | EXPERIMENTAL | `22201` | analytics, website | F10 ; cellules comptées par l'analyse, rendues en SVG (MatchAdvanced.tsx) | — | P2 |
+| G-012 | Matrice des duels | TESTED | `22201` | analytics, website | F10 ; adv::duel_matrix ; test advanced.rs | — | P2 |
+| G-013 | Probabilité de victoire | DATA_REQUIRED | `22201` | analytics, website | F10 ; courbe par round avec statut du modèle | experimental (bots) | P2 |
 | G-014 | Analyses détaillées | TESTED | `221F1` | website, analytics | detail.rs ; DetailSections.tsx ; detail.test.ts | — | P1 |
 | G-015 | Diagnostics (coach) | TESTED | `221F1` | analytics, website | coach.rs (6 règles) ; coach.test.ts | non calibré | P1 |
 | G-016 | Highlights | TESTED | `211F1` | analytics, website | highlights.rs | pas de clip | P1 |
@@ -519,20 +520,20 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 
 | Id | Fonctionnalité | Statut | IGTDV | Dépôts | Preuve | Écart | Prio |
 |---|---|---|---|---|---|---|---|
-| O-001 | Statistiques globales | ABSENT | `00000` | — | aucune agrégation multi-joueurs publique ; /en/meta → 404 | dépend de données réelles (F3) | P2 |
-| O-002 | Statistiques des armes | ABSENT | `00000` | — | weapons/usage par joueur seulement | — | P2 |
-| O-003 | Statistiques des maps | ABSENT | `00000` | — | — | — | P2 |
-| O-004 | Statistiques des équipements | ABSENT | `00000` | — | — | — | P3 |
-| O-005 | Statistiques des positions | ABSENT | `00000` | — | — | — | P3 |
+| O-001 | Statistiques globales | EXPERIMENTAL | `22201` | analytics, website | F10 ; meta.json, /meta (pools officiel, hors classement, test jamais mélangés) | aucune donnée réelle (F3) | P2 |
+| O-002 | Statistiques des armes | EXPERIMENTAL | `22201` | analytics, website | F10 ; part des kills, HS, précision, dégâts par tir, avec intervalles groupés | — | P2 |
+| O-003 | Statistiques des maps | EXPERIMENTAL | `22201` | analytics, website | F10 ; victoires attaque, poses, post-plant par carte | — | P2 |
+| O-004 | Statistiques des équipements | EXPERIMENTAL | `22201` | analytics, website | F10 ; confrontations d'achats, courbe d'écart d'équipement | — | P3 |
+| O-005 | Statistiques des positions | PARTIAL | `11101` | analytics | F10 ; death_cells dans meta.json | non affiché ; pas de zones | P3 |
 | O-006 | Statistiques des stratégies | ABSENT | `00000` | — | — | — | P3 |
 | O-007 | Statistiques par rang | BLOCKED | `00000` | — | pas de rangs (domaine B) | — | P3 |
 | O-008 | Statistiques par rôle | ABSENT | `00000` | — | — | — | P3 |
-| O-009 | Statistiques par côté | ABSENT | `00000` | — | — | — | P3 |
-| O-010 | Tendances | ABSENT | `00000` | — | — | — | P3 |
-| O-011 | Comparaisons entre patchs | ABSENT | `00000` | — | — | — | P3 |
+| O-009 | Statistiques par côté | EXPERIMENTAL | `22201` | analytics, website | F10 ; victoires de l'attaque par carte et global | — | P3 |
+| O-010 | Tendances | EXPERIMENTAL | `21201` | analytics, website | F10 ; volumes par mois | — | P3 |
+| O-011 | Comparaisons entre patchs | PARTIAL | `11101` | analytics, website | F10 ; volumes par version seulement | pas de taux par version | P3 |
 | O-012 | Comparaisons entre saisons | BLOCKED | `00000` | — | pas de saisons (domaine B) | — | P3 |
 | O-013 | Classements (meta) | ABSENT | `00000` | — | — | — | P3 |
-| O-014 | Heatmaps communautaires | ABSENT | `00000` | — | — | — | P3 |
+| O-014 | Heatmaps communautaires | PARTIAL | `11101` | analytics | F10 ; death_cells agrégées | non affichées | P3 |
 | O-015 | Explorateur statistique avancé | ABSENT | `00000` | — | — | — | P3 |
 | O-016 | Dashboard d'équilibrage pour les développeurs | ABSENT | `00000` | — | — | — | P2 |
 
