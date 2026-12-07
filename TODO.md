@@ -13,7 +13,7 @@ Cette branche (`to-do`) est la seule liste du travail restant de l'écosystème 
   - jamais de PR vers `main`, jamais de fusion dans `main` ;
   - pour repartir de la dernière version des docs : `git merge origin/main` dans `to-do`.
 - **Format d'une entrée** : ce qui reste, pourquoi ce n'est pas fait (bloqué, en attente de données, de décision ou de fusion), ce qui le débloque, et la source (PR, fichier, registre).
-- **Liste globale** : les fonctionnalités absentes du [Master Feature Registry](https://github.com/SforSkill/Project-s-docs/tree/audit/master-feature-registry-2026-12-07/audit) restent suivies dans le registre (`audit/AUDIT_SUMMARY.md`). Ce fichier liste le travail concret qui reste, chantier par chantier.
+- **Liste globale** : les fonctionnalités absentes du [Master Feature Registry](https://github.com/SforSkill/Project-s-docs/tree/main/audit) restent suivies dans le registre (`audit/AUDIT_SUMMARY.md`). Ce fichier liste le travail concret qui reste, chantier par chantier.
 - **Dépôt public** : pas de secrets, pas de mots de passe, pas d'extraits de dépôts privés.
 
 ## Phase 2/5, Ultimate Analytics Engine (état au 7 décembre 2026)
