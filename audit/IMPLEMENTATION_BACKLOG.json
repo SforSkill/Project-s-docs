@@ -2343,7 +2343,7 @@
    "current_status": "DATA_REQUIRED",
    "current_levels": "222F1",
    "problem": "modèle win experimental (F8)",
-   "evidence_now": "F10 ; winprob::expected_clutches (xC)",
+   "evidence_now": "F10 ; xC ; deltas de pression visée/mouvement/décision (sans modèle, joueur comparé à lui-même)",
    "depends_on": [
     "X-P0-04",
     "X-P1-01",
@@ -2843,23 +2843,27 @@
    "id": "BL-106",
    "registry_id": "E-004",
    "domain": "E",
-   "title": "Feature Store : ABSENT → suivant",
+   "title": "Feature Store : TESTED → suivant",
    "types": [
-    "absent"
+    "not_deployed"
    ],
-   "priority": "P3",
-   "complexity": "L",
-   "repos": [],
-   "current_status": "ABSENT",
-   "current_levels": "00000",
-   "problem": "—",
-   "evidence_now": "0 occurrence ; calcul mutualisé = collect.rs par tick",
+   "priority": "L",
+   "complexity": "non déployé",
+   "repos": [
+    "analytics"
+   ],
+   "current_status": "TESTED",
+   "current_levels": "22201",
+   "problem": "drift --features (sans re-simulation), fichiers périmés détectés ; advanced::metamorphic_meta_and_feature_store",
+   "evidence_now": "F10 ; features.rs : features.json écrit à l'ingestion, relu par models fit",
    "depends_on": [
     "X-P0-04",
-    "X-P1-01"
+    "X-P1-01",
+    "FACT:F1",
+    "FACT:F10"
    ],
-   "acceptance": "« Feature Store » existe dans le dépôt responsable, est testé et atteignable par un joueur",
-   "expected_evidence": "PR fusionnée, tests CI verts, capture ou commande montrant la fonctionnalité"
+   "acceptance": "publié ou déployé, et observé en production ; corriger : drift --features (sans re-simulation), fichiers périmés détectés ; advanced::metamorphic_meta_and_feature_store",
+   "expected_evidence": "commit déployé (job deploy ou release) et vérification en production"
   },
   {
    "id": "BL-107",
@@ -3559,9 +3563,9 @@
     "analytics"
    ],
    "current_status": "DATA_REQUIRED",
-   "current_levels": "21101",
+   "current_levels": "22101",
    "problem": "aucune donnée humaine (F8)",
-   "evidence_now": "F10 ; Brier, log loss, AUC, pente/ordonnée, fiabilité, bootstrap par match (models.rs)",
+   "evidence_now": "F10 ; Brier, log loss, AUC, pente/ordonnée, bootstrap par match, scores par cohorte (carte)",
    "depends_on": [
     "X-P0-04",
     "X-P1-01",
@@ -4070,7 +4074,7 @@
    "current_status": "DATA_REQUIRED",
    "current_levels": "22201",
    "problem": "experimental (bots)",
-   "evidence_now": "F10 ; modèle duel (12 variables), xD symétrisé",
+   "evidence_now": "F10 ; modèle duel (12 variables), xD symétrisé ; exécution (DAE/duel), avantage perdu, sélection, conversions favorable/défavorable",
    "depends_on": [
     "X-P0-04",
     "X-P1-01",
@@ -4150,7 +4154,7 @@
    "current_status": "DATA_REQUIRED",
    "current_levels": "22201",
    "problem": "experimental (bots)",
-   "evidence_now": "F10 ; WPA conservée, Shapley exact, dérive et résidu non répartis",
+   "evidence_now": "F10 ; WPA conservée, Shapley exact ; valeurs espace, économique (marginale), enablement, contribution au-dessus du lobby (somme nulle testée)",
    "depends_on": [
     "X-P0-04",
     "X-P1-01",
@@ -4202,15 +4206,15 @@
    ],
    "current_status": "EXPERIMENTAL",
    "current_levels": "22201",
-   "problem": "—",
-   "evidence_now": "F10 ; tactics::interference ; n'accuse personne",
+   "problem": "seuils non calibrés",
+   "evidence_now": "F10 ; tactics::interference : ligne de tir, blocage, angle redondant, flash alliée, mauvais espacement, exposition prématurée (TIS v2) ; n'accuse personne ; formulas::pressure_spacing_overlap_and_counter_strafe",
    "depends_on": [
     "X-P0-04",
     "X-P1-01",
     "FACT:F1",
     "FACT:F10"
    ],
-   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée",
+   "acceptance": "seuils ou modèle calibrés sur des données humaines, avec mesure d'erreur publiée ; corriger : seuils non calibrés",
    "expected_evidence": "rapport de calibration (données, erreur, intervalle)"
   },
   {
@@ -4414,7 +4418,7 @@
    "current_status": "TESTED",
    "current_levels": "222F1",
    "problem": "—",
-   "evidence_now": "F10 ; S-Growth + widget trend",
+   "evidence_now": "F10 ; S-Growth + comparaison historique (10 derniers matchs contre les 10 précédents, intervalles disjoints)",
    "depends_on": [
     "X-P0-03",
     "X-P0-04",
@@ -8724,7 +8728,7 @@
    "current_status": "EXPERIMENTAL",
    "current_levels": "21201",
    "problem": "—",
-   "evidence_now": "F10 ; volumes par mois",
+   "evidence_now": "F10 ; volumes par mois ; record-bots date désormais ses replays",
    "depends_on": [
     "X-P0-01",
     "X-P0-04",
@@ -14176,12 +14180,13 @@
    "complexity": "M",
    "repos": [
     "sim",
-    "lab"
+    "lab",
+    "analytics"
    ],
    "current_status": "TESTED",
    "current_levels": "211P1",
    "problem": "—",
-   "evidence_now": "criterion ; lineup_bench ; Project-s-lab results/bench",
+   "evidence_now": "criterion ; lineup_bench ; Project-s-lab results/bench ; ps-analyze costs (coût par famille, docs/costs.md)",
    "depends_on": [],
    "acceptance": "publié ou déployé, et observé en production",
    "expected_evidence": "commit déployé (job deploy ou release) et vérification en production"

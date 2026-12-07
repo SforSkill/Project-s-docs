@@ -41,7 +41,7 @@ absent (F7), et l'analytics ne calcule que 93 métriques sur l'objectif de
 | B — Netcode et matchmaking | 31 | 10 | 8 | 19 | 11 | 0 | 12 |
 | C — Site officiel | 31 | 20 | 16 | 21 | 22 | 0 | 8 |
 | D — Ultimate Analytics Engine | 31 | 26 | 17 | 29 | 0 | 0 | 2 |
-| E — Algorithmes propriétaires | 36 | 29 | 15 | 33 | 0 | 0 | 3 |
+| E — Algorithmes propriétaires | 36 | 30 | 17 | 34 | 0 | 0 | 2 |
 | F — Scores et modèles | 22 | 21 | 20 | 22 | 0 | 0 | 0 |
 | G — Profils et analyses des matchs | 18 | 16 | 15 | 18 | 0 | 0 | 0 |
 | H — Replays | 34 | 11 | 6 | 11 | 3 | 0 | 17 |
@@ -63,7 +63,7 @@ absent (F7), et l'analytics ne calcule que 93 métriques sur l'objectif de
 | X — Developer Platform | 14 | 1 | 0 | 1 | 1 | 0 | 13 |
 | Y — Environnement créatif | 18 | 14 | 4 | 15 | 4 | 0 | 3 |
 | Z — Architecture et qualité technique | 26 | 17 | 12 | 20 | 21 | 0 | 5 |
-| **Total** | **635** | **326** | **236** | **383** | **172** | **0** | **227** |
+| **Total** | **635** | **327** | **238** | **384** | **172** | **0** | **226** |
 
 « Implémentées » = implémentation complète ; « Intégrées » = de bout en bout ;
 « Testées » = au moins un test automatique ; « Déployées » = dans une release
@@ -74,9 +74,9 @@ humains ou en production. Les exigences bloquées restent au dénominateur.
 
 | Taux | Valeur | Calcul |
 |---|---:|---|
-| Implémentation | 51,3 % | 326 / 635 (implémentation complète) |
-| Intégration | 37,2 % | 236 / 635 (intégration de bout en bout) |
-| Test | 60,3 % | 383 / 635 (au moins un test automatique) |
+| Implémentation | 51,5 % | 327 / 635 (implémentation complète) |
+| Intégration | 37,5 % | 238 / 635 (intégration de bout en bout) |
+| Test | 60,5 % | 384 / 635 (au moins un test automatique) |
 | Déploiement | 27,1 % | 172 / 635 (release publiée ou production avec données) |
 | Validation | 0,0 % | 0 / 635 (humains ou production) |
 
@@ -84,9 +84,9 @@ Taux calculés sur les exigences des cahiers (granularité section, moins fiable
 
 | Taux | Valeur | Calcul |
 |---|---:|---|
-| Implémentation | 32,6 % | 1534 / 4711 (implémentation complète) |
-| Intégration | 25,0 % | 1177 / 4711 (intégration de bout en bout) |
-| Test | 32,3 % | 1524 / 4711 (au moins un test automatique) |
+| Implémentation | 33,3 % | 1569 / 4711 (implémentation complète) |
+| Intégration | 25,7 % | 1212 / 4711 (intégration de bout en bout) |
+| Test | 33,1 % | 1559 / 4711 (au moins un test automatique) |
 | Déploiement | 7,5 % | 351 / 4711 (release publiée ou production avec données) |
 | Validation | 0,0 % | 0 / 4711 (humains ou production) |
 
@@ -100,9 +100,9 @@ Taux calculés sur les exigences des cahiers (granularité section, moins fiable
 | Métriques réellement calculées (tested + experimental) | 93 |
 | Fonctionnalités accessibles aux joueurs (jeu publié ou site en production avec données) | 167 |
 | Fonctionnalités présentes uniquement dans le code | 11 |
-| Fonctionnalités développées et testées mais non déployées | 81 |
+| Fonctionnalités développées et testées mais non déployées | 82 |
 | Fonctionnalités en production **sans données réelles** (vides ou démo) | 130 |
-| Fonctionnalités réellement absentes | 227 |
+| Fonctionnalités réellement absentes | 226 |
 | Fonctionnalités nécessitant des données supplémentaires (DATA_REQUIRED) | 24 |
 | Fonctionnalités bloquées par une dépendance | 4 |
 | Doublons confirmés | 7 |
@@ -113,12 +113,12 @@ Répartition des statuts de l'inventaire :
 
 | Statut | Exigences |
 |---|---:|
-| ABSENT | 227 |
+| ABSENT | 226 |
 | PARTIAL | 92 |
 | CODE_ONLY | 10 |
 | FRONTEND_READY | 10 |
 | INTEGRATED | 7 |
-| TESTED | 106 |
+| TESTED | 107 |
 | DEPLOYED | 94 |
 | EXPERIMENTAL | 61 |
 | DATA_REQUIRED | 24 |
@@ -137,12 +137,12 @@ Exigences des cahiers :
 
 | Statut | Exigences |
 |---|---:|
-| ABSENT | 1044 |
-| PARTIAL | 2070 |
+| ABSENT | 1014 |
+| PARTIAL | 2065 |
 | CODE_ONLY | 10 |
 | FRONTEND_READY | 86 |
 | INTEGRATED | 26 |
-| TESTED | 800 |
+| TESTED | 835 |
 | DEPLOYED | 351 |
 | EXPERIMENTAL | 147 |
 | DATA_REQUIRED | 114 |

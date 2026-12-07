@@ -131,9 +131,8 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 
 ## E — Algorithmes propriétaires
 
-**Absent** (3)
+**Absent** (2)
 
-- `E-004` Feature Store — 0 occurrence ; calcul mutualisé = collect.rs par tick
 - `E-015` Positioning Intelligence — aucune zone ni navmesh
 - `E-028` Technical Performance Engine — pas de FPS, ping ni pertes dans le replay
 
@@ -211,7 +210,7 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 - `F-017` Expected Clutch — xC — experimental (bots)
 - `F-018` Win Probability Added — WPA — experimental (bots)
 - `F-019` Duel Above Expected — DAE — experimental (bots)
-- `F-020` Teammate Interference Score — TIS — F10 ; tactics::interference ; n'accuse personne
+- `F-020` Teammate Interference Score — TIS — seuils non calibrés
 - `F-021` Decision Regret — DR — F8
 - `F-022` Death Cause Analysis — DCA — F10 ; 10 facteurs avec preuves
 
@@ -228,7 +227,7 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 - `G-002` Profils privés (espace joueur) — aucune donnée réelle (F3)
 - `G-003` Historique des matchs — idem
 - `G-004` Comparaison des joueurs — F10 ; /players/{a}/vs/{b} (profils publics, radar superposé), PlayerSpaceTest
-- `G-006` Progression — F10 ; S-Growth + widget trend
+- `G-006` Progression — F10 ; S-Growth + comparaison historique (10 derniers matchs contre les 10 précédents, intervalles disjoints)
 - `G-008` Scoreboards personnalisables — colonnes fixes
 - `G-009` Statistiques par round — rounds[] de match.json
 - `G-010` Timeline — F10 ; timeline.rs, test advanced::timeline_states_facts_and_swings_need_a_model ; MatchAdvanced
@@ -573,7 +572,7 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 - `O-004` Statistiques des équipements — F10 ; confrontations d'achats, courbe d'écart d'équipement
 - `O-008` Statistiques par rôle — F10 ; meta.roles
 - `O-009` Statistiques par côté — F10 ; victoires de l'attaque par carte et global
-- `O-010` Tendances — F10 ; volumes par mois
+- `O-010` Tendances — F10 ; volumes par mois ; record-bots date désormais ses replays
 - `O-011` Comparaisons entre patchs — F10 ; meta.by_version (victoires de l'attaque, part des kills par arme)
 - `O-014` Heatmaps communautaires — F10 ; death_cells affichées sur /meta
 - `O-015` Explorateur statistique avancé — F10 ; meta.metrics (chaque métrique ratio/médiane, globale et par carte)

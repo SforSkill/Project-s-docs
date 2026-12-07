@@ -20,7 +20,7 @@ Fichier généré par `python audit/tools/build_registry.py` : ne pas éditer à
 | F7 | Le Core (comptes, sessions, matchmaking, classement) n'existe pas : docs/planned/core.md. ps-core-protocol (446 lignes, 9 modules de types) n'a aucun consommateur hors de ses propres tests. |
 | F8 | Aucun joueur humain, aucun match humain enregistré pour l'analyse : tous les tests et fixtures sont des matchs de bots. |
 | F9 | Registre de métriques (Project-s-analytics registry.rs, catalogue v3) : 170 métriques, 82 tested, 11 experimental, 77 planned. |
-| F10 | Phase 2 (mise à jour du 07/12/2026, PR brouillon non fusionnées : analytics#7, website#16, server#15, Project-S#40) : analyse v4, 251 métriques (82 tested, 113 experimental, 22 needs_data, 34 planned) ; moteurs aim.rs, duel.rs, winprob.rs, info.rs, tactics.rs, models.rs, meta.rs ; tests tests/advanced.rs ; ingestion de bout en bout et retraitement 24/24 sur 24 matchs de bots simulés ; modèles win/duel experimental (bots). Rien n'est déployé. Suite (même jour) : 301 métriques (270 calculées), sous-scores S-* (scores.rs), timeline annotée, méta étendue (rôles, versions, équilibrage, explorateur, classement), profils (radar, records, S-Consistency, S-Growth, comparaison). |
+| F10 | Phase 2 (mise à jour du 07/12/2026, PR brouillon non fusionnées : analytics#7, website#16, server#15, Project-S#40) : analyse v4, 251 métriques (82 tested, 113 experimental, 22 needs_data, 34 planned) ; moteurs aim.rs, duel.rs, winprob.rs, info.rs, tactics.rs, models.rs, meta.rs ; tests tests/advanced.rs ; ingestion de bout en bout et retraitement 24/24 sur 24 matchs de bots simulés ; modèles win/duel experimental (bots). Rien n'est déployé. Suite (même jour) : 312 métriques (283 calculées), feature store, coût par famille, scores par cohorte, TIS v2, xD/WPA complétés, pression, comparaison historique ; avant : 301 métriques (270 calculées), sous-scores S-* (scores.rs), timeline annotée, méta étendue (rôles, versions, équilibrage, explorateur, classement), profils (radar, records, S-Consistency, S-Growth, comparaison). |
 
 ## Sources
 
@@ -43,7 +43,7 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | B — Netcode et matchmaking | 31 | 10 | 8 | 19 | 11 | 0 | 12 |
 | C — Site officiel | 31 | 20 | 16 | 21 | 22 | 0 | 8 |
 | D — Ultimate Analytics Engine | 31 | 26 | 17 | 29 | 0 | 0 | 2 |
-| E — Algorithmes propriétaires | 36 | 29 | 15 | 33 | 0 | 0 | 3 |
+| E — Algorithmes propriétaires | 36 | 30 | 17 | 34 | 0 | 0 | 2 |
 | F — Scores et modèles | 22 | 21 | 20 | 22 | 0 | 0 | 0 |
 | G — Profils et analyses des matchs | 18 | 16 | 15 | 18 | 0 | 0 | 0 |
 | H — Replays | 34 | 11 | 6 | 11 | 3 | 0 | 17 |
@@ -65,16 +65,16 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | X — Developer Platform | 14 | 1 | 0 | 1 | 1 | 0 | 13 |
 | Y — Environnement créatif | 18 | 14 | 4 | 15 | 4 | 0 | 3 |
 | Z — Architecture et qualité technique | 26 | 17 | 12 | 20 | 21 | 0 | 5 |
-| **Total** | **635** | **326** | **236** | **383** | **172** | **0** | **227** |
+| **Total** | **635** | **327** | **238** | **384** | **172** | **0** | **226** |
 
 | Statut | Exigences |
 |---|---:|
-| ABSENT | 227 |
+| ABSENT | 226 |
 | PARTIAL | 92 |
 | CODE_ONLY | 10 |
 | FRONTEND_READY | 10 |
 | INTEGRATED | 7 |
-| TESTED | 106 |
+| TESTED | 107 |
 | DEPLOYED | 94 |
 | EXPERIMENTAL | 61 |
 | DATA_REQUIRED | 24 |
@@ -209,7 +209,7 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | D-012 | Trading | EXPERIMENTAL | `222F1` | analytics | F10 ; réaction à l'échange censurée, faisabilité par ligne de vue | — | P2 |
 | D-013 | Utility | TESTED | `211F1` | analytics | utility : 7 tested, 3 planned | fumée : aucune métrique calculée | P1 |
 | D-014 | Economy | TESTED | `211F1` | analytics | economy : 7 tested, 2 planned ; correctif money_spent=0 (analytics#2) | — | P1 |
-| D-015 | Clutch | DATA_REQUIRED | `222F1` | analytics | F10 ; winprob::expected_clutches (xC) | modèle win experimental (F8) | P1 |
+| D-015 | Clutch | DATA_REQUIRED | `222F1` | analytics | F10 ; xC ; deltas de pression visée/mouvement/décision (sans modèle, joueur comparé à lui-même) | modèle win experimental (F8) | P1 |
 | D-016 | Game Sense | EXPERIMENTAL | `21201` | analytics | F10 ; info.rs (vu, mémoire 3 s, équipe 2 s, son) | hypothèse d'information partagée non vérifiable | P2 |
 | D-017 | Decision Making | DATA_REQUIRED | `11101` | analytics | F10 ; menaces ignorées, décisions évaluées par modèle limité ; Decision Regret « indéterminé » sans données | contrefactuel joueur non branché (F8) | P2 |
 | D-018 | Awareness | EXPERIMENTAL | `21201` | analytics | F10 ; info.rs : son reconstitué depuis les portées du serveur ; causes « awareness » | — | P2 |
@@ -234,7 +234,7 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | E-001 | Metric Registry | TESTED | `221F1` | analytics, website | registry.rs (2 253 lignes) ; catalog.json ; App\Stats\Catalog ; 0 identifiant dupliqué | — | P1 |
 | E-002 | Model Registry | EXPERIMENTAL | `22201` | analytics, website | F10 ; models.rs (data_required/experimental/validated), ps-analyze models fit | drift ; statut affiché sur la page de match | M |
 | E-003 | Widget Registry | TESTED | `221F1` | website | resources/hub/widgets.json (11 types) ; App\Hub\WidgetRegistry ; HubTest | aucun type lineup ni expérience | P2 |
-| E-004 | Feature Store | ABSENT | `00000` | — | 0 occurrence ; calcul mutualisé = collect.rs par tick | — | P3 |
+| E-004 | Feature Store | TESTED | `22201` | analytics | F10 ; features.rs : features.json écrit à l'ingestion, relu par models fit | drift --features (sans re-simulation), fichiers périmés détectés ; advanced::metamorphic_meta_and_feature_store | L |
 | E-005 | Data Quality Engine | TESTED | `221F1` | analytics, website | quality.rs ; data_quality_rules ; affiché (MatchIntelligence) | pas de quarantaine | P2 |
 | E-006 | Data Lineage | TESTED | `211F0` | analytics | lineage_finds_stale_analyses ; champ lineage de match.json | non exploité par le site | P2 |
 | E-007 | Visibility Engine (analytics) | PARTIAL | `211F1` | analytics, sim | F10 ; info.rs unifie vue, mémoire, son | fumée et FOV perceptif non pris en compte | P2 |
@@ -262,7 +262,7 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | E-029 | Query Planner | TESTED | `221F1` | website | App\Hub\HubQuery ; useHubData (dédoublonnage) | agrégation PHP à la requête | P2 |
 | E-030 | Normalisation contextuelle | EXPERIMENTAL | `22201` | analytics | F10 ; sous-scores relatifs au lobby du match (scores.rs) | référence = population de la pool quand les données humaines existeront | P2 |
 | E-031 | Intervalles d'incertitude | TESTED | `221F1` | analytics, website | inference.rs ; App\Stats\Inference ; vecteurs partagés tests/vectors/inference.json | — | P2 |
-| E-032 | Calibration | DATA_REQUIRED | `21101` | analytics | F10 ; Brier, log loss, AUC, pente/ordonnée, fiabilité, bootstrap par match (models.rs) | aucune donnée humaine (F8) | P2 |
+| E-032 | Calibration | DATA_REQUIRED | `22101` | analytics | F10 ; Brier, log loss, AUC, pente/ordonnée, bootstrap par match, scores par cohorte (carte) | aucune donnée humaine (F8) | P2 |
 | E-033 | Reprocessing historique | TESTED | `22201` | analytics | F10 ; ps-analyze ingest reprocess --all (24/24) | non déployé | P2 |
 | E-034 | Gestion du cold start | EXPERIMENTAL | `21201` | analytics, website | F10 ; S-Rating 0.2 rétréci (a priori 10 rounds), minimums d'échantillon (5 matchs constance, 8 progression), fiabilité affichée | — | P3 |
 | E-035 | Détection des dérives | EXPERIMENTAL | `21101` | analytics | F10 ; models drift (PSI, Brier) | — | P3 |
@@ -286,12 +286,12 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | F-012 | S-Adapt | EXPERIMENTAL | `22201` | analytics, website | F10 ; scores.rs | — | P3 |
 | F-013 | S-Consistency | EXPERIMENTAL | `22201` | website | F10 ; 1 − MAD/médiane du S-Rating 0.2 par match (PlayerScores) | — | P3 |
 | F-014 | S-Growth | EXPERIMENTAL | `22201` | website | F10 ; pente de Theil–Sen pour 10 matchs, intervalle de Sen | — | P3 |
-| F-015 | Expected Duel — xD | DATA_REQUIRED | `22201` | analytics | F10 ; modèle duel (12 variables), xD symétrisé | experimental (bots) | P2 |
+| F-015 | Expected Duel — xD | DATA_REQUIRED | `22201` | analytics | F10 ; modèle duel (12 variables), xD symétrisé ; exécution (DAE/duel), avantage perdu, sélection, conversions favorable/défavorable | experimental (bots) | P2 |
 | F-016 | Expected Round — xR | DATA_REQUIRED | `22201` | analytics, website | F10 ; modèle win (9 variables) | experimental (bots) | P2 |
 | F-017 | Expected Clutch — xC | DATA_REQUIRED | `22201` | analytics | F10 ; expected_clutches | experimental (bots) | P3 |
-| F-018 | Win Probability Added — WPA | DATA_REQUIRED | `22201` | analytics, website | F10 ; WPA conservée, Shapley exact, dérive et résidu non répartis | experimental (bots) | P2 |
+| F-018 | Win Probability Added — WPA | DATA_REQUIRED | `22201` | analytics, website | F10 ; WPA conservée, Shapley exact ; valeurs espace, économique (marginale), enablement, contribution au-dessus du lobby (somme nulle testée) | experimental (bots) | P2 |
 | F-019 | Duel Above Expected — DAE | DATA_REQUIRED | `21201` | analytics | F10 ; Σ(issue − xD) | experimental (bots) | P3 |
-| F-020 | Teammate Interference Score — TIS | EXPERIMENTAL | `22201` | analytics, website | F10 ; tactics::interference ; n'accuse personne | — | P3 |
+| F-020 | Teammate Interference Score — TIS | EXPERIMENTAL | `22201` | analytics, website | F10 ; tactics::interference : ligne de tir, blocage, angle redondant, flash alliée, mauvais espacement, exposition prématurée (TIS v2) ; n'accuse personne ; formulas::pressure_spacing_overlap_and_counter_strafe | seuils non calibrés | P3 |
 | F-021 | Decision Regret — DR | DATA_REQUIRED | `10100` | analytics | F10 ; « indéterminé » tant que le contrefactuel joueur et les données manquent | F8 | P3 |
 | F-022 | Death Cause Analysis — DCA | EXPERIMENTAL | `22201` | analytics, website | F10 ; 10 facteurs avec preuves | — | P2 |
 
@@ -304,7 +304,7 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | G-003 | Historique des matchs | FRONTEND_READY | `221F1` | website | MatchList, /app/matches/{id} | idem | P1 |
 | G-004 | Comparaison des joueurs | TESTED | `222F1` | website | F10 ; /players/{a}/vs/{b} (profils publics, radar superposé), PlayerSpaceTest | — | P2 |
 | G-005 | Radar de compétences | TESTED | `22201` | website | F10 ; PlayerScores::radar, composant Radar | — | P2 |
-| G-006 | Progression | TESTED | `222F1` | website | F10 ; S-Growth + widget trend | — | P2 |
+| G-006 | Progression | TESTED | `222F1` | website | F10 ; S-Growth + comparaison historique (10 derniers matchs contre les 10 précédents, intervalles disjoints) | — | P2 |
 | G-007 | Records | TESTED | `22201` | website | F10 ; PlayerScores::records (échantillon minimal) | — | P3 |
 | G-008 | Scoreboards personnalisables | PARTIAL | `111F1` | website | scoreboard de la page match | colonnes fixes | P3 |
 | G-009 | Statistiques par round | TESTED | `221F1` | analytics, website | rounds[] de match.json | — | P1 |
@@ -529,7 +529,7 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | O-007 | Statistiques par rang | BLOCKED | `00000` | — | pas de rangs (domaine B) | — | P3 |
 | O-008 | Statistiques par rôle | EXPERIMENTAL | `22201` | analytics, website | F10 ; meta.roles | — | P3 |
 | O-009 | Statistiques par côté | EXPERIMENTAL | `22201` | analytics, website | F10 ; victoires de l'attaque par carte et global | — | P3 |
-| O-010 | Tendances | EXPERIMENTAL | `21201` | analytics, website | F10 ; volumes par mois | — | P3 |
+| O-010 | Tendances | EXPERIMENTAL | `21201` | analytics, website | F10 ; volumes par mois ; record-bots date désormais ses replays | — | P3 |
 | O-011 | Comparaisons entre patchs | EXPERIMENTAL | `22201` | analytics, website | F10 ; meta.by_version (victoires de l'attaque, part des kills par arme) | — | P3 |
 | O-012 | Comparaisons entre saisons | BLOCKED | `00000` | — | pas de saisons (domaine B) | — | P3 |
 | O-013 | Classements (meta) | TESTED | `22201` | analytics, website | F10 ; meta.leaderboard (pool officielle, comptes vérifiés, ≥ 200 rounds) ; nom seulement pour un profil public (MatchesTest) | aucun compte vérifié pour l'instant | P3 |
@@ -841,7 +841,7 @@ Cahiers introuvables sur les machines et dépôts accessibles : « Ultimate Post
 | Z-019 | Tests E2E | TESTED | `221P1` | website, client | Playwright (lineups, matches, site) en CI ; autotest du client | aucun E2E client ↔ serveur officiel | P1 |
 | Z-020 | Tests mathématiques | TESTED | `221P1` | analytics, sim | vecteurs partagés inference.json ; wilson_matches_reference_values ; welch_by_hand | — | P1 |
 | Z-021 | Tests physiques | TESTED | `222P1` | sim | fidelity.rs | — | P1 |
-| Z-022 | Benchmarks | TESTED | `211P1` | sim, lab | criterion ; lineup_bench ; Project-s-lab results/bench | — | P1 |
+| Z-022 | Benchmarks | TESTED | `211P1` | sim, lab, analytics | criterion ; lineup_bench ; Project-s-lab results/bench ; ps-analyze costs (coût par famille, docs/costs.md) | — | P1 |
 | Z-023 | Optimisation CI/CD | DEPLOYED | `222P1` | docs | rust.yml v0.2.0 commun (docs/ci-performance.md) | Release Please en échec sur main pour infra et lab | P3 |
 | Z-024 | Sauvegardes | PARTIAL | `101R0` | infra | docs/postgresql-backup.md | PostgreSQL inexistant ; SQLite du site sans sauvegarde documentée | P1 |
 | Z-025 | Rollback | PARTIAL | `101R0` | infra | docs/rollback.md | jamais exercé | P2 |
@@ -861,12 +861,12 @@ Liste complète : `MASTER_FEATURE_REGISTRY.csv` (kind = metric).
 
 | Statut | Exigences |
 |---|---:|
-| ABSENT | 1044 |
-| PARTIAL | 2070 |
+| ABSENT | 1014 |
+| PARTIAL | 2065 |
 | CODE_ONLY | 10 |
 | FRONTEND_READY | 86 |
 | INTEGRATED | 26 |
-| TESTED | 800 |
+| TESTED | 835 |
 | DEPLOYED | 351 |
 | EXPERIMENTAL | 147 |
 | DATA_REQUIRED | 114 |
