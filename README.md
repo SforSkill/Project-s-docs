@@ -23,6 +23,7 @@ La documentation propre à chaque composant reste dans son dépôt. Ce dépôt n
 | Décisions | [docs/decisions/](docs/decisions/) (ADR) |
 | Composants prévus, pas encore écrits | [docs/planned/](docs/planned/) |
 | Branches, PR et releases | [docs/git-workflow.md](docs/git-workflow.md) |
+| Travail restant à faire | [`TODO.md`](https://github.com/SforSkill/Project-s-docs/blob/to-do/TODO.md) sur la branche `to-do` |
 | Vocabulaire | [docs/glossary.md](docs/glossary.md) |
 
 ## Outillage
