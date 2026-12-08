@@ -125,14 +125,14 @@ Chaque point indique ce qui le débloque. Les métriques sont déclarées `plann
 
 État tâche par tâche (BL-179 à BL-286) : [audit/PHASE3_STATUS.md](https://github.com/SforSkill/Project-s-docs/blob/docs/phase3-status/audit/PHASE3_STATUS.md) (Project-s-docs#12).
 
-### À fusionner, dans cet ordre (propriétaire)
+### Fusion (2026-12-08 : tout est fusionné sauf le client)
 
-- [ ] Project-s-protocol#6 (PSRP v2) → version, puis remplacer l'épinglage `rev = 89a6991` de la simulation et d'analytics par le tag.
-- [ ] Project-s-simulation#18 (hash d'état natif, checkpoints, retry, branches, scénarios, ps-sim-wasm) → version. Les dépendants épinglent `rev = 56d68c9`.
-- [ ] Project-s-server#18 (sessions retry, scenario et playback ; replays signés).
-- [ ] Project-S#41 (branche `feat/practice-sessions`) (commandes `replay_play`, `replay_retry`, `takeover`, `scenario` ; options `--play-replay`, `--retry-replay`, `--play-scenario`). Le client épingle le serveur à `20a9334`.
-- [ ] Project-s-analytics#8 (rôles, coach v1, arbre de compétences, entraînement, Lab, styles, Scenario Generator, signature).
-- [ ] Project-s-website#17 (3D réel, replay exact, Académie, widgets skill_tree et training). Les tests PHP ne tournent qu'en CI.
+- [x] Project-s-protocol#6 (fusionnée le 2026-12-08) (PSRP v2) → version, puis remplacer l'épinglage `rev = 89a6991` de la simulation et d'analytics par le tag.
+- [x] Project-s-simulation#18 (fusionnée le 2026-12-08) (hash d'état natif, checkpoints, retry, branches, scénarios, ps-sim-wasm) → version. Les dépendants épinglent `rev = 56d68c9`.
+- [x] Project-s-server#18 (fusionnée le 2026-12-08) (sessions retry, scenario et playback ; replays signés).
+- [ ] Project-S#41 : à approuver ou à fusionner en admin (la règle de `main` exige une approbation) (commandes `replay_play`, `replay_retry`, `takeover`, `scenario` ; options `--play-replay`, `--retry-replay`, `--play-scenario`). Le client épingle le serveur à `20a9334`.
+- [x] Project-s-analytics#8 (fusionnée le 2026-12-08) (rôles, coach v1, arbre de compétences, entraînement, Lab, styles, Scenario Generator, signature).
+- [x] Project-s-website#17 (fusionnée le 2026-12-08) (3D réel, replay exact, Académie, widgets skill_tree et training). Les tests PHP ne tournent qu'en CI.
 
 ### Déploiement (demande l'accès au serveur)
 
