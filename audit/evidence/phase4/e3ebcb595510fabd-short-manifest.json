@@ -1,0 +1,71 @@
+{
+  "key": "13707e1feb91c78a2738d14fbccccaf7",
+  "lineup": "e3ebcb595510fabd",
+  "map": "de_foundry",
+  "cut": "short",
+  "fps": 24,
+  "size": "960x540",
+  "frames": 254,
+  "duration_s": 10.583,
+  "chapters": [
+    [
+      "landmark",
+      "3. Le rep\u00e8re",
+      0.0
+    ],
+    [
+      "aim",
+      "4. Placer le viseur",
+      1.9999992
+    ],
+    [
+      "throw",
+      "5. Lancer",
+      4.000003
+    ],
+    [
+      "trajectory",
+      "6. Trajectoire",
+      5.083332
+    ],
+    [
+      "result",
+      "7. R\u00e9sultat",
+      7.5833225
+    ]
+  ],
+  "physics_check": {
+    "id": "e3ebcb595510fabd",
+    "lineup_end": [
+      -982.8485107421875,
+      34.03125,
+      -909.9032592773438
+    ],
+    "native_end": [
+      -982.8485107421875,
+      34.03125,
+      -909.9032592773438
+    ],
+    "native_ticks": 314,
+    "ok": true,
+    "record_end_matches": true,
+    "same_path_bit_for_bit": true
+  },
+  "client_binary_sha256": "956090cf57be091f93b209013c49ad494bb817564737293656ed4df02d8bdc9d",
+  "data_fingerprint": "4b96914ac12abe50",
+  "client_version": "0.1.0-alpha.10",
+  "pipeline_version": 1,
+  "render_seconds": 590.8,
+  "encode_seconds": 39.8,
+  "total_seconds": 633.1,
+  "files": {
+    "capture-aim.png": 613064,
+    "capture-result.png": 566605,
+    "card.jpg": 51387,
+    "plan.json": 70041,
+    "thumb.jpg": 20709,
+    "video.mp4": 982127,
+    "video.webm": 1232832
+  },
+  "created_unix": 1796736212
+}
