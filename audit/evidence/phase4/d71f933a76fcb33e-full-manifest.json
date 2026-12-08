@@ -1,0 +1,81 @@
+{
+  "key": "97a0f176956677fe78d63cb4d2461aba",
+  "lineup": "d71f933a76fcb33e",
+  "map": "de_foundry",
+  "cut": "full",
+  "fps": 24,
+  "size": "960x540",
+  "frames": 352,
+  "duration_s": 14.667,
+  "chapters": [
+    [
+      "route",
+      "1. Rejoindre la position",
+      0.0
+    ],
+    [
+      "placement",
+      "2. Se placer",
+      2.833334
+    ],
+    [
+      "landmark",
+      "3. Le rep\u00e8re",
+      4.833333
+    ],
+    [
+      "aim",
+      "4. Placer le viseur",
+      6.8333254
+    ],
+    [
+      "throw",
+      "5. Lancer",
+      8.833327
+    ],
+    [
+      "trajectory",
+      "6. Trajectoire",
+      9.916669
+    ],
+    [
+      "result",
+      "7. R\u00e9sultat",
+      11.666682
+    ]
+  ],
+  "physics_check": {
+    "id": "d71f933a76fcb33e",
+    "lineup_end": [
+      -1085.5653076171875,
+      34.03125,
+      -931.9889526367188
+    ],
+    "native_end": [
+      -1085.5653076171875,
+      34.03125,
+      -931.9889526367188
+    ],
+    "native_ticks": 219,
+    "ok": true,
+    "record_end_matches": true,
+    "same_path_bit_for_bit": true
+  },
+  "client_binary_sha256": "956090cf57be091f93b209013c49ad494bb817564737293656ed4df02d8bdc9d",
+  "data_fingerprint": "4b96914ac12abe50",
+  "client_version": "0.1.0-alpha.10",
+  "pipeline_version": 1,
+  "render_seconds": 686.3,
+  "encode_seconds": 54.3,
+  "total_seconds": 742.8,
+  "files": {
+    "capture-aim.png": 519375,
+    "capture-result.png": 630882,
+    "card.jpg": 65239,
+    "plan.json": 90533,
+    "thumb.jpg": 20659,
+    "video.mp4": 1832946,
+    "video.webm": 2319127
+  },
+  "created_unix": 1796735570
+}

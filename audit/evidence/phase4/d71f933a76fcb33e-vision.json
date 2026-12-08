@@ -1,0 +1,54 @@
+{
+  "id": "d71f933a76fcb33e",
+  "landmark": [
+    -864.0,
+    192.0,
+    -672.0
+  ],
+  "results": [
+    {
+      "capture": "aim-clean-960x540.png",
+      "check": {
+        "contrast": 0.6200354695320129,
+        "fast": 4.361100673675537,
+        "harris": 0.0,
+        "lines": 1,
+        "scales": 3,
+        "score": 0.5897629261016846,
+        "shi_tomasi": 0.026050031185150146,
+        "uniqueness": 0.06302326917648315
+      },
+      "pixel": [
+        479.9998779296875,
+        270.0
+      ],
+      "size": [
+        960,
+        540
+      ],
+      "stability_vs_first": null
+    },
+    {
+      "capture": "aim-clean-1920x1080.png",
+      "check": {
+        "contrast": 0.6133142709732056,
+        "fast": 4.391538143157959,
+        "harris": 0.0,
+        "lines": 1,
+        "scales": 3,
+        "score": 0.5868431925773621,
+        "shi_tomasi": 0.015326142311096191,
+        "uniqueness": 0.056721270084381104
+      },
+      "pixel": [
+        959.999755859375,
+        540.0
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "stability_vs_first": 0.953125
+    }
+  ]
+}
