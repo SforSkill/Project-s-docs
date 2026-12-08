@@ -119,5 +119,45 @@ Chaque point indique ce qui le débloque. Les métriques sont déclarées `plann
 
 ### Phases suivantes
 
-- [ ] **Phase 3** : Replay & Retry. L'interface de la regret analysis est à coordonner avec `whatif.rs`.
 - [ ] **Phase 5** : widgets du Personal Hub pour les nouvelles métriques (radar, historique, méta).
+
+## Phase 3/5, replay, Replay & Retry, coaching, Académie, Lab, ADN, rôles et arbre de compétences (état au 8 décembre 2026)
+
+État tâche par tâche (BL-179 à BL-286) : [audit/PHASE3_STATUS.md](https://github.com/SforSkill/Project-s-docs/blob/docs/phase3-status/audit/PHASE3_STATUS.md) (PR Project-s-docs, branche `docs/phase3-status`).
+
+### À fusionner, dans cet ordre (propriétaire)
+
+- [ ] Project-s-protocol#6 (PSRP v2) → version, puis remplacer l'épinglage `rev = 89a6991` de la simulation et d'analytics par le tag.
+- [ ] Project-s-simulation#18 (hash d'état natif, checkpoints, retry, branches, scénarios, ps-sim-wasm) → version. Les dépendants épinglent `rev = 56d68c9`.
+- [ ] Project-s-server#18 (sessions retry, scenario et playback ; replays signés).
+- [ ] Project-S#41 (branche `feat/practice-sessions`) (commandes `replay_play`, `replay_retry`, `takeover`, `scenario` ; options `--play-replay`, `--retry-replay`, `--play-scenario`). Le client épingle le serveur à `20a9334`.
+- [ ] Project-s-analytics#8 (rôles, coach v1, arbre de compétences, entraînement, Lab, styles, Scenario Generator, signature).
+- [ ] Project-s-website#17 (3D réel, replay exact, Académie, widgets skill_tree et training). Les tests PHP ne tournent qu'en CI.
+
+### Déploiement (demande l'accès au serveur)
+
+- [ ] Générer la clé de signature des replays sur le serveur de jeu (`--replay-signing-key`, fichier hors dépôt). Mettre sa clé publique dans `[ingest] replay_keys` d'analytics.
+- [ ] Après la fusion d'analytics#8 : retraiter les matchs (`ingest reprocess --all`), pour que chaque match ait `intelligence.json` et `replay.psrp` (sinon le mode exact du site affiche une erreur).
+- [ ] Fixture du site : elle a été enregistrée avec le contenu v0.5.0 et ne peut plus être réanalysée avec le contenu actuel. Ré-enregistrer `de_foundry-4bots-s3` (README des fixtures) pour qu'elle porte `intelligence.json` et `replay.psrp`.
+
+### Non fait
+
+- [ ] **Replay Studio** (BL-201 à BL-207, BL-211) : annotations, notes, marqueurs, tags, favoris, collections, playlists, clips, rétention. Il faut un stockage serveur (modèles et migrations Laravel), des droits de partage et une politique de rétention.
+- [ ] **Export vidéo** (BL-209) et **highlights montés en clips** (BL-208) : rendu hors ligne du replay 3D (capture des images, encodage).
+- [ ] **Partage d'une sélection** (BL-210) : aujourd'hui, seul le lien de moment existe (round, tick, joueur, vue, caméra).
+- [ ] **Coach v1 sur le site** (BL-226, BL-228, BL-232, BL-233, BL-236) : `progress.rs` existe dans analytics, mais le site affiche encore le coach 0.1. Il faut l'écrire dans les sorties d'analyse (ou le calculer côté site depuis les lignes du joueur), puis l'afficher avec sa confiance.
+- [ ] **Analyse des décisions** (BL-230), **assistant analytique** (BL-237), **requêtes en langage naturel → widget** (BL-238), **génération de tableaux de bord** (BL-239). Prévu : un analyseur en TypeScript qui produit des configurations de widgets compatibles avec HubQuery (sans LLM payant). Pas commencé.
+- [ ] **Behaviour Simulation et variations** (BL-219, BL-220) : elles existent dans la simulation (#18), mais ni le client ni le site ne les proposent.
+- [ ] **Lancement en un clic depuis le site** (BL-222) : gestionnaire d'URL du jeu (`project-s://`). Aujourd'hui, il faut télécharger le scénario et lancer la commande.
+- [ ] **Interface du Lab** (BL-257 à BL-268) : `lab.rs` planifie et analyse (A/B, ABBA, blocs, washout, incertitude), mais il n'y a ni page ni stockage des sessions. Les comparaisons de réticules, résolutions, configurations et routines n'existent pas.
+- [ ] **Classements de l'Académie** (BL-254) : les résultats restent dans le navigateur. Un classement demande un stockage serveur et une protection contre la triche (rejouer le `.psrp` de la tentative côté serveur).
+- [ ] **Counter-strafe** (BL-246) : afficher dans le résultat le taux de tirs à l'arrêt, qui est disponible dans les tirs natifs (`speed`).
+- [ ] **Arme tenue en 3D** (BL-192) : un modèle par arme ; aujourd'hui, l'AR-7 pour tous. **FOV réel des cônes** (BL-197).
+- [ ] **Rôles, styles et comparaison par rôle sur le site** (BL-275 à BL-277) : `intelligence.json` est servi, mais pas encore affiché. **Synergie** (BL-274) : non faite.
+- [ ] **Replays associés à l'arbre de compétences** (BL-284) : les `replay_tags` existent, il manque le lien vers les instants.
+
+### Données humaines (phase 3)
+
+- [ ] Familles de styles (BL-270 à BL-272) : il faut au moins 30 joueurs humains avec tous les axes classés. Les bots n'en tiennent jamais lieu.
+- [ ] Calibrer les constantes des rôles (1100 u, 400 u, 25 et 60 s) et les seuils de l'arbre de compétences sur des matchs humains.
+- [ ] Transfert de l'entraînement (BL-256) et progression réelle (BL-282) : il faut au moins 5 matchs avant et 5 après une période d'entraînement.
