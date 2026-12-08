@@ -123,7 +123,7 @@ Chaque point indique ce qui le débloque. Les métriques sont déclarées `plann
 
 ## Phase 3/5, replay, Replay & Retry, coaching, Académie, Lab, ADN, rôles et arbre de compétences (état au 8 décembre 2026)
 
-État tâche par tâche (BL-179 à BL-286) : [audit/PHASE3_STATUS.md](https://github.com/SforSkill/Project-s-docs/blob/docs/phase3-status/audit/PHASE3_STATUS.md) (PR Project-s-docs, branche `docs/phase3-status`).
+État tâche par tâche (BL-179 à BL-286) : [audit/PHASE3_STATUS.md](https://github.com/SforSkill/Project-s-docs/blob/docs/phase3-status/audit/PHASE3_STATUS.md) (Project-s-docs#12).
 
 ### À fusionner, dans cet ordre (propriétaire)
 
