@@ -26,7 +26,7 @@ Journal : [docs/phase1/JOURNAL.md](https://github.com/SforSkill/Project-s-docs/b
 - [ ] Project-s-simulation : taguer `ClientMsg::Authenticate` (5327d81, PR de release #17).
 - [ ] Project-s-server#17 (tickets, lien Core) → v0.4.0 (PR de release #16).
 - [ ] Project-s-docs#11, puis passer `releases/2026.12-alpha.1.toml` de `draft` à publiée, avec les tags.
-- [ ] Project-S#40 (le client transmet le ticket).
+- [x] Project-S#40 (le client transmet le ticket). Fusionnée en admin le 2026-12-08.
 - [ ] Project-s-core : ouvrir au dépôt privé les secrets de l'App Release Please (« appId option is required »), comme pour lab et infra. C'est un changement de droits, à faire par le propriétaire.
 
 ### Core : non fait
@@ -56,7 +56,7 @@ Journal : [docs/phase1/JOURNAL.md](https://github.com/SforSkill/Project-s-docs/b
 ### À fusionner et à publier
 
 Fusionnées le 7 décembre 2026 : Project-s-simulation#16, Project-s-server#15, Project-s-analytics#7, Project-s-website#16 (déployé en production), Project-s-docs#9 et #10.
-- [ ] Project-S#40 (le client transmet le ticket signé) : CI verte, il ne manque que l'approbation demandée par la règle de `main`. À approuver ou à fusionner par un admin.
+- [x] Project-S#40 (le client transmet le ticket signé) : CI verte, il ne manque que l'approbation demandée par la règle de `main`. À approuver ou à fusionner par un admin. Fusionnée en admin le 2026-12-08.
 - [ ] Publier les versions : PR release-please ouvertes, Project-s-simulation#17 et Project-s-server#16 (et les suivantes, côté client et analytics), puis aligner les versions épinglées.
 - [ ] Le client épingle le serveur et la simulation par commit (`da99491`, `5327d81`) : passer aux tags une fois les versions publiées.
 
@@ -125,12 +125,12 @@ Chaque point indique ce qui le débloque. Les métriques sont déclarées `plann
 
 État tâche par tâche (BL-179 à BL-286) : [audit/PHASE3_STATUS.md](https://github.com/SforSkill/Project-s-docs/blob/docs/phase3-status/audit/PHASE3_STATUS.md) (Project-s-docs#12).
 
-### Fusion (2026-12-08 : tout est fusionné sauf le client)
+### Fusion (2026-12-08 : tout est fusionné)
 
 - [x] Project-s-protocol#6 (fusionnée le 2026-12-08) (PSRP v2) → version, puis remplacer l'épinglage `rev = 89a6991` de la simulation et d'analytics par le tag.
 - [x] Project-s-simulation#18 (fusionnée le 2026-12-08) (hash d'état natif, checkpoints, retry, branches, scénarios, ps-sim-wasm) → version. Les dépendants épinglent `rev = 56d68c9`.
 - [x] Project-s-server#18 (fusionnée le 2026-12-08) (sessions retry, scenario et playback ; replays signés).
-- [ ] Project-S#41 : à approuver ou à fusionner en admin (la règle de `main` exige une approbation) (commandes `replay_play`, `replay_retry`, `takeover`, `scenario` ; options `--play-replay`, `--retry-replay`, `--play-scenario`). Le client épingle le serveur à `20a9334`.
+- [x] Project-S#41 (fusionnée en admin le 2026-12-08) (commandes `replay_play`, `replay_retry`, `takeover`, `scenario` ; options `--play-replay`, `--retry-replay`, `--play-scenario`). Le client épingle le serveur à `20a9334`.
 - [x] Project-s-analytics#8 (fusionnée le 2026-12-08) (rôles, coach v1, arbre de compétences, entraînement, Lab, styles, Scenario Generator, signature).
 - [x] Project-s-website#17 (fusionnée le 2026-12-08) (3D réel, replay exact, Académie, widgets skill_tree et training). Les tests PHP ne tournent qu'en CI.
 
