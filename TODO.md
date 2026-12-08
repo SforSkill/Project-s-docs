@@ -42,7 +42,8 @@ Journal : [docs/phase1/JOURNAL.md](https://github.com/SforSkill/Project-s-docs/b
 
 - [ ] Le client parle au Core : code d'appareil, file, acceptation, ticket. Seul Project-S#40 (transmission du ticket) existe.
 - [ ] Site : approbation du code d'appareil après la connexion Steam (`POST /v1/service/*`), classement public.
-- [ ] X-P0-05 : avertissement sur /download (client et serveur officiel incompatibles, fait F1 du registre).
+- [ ] X-P0-05 : avertissement sur /download livré dans Project-s-website#19 (à fusionner). Après X-P0-01, passer `OFFICIAL_SERVER_COMPATIBLE=true` sur le serveur du site.
+- [ ] Le site signe encore ses propres tickets (`App\Core\TicketIssuer`, « until the Core exists ») : c'est une implémentation concurrente du Core. Il faut la retirer au profit du Core (`POST /v1/service/*`), dans la même tâche des deux côtés.
 
 ### Reste du périmètre de la phase 1
 
