@@ -161,3 +161,34 @@ Chaque point indique ce qui le débloque. Les métriques sont déclarées `plann
 - [ ] Familles de styles (BL-270 à BL-272) : il faut au moins 30 joueurs humains avec tous les axes classés. Les bots n'en tiennent jamais lieu.
 - [ ] Calibrer les constantes des rôles (1100 u, 400 u, 25 et 60 s) et les seuils de l'arbre de compétences sur des matchs humains.
 - [ ] Transfert de l'entraînement (BL-256) et progression réelle (BL-282) : il faut au moins 5 matchs avant et 5 après une période d'entraînement.
+
+## Phase 4/5, Smart Lineup, repères, robustesse, vidéos, console et base de connaissances (état au 8 décembre 2026)
+
+État tâche par tâche : `audit/PHASE4_STATUS.md` ; mesures, vidéos et limites : `audit/PHASE4_REPORT.md` (PR Project-s-docs, branche `docs/phase4-status`).
+
+### À fusionner et à déployer (propriétaire)
+
+- [ ] Project-s-simulation#19 (moteur, CLI `ps-lineup`, wasm). À fusionner en premier : le serveur et le client épinglent sa révision `81721f8`. Après la fusion, ré-épingler le serveur et le client sur le commit de `main`.
+- [ ] Project-s-server#19 (commandes d’entraînement de la phase 4), puis déploiement : le serveur officiel est encore en protocole 1 (F1).
+- [ ] Client Project-S (commandes `lineup_*`, liens `projet-s://`, `--capture-lineup`, `tools/lineup_render.py`) : PR Project-S#43.
+- [ ] Project-s-analytics#9 (compétence `utility_lineups`), puis Project-s-website#18 (bibliothèque, Lineup Mastery, widget). Le site copie `skill-tree.json` d’analytics : les deux doivent être fusionnées ensemble.
+- [ ] Site en production : migration `2026_12_08_000001_create_lineup_library`, variables `LINEUP_CLI` et `LINEUP_CONTENT` du worker, tâche planifiée `lineups:revalidate` après chaque publication de contenu.
+
+### Bloqué ou en attente de données
+
+- [ ] **Calibration humaine** (R-002, R-003, R-009, R-014, R-015, Q-024) : `calibrate` attend au moins 200 tentatives réelles. Débloqué par des sessions de reproduction (joueurs qui refont des lineups via `lineup_load` et notent leurs essais). D’ici là, tous les taux sont « simulés » et les seuils de difficulté et de maîtrise sont des hypothèses.
+- [ ] **Bibliothèque d’équipe** (U-002) : le site n’a pas de domaine « équipes ». Débloqué par ce domaine (membres, rôles).
+- [ ] **GPU de rendu** : sans GPU, une vidéo courte demande environ 10 min (2 à 3 s par image). Pour produire les vidéos de toute la bibliothèque, il faut un worker avec GPU ; le pipeline est prêt (`tools/lineup_render.py work`).
+
+### Non fait
+
+- [ ] **Coins trop ouverts** : le Crosshair Anchor Engine retient des « coins convexes » dont l’angle projeté est presque plat ; l’analyse d’image du rendu réel y voit une arête (Harris 0). Déclasser ou écarter ces coins (mesure : `PHASE4_REPORT.md`).
+- [ ] **Tirages dans les murs** : pour un lineup collé à un coin, 138 tirages Monte Carlo sur 183 tombaient dans un mur et étaient exclus. Tirer la position dans l’espace libre.
+- [ ] **Difficulté** : un lineup sauté a été classé « facile » ; revoir les poids de la difficulté estimée.
+- [ ] **Vidéos** : bras et arme en vue subjective, modèle de grenade (aujourd’hui une sphère).
+- [ ] **Cadrage des vidéos** : imposer une distance minimale (≈ 48 u) entre une caméra extérieure et les props (méthode à ajouter au trait `Sight` de `ps_lineup::video`, puis ré-épingler serveur et client).
+- [ ] **Habillage** : la caisse d’habillage de de_foundry sous d71f933a76fcb33e est creuse alors que sa collision est pleine (Project-s-content).
+- [ ] **Décalques** (Q-011) et **réglages graphiques** (Q-021) : non utilisés comme repères ; un seul FOV de jeu (Q-019).
+- [ ] **Validation communautaire** structurée (U-016), **exercices guidés** dans l’Académie (U-023), mesure automatique des erreurs de placement et de visée en jeu (U-026, U-027), envoi automatique des tentatives depuis le jeu (U-024).
+- [ ] **Course** dans le calculateur web (le moteur la calcule, l’interface propose immobile et sauté) et choix de la position dans une vue 3D du site (P-004).
+- [ ] **Schéma d’URL** `projet-s://` : à enregistrer par l’installeur ou le launcher (T-022, T-023).
