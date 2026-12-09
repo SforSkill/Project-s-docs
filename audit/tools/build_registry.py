@@ -330,20 +330,33 @@ def registry_md(inv: list, spec: list, met: list) -> str:
     return "\n".join(out)
 
 
+def previous_ids() -> dict:
+    """registry_id -> BL id of the committed backlog. Ids are stable: a task
+    keeps its id while its line changes status, and an id is never reused."""
+    p = AUDIT / "IMPLEMENTATION_BACKLOG.json"
+    if not p.exists():
+        return {}
+    old = json.loads(p.read_text(encoding="utf-8"))["tasks"]
+    return {t["registry_id"]: t["id"] for t in old if t["id"].startswith("BL-")}
+
+
 def backlog(inv: list) -> list:
     tasks = list(backlog_data.TASKS)
     by_domain = {}
     for t in tasks:
         for d in t.get("unblocks_domains", []):
             by_domain.setdefault(d, []).append(t["id"])
-    n = 0
+    ids = previous_ids()
+    n = max((int(v[3:]) for v in ids.values()), default=0)
     for r in inv:
-        explicit_prio = r["priority"] if r["priority"] in ("P0", "P1") else None
-        if r["status"] in DONE and not explicit_prio and r["limitations"] == "—":
+        done = r["status"] in DONE and r["limitations"] == "—"
+        if done and r["id"] not in ids:
             continue
-        if r["status"] in DONE and r["limitations"] == "—":
-            continue
-        n += 1
+        if r["id"] in ids:
+            task_id = ids[r["id"]]
+        else:
+            n += 1
+            task_id = f"BL-{n:03d}"
         i, g, t, d, v = r["levels"]
         kinds = []
         kinds.append({"ABSENT": "absent", "PLACEHOLDER": "fake", "PARTIAL": "partial", "CODE_ONLY": "badly_integrated",
@@ -357,7 +370,8 @@ def backlog(inv: list) -> list:
         deps = sorted(set(sum((by_domain.get(x, []) for x in [r["domain"]] + r["depends_on_domains"]), [])))
         deps += [f"FACT:{f}" for f in r["facts"]]
         tasks.append(OrderedDict(
-            id=f"BL-{n:03d}", registry_id=r["id"], domain=r["domain"], title=f"{r['feature']} : {r['status']} → suivant",
+            id=task_id, registry_id=r["id"], domain=r["domain"], title=f"{r['feature']} : {r['status']} → suivant",
+            state="closed" if done else "open",
             types=kinds, priority=r["priority"], complexity=r["complexity"], repos=r["repos"],
             current_status=r["status"], current_levels=r["levels"], problem=r["limitations"],
             evidence_now=r["evidence"], depends_on=deps, acceptance=r["acceptance"],
@@ -452,10 +466,10 @@ def main() -> None:
     for name, text in render().items():
         p = AUDIT / name
         if check:
-            if not p.exists() or p.read_text(encoding="utf-8") != text:
+            if not p.exists() or p.read_bytes() != text.encode("utf-8"):
                 stale.append(name)
         else:
-            p.write_text(text, encoding="utf-8")
+            p.write_text(text, encoding="utf-8", newline="\n")  # LF on Windows too
     if stale:
         sys.exit("fichiers périmés : " + ", ".join(stale) + " (relancer build_registry.py)")
 

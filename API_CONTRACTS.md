@@ -13,14 +13,14 @@ Les composants ne partagent jamais de structures internes : ils échangent uniqu
 | Contenu partagé client/serveur | fichiers | `Project-s-content/manifests/content.toml` (format 1, sha256 par fichier, `data_fingerprint`) | `format = 1`, contenu `0.1.0` | **implémenté** |
 | Replays | fichier `.psrp` | `ps-replay` (conteneur), `ps-sim-net::record` (contenu) | `FORMAT_VERSION = 1` | **implémenté** (enregistrement, relecture en test ; aucun lecteur dans le client) |
 | Exploitation du serveur | HTTP local (127.0.0.1), jeton Bearer | `/health`, `/metrics` (Prometheus), `/status`, `/command` ([deployment.md](https://github.com/SforSkill/Project-s-server/blob/main/docs/deployment.md)) | non versionné (outil local) | **implémenté** |
-| Client → Core | HTTPS | authentification, sessions, matchmaking : `ps-core-protocol::{matchmaking, error}` | `PROTOCOL_VERSION = 1.0` (`ps-types`) | contrat défini, **service prévu** |
+| Client → Core | HTTPS | authentification (code d'appareil, Steam via le site), sessions, file, groupes, tickets : API de Project-s-core (`docs/api.md`, privé), types `ps-core-protocol::{matchmaking, error}` | `PROTOCOL_VERSION = 1.0` (`ps-types`) ; compatibilité par `[compat]` du Core | **service implémenté** (Project-s-core, sans tag) ; client prévu |
 | Notifications client | WebSocket | `ps-core-protocol::events::EventEnvelope` | `ENVELOPE_VERSION = 1` | contrat défini, **service prévu** |
-| Core → Server | ticket signé, porté par le client | `ps-core-protocol::ticket::TicketClaims` (Ed25519, `PS-TICKET-V1\0`) | `TICKET_VERSION = 1` | contrat défini ; **vérification non implémentée** dans le serveur |
-| Server → Core | API asynchrone, hors du tick | `ps-core-protocol::{heartbeat, results}` | `HEARTBEAT_INTERVAL_MS = 5000`, timeout 20 000 | contrat défini, **prévu** |
-| Core → Orchestrator | API authentifiée | à définir dans `ps-core-protocol` quand l'orchestrateur existera | — | **prévu** |
+| Core → Server | ticket signé, porté par le client (`ClientMsg::Authenticate`) | `ps-core-protocol::ticket::TicketClaims` (Ed25519, `PS-TICKET-V1\0`) | `TICKET_VERSION = 1` | **implémenté** : émis par le Core ; vérifié par le serveur (signature, serveur, match, équipe, expiration ; un seul ticket, le plus récent, par compte) |
+| Server → Core | HTTP sur réseau privé, fil dédié hors du tick, secret par serveur | `ps-core-protocol::{heartbeat, results}` : `ServerHeartbeat` → `HeartbeatReply { incompatible, allocation }`, `PresenceReport`, `MatchResult` | `HEARTBEAT_INTERVAL_MS = 5000`, timeout 20 000 | **implémenté** (Project-s-protocol#5, Project-s-server#17, non fusionnées) |
+| Core → Orchestrator | appel interne (crate `ps-orchestrator` du Core) | `Orchestrator::place` (idempotent sur `match_id`) | — | **implémenté** dans Project-s-core |
 | Orchestrator → Node | canal authentifié | à définir | — | **prévu** |
 | Server → Anti-cheat | événements + preuves en stockage objet | `ANTICHEAT_EVIDENCE_CREATED` (`object_key`, détecteur, version, confiance) | `ENVELOPE_VERSION = 1` | contrat défini, **prévu** |
-| Admin → Core | HTTPS | API d'administration du Core | — | **prévu** |
+| Admin → Core | HTTPS, rôles `moderator`/`admin` | `/v1/admin/*` : serveurs, rôles, sanctions, journal d'audit (Project-s-core `docs/api.md`) | — | **implémenté** (Project-s-core) |
 
 Détail des contrats du back-end : [contracts.md](https://github.com/SforSkill/Project-s-protocol/blob/main/docs/contracts.md). Détail du transport : [network.md](https://github.com/SforSkill/Project-s-netcode/blob/main/docs/network.md). Format des replays : [replay-format.md](https://github.com/SforSkill/Project-s-protocol/blob/main/docs/replay-format.md).
 
@@ -52,14 +52,14 @@ sequenceDiagram
 - `ServerMsg::Placement(Teleport)` (ajoutée en dernier) : placement normalisé après une commande acceptée ; le client recale sa prédiction et sa vue dessus. `getpos` et les refus répondent par un `Notice`.
 - Accepté seulement en mode `training`, avec un débit borné par connexion. Règles côté serveur : `Project-s-server/docs/training-commands.md` ; côté simulation : `Project-s-simulation/docs/lineup-engine.md`.
 
-## Ticket de connexion (mode officiel, prévu)
+## Ticket de connexion (mode officiel)
 
 1. Le Core vérifie le compte (Trust : pas de bannissement actif), réserve le joueur sur un match, puis émet `TicketClaims { version, ticket_id, account_id, session_id, match_id, server_id, team, ranked, game_protocol, issued_at, expires_at }`, valable quelques dizaines de secondes, enveloppé dans `SignedTicket { claims, key_id, signature }`.
 2. Il signe `SIGNING_CONTEXT || JSON(claims)` avec sa clé privée Ed25519. **La clé privée ne quitte jamais le Core.**
-3. Le client transmet le ticket au serveur dans `Join`. Ce champ n'existe pas encore. Il sera optionnel, puisque le mode communautaire s'en passe, mais il change le format sur le fil : `GAME_PROTOCOL` passera donc à la version suivante (3, la 2 étant prise par les commandes d'entraînement).
+3. Le client transmet le ticket au serveur après `Join`, dans `ClientMsg::Authenticate`. Ce message est facultatif (le mode communautaire s'en passe) et existe depuis `GAME_PROTOCOL = 2` : le format sur le fil ne change pas.
 4. Le serveur vérifie la signature avec la clé publique `key_id` (configuration du serveur), puis `validate_for_match(server_id, match_id, now)`. Un ticket ne vaut que pour un seul match sur un seul serveur, avec au plus `MAX_CLOCK_SKEW_MS = 5000` de décalage d'horloge.
 
-Cette vérification se fera à la connexion, jamais dans la boucle de tick. La révocation en cours de partie passera par l'événement `PLAYER_SESSION_REVOKED` ou `PLAYER_BANNED`, poussé au serveur par le Core.
+Cette vérification a lieu à la connexion, jamais dans la boucle de tick. Sur un serveur officiel (lien Core actif), seul l'effectif de l'allocation est admis, avec un ticket pour ce match et son équipe ; un client sans ticket valable est exclu au bout de 10 s. La révocation en cours de partie passera par l'événement `PLAYER_SESSION_REVOKED` ou `PLAYER_BANNED`, poussé au serveur par le Core.
 
 ## Règles de compatibilité
 

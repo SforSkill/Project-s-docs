@@ -14,31 +14,13 @@ Fichier généré par `build_registry.py` depuis le registre. Une ligne peut app
 
 ## B — Netcode et matchmaking
 
-**Absent** (12)
+**Absent** (1)
 
-- `B-009` Authentification des joueurs — dépend du Core
-- `B-012` Restauration des sessions — F7
-- `B-014` Matchmaking — F7 ; seuls des types de messages existent
-- `B-015` Algorithme d'équilibrage des équipes — 0 occurrence (glicko, trueskill, équilibrage)
-- `B-016` MMR — 0 occurrence
-- `B-017` Elo — 0 calcul Elo
-- `B-018` Rangs — aucun code trouvé dans les 15 dépôts
-- `B-019` Saisons — 0 occurrence « season »
-- `B-020` Classements — 0 occurrence « leaderboard »
-- `B-022` Premades — aucun code trouvé dans les 15 dépôts
-- `B-027` Protection contre le boosting — 0 occurrence
 - `B-031` Liste de serveurs — Project-S status.md, limite 6
 
-**Partiel ou code seul** (9)
+**Partiel ou code seul** (2)
 
-- `B-010` Sessions de jeu (tickets) — aucun émetteur ni vérificateur (F7)
-- `B-011` Reconnexion — pas de reprise de slot ni de verrou de match
-- `B-013` Files d'attente — aucun service (F7)
-- `B-021` Groupes de joueurs (party) — ids.rs PartyId, events.rs
-- `B-023` Allocation des serveurs — aucun orchestrateur (docs/planned/orchestrator.md) ; SDK Agones non intégré
-- `B-024` Gestion des abandons — results.rs abandoned ; sanctions.rs
-- `B-025` Annulation des matchs — events.rs MatchmakingCancelled
-- `B-026` Validation des résultats — pas de résultat officiel signé ni stocké
+- `B-027` Protection contre le boosting — ni revue automatique ni sanction
 - `B-028` Intégrité compétitive (anti-triche, sanctions) — aucun anti-triche client (docs/planned/anticheat.md)
 
 ## C — Site officiel
