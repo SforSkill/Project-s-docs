@@ -2,9 +2,9 @@
 
 Domaines C (site public), N (hub personnel), V (équipes, esport, communauté), W (Game Intel, recherche) et X (plateforme développeurs). Source : `IMPLEMENTATION_BACKLOG.json`. Ce fichier ne modifie pas le registre généré : il donne l’état après la phase 5. Journal : [`docs/phase5/JOURNAL.md`](../docs/phase5/JOURNAL.md).
 
-PR et branches : Project-s-website#20 (brouillon, `feat/phase5-portal`), Project-s-simulation#20, Project-s-server `feat/phase5-heartbeat`, Project-S#44. **Rien n’est fusionné** : la fusion de main du site déploie la production et attend l’accord du propriétaire.
+PR fusionnées le 9/12/2026 : Project-s-simulation#20 (1a499a3), Project-s-server#20 (c1cd61f), Project-S#44 (7a33882), Project-s-website#20 (51e0127, déployé en production, CI et déploiement verts). Le serveur officiel n’est pas redéployé par la fusion ; le client attend une release.
 
-Statuts : `IMPLEMENTED` = code, tests et doc dans une PR (reste la fusion et la vérification en production) ; `PARTIAL` = une partie livrée ; `BLOCKED` = dépend d’une autre tâche ; `NOT_DONE` = non fait. Tout ce qui reste est dans `TODO.md` sur la branche `to-do`.
+Statuts : `IMPLEMENTED` = code, tests et doc fusionnés (site : en production) ; `PARTIAL` = une partie livrée ; `BLOCKED` = dépend d’une autre tâche ; `NOT_DONE` = non fait. Tout ce qui reste est dans `TODO.md` sur la branche `to-do`.
 
 | Statut | Tâches |
 |---|---|

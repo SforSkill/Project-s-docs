@@ -72,3 +72,9 @@ Branches : website `feat/phase5-portal`, simulation `feat/phase5-damage-op`, cli
 - PR brouillons ouvertes : Project-s-simulation#20, Project-s-server#20, Project-s-docs#14.
 - Client : en plus, la fin du run attend que les captures chronométrées soient prises (sinon un chargement
   lent sautait la dernière). fmt, clippy, `cargo test -p ps-client` (82 OK). PR brouillon Project-S#44.
+- Fusion autorisée par le propriétaire. cargo deny échouait partout : serde 1.0.229 retiré de crates.io →
+  1.0.230 dans les trois Cargo.lock. Fusions (squash) : simulation#20 1a499a3, server#20 c1cd61f,
+  Project-S#44 7a33882 (admin : revue requise), website#20 51e0127. CI de main et déploiement verts ;
+  production : /status, /gallery, /challenges, /developers, /intel, /api/v1/openapi.json → 200 ; API sans clé
+  → 401 ; robots toujours noindex. /status.json : aucun serveur configuré (SITE_STATUS_SERVERS à poser).
+  Main du site avant la fusion : 8636983 (retour arrière possible : migrations additives).
