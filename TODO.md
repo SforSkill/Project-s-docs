@@ -196,15 +196,14 @@ Chaque point indique ce qui le débloque. Les métriques sont déclarées `plann
 
 ## Phase 5/5, site public, hub, équipes, esport, communauté, Game Intel, recherche, plateforme développeurs (état au 9 décembre 2026)
 
-État tâche par tâche : `audit/PHASE5_STATUS.md` ; journal : `docs/phase5/JOURNAL.md` (branche `docs/phase5-status` de Project-s-docs). Rien n’est fusionné.
+État tâche par tâche : `audit/PHASE5_STATUS.md` ; journal : `docs/phase5/JOURNAL.md` (branche `docs/phase5-status` de Project-s-docs). Tout est fusionné le 9/12/2026 (simulation#20, server#20, Project-S#44, website#20 déployé, docs#14).
 
-### À fusionner et à déployer (propriétaire)
+### Après la fusion (propriétaire)
 
-- [ ] Project-s-simulation `feat/phase5-damage-op` (`Op::Damage` dans ps-sim-wasm) en premier, puis reconstruire le .wasm du site.
-- [ ] Project-s-server `feat/phase5-heartbeat` (route `/heartbeat`), puis déploiement et `SITE_STATUS_SERVERS` sur le site.
-- [ ] Project-S `fix/phase5-autotest-shots` (captures depuis l’entrée en jeu), puis une release client et le workflow Game content (X-P0-02).
-- [ ] Project-s-website#20 (`feat/phase5-portal`) : la fusion de main déploie la production. Ensuite : migrations de la phase 5, planificateur (`challenges:refresh` horaire, purge des mesures d’audience), au moins un compte `is_admin` pour la modération.
-- [ ] Régénérer le Master Feature Registry (`audit/tools/registry_data.py`) **après** les fusions : il décrit `main`, pas les branches.
+- [ ] Déployer le serveur officiel (route `/heartbeat`), puis poser `SITE_STATUS_SERVERS` sur le site : `/status` affiche aujourd’hui « aucun serveur configuré ».
+- [ ] Publier une release client (correctif des captures, Project-S#44), puis relancer le workflow Game content (X-P0-02).
+- [ ] Site : migrations et planificateur passent avec le déploiement ; reste à donner `is_admin` à au moins un compte pour la modération.
+- [ ] Régénérer le Master Feature Registry (`audit/tools/registry_data.py`) maintenant que tout est sur `main`.
 
 ### Décisions du propriétaire
 
