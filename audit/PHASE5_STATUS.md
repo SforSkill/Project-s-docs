@@ -2,7 +2,7 @@
 
 Domaines C (site public), N (hub personnel), V (équipes, esport, communauté), W (Game Intel, recherche) et X (plateforme développeurs). Source : `IMPLEMENTATION_BACKLOG.json`. Ce fichier ne modifie pas le registre généré : il donne l’état après la phase 5. Journal : [`docs/phase5/JOURNAL.md`](../docs/phase5/JOURNAL.md).
 
-PR et branches : Project-s-website#20 (brouillon, `feat/phase5-portal`), Project-s-simulation `feat/phase5-damage-op`, Project-s-server `feat/phase5-heartbeat`, Project-S `fix/phase5-autotest-shots`. **Rien n’est fusionné** : la fusion de main du site déploie la production et attend l’accord du propriétaire.
+PR et branches : Project-s-website#20 (brouillon, `feat/phase5-portal`), Project-s-simulation#20, Project-s-server `feat/phase5-heartbeat`, Project-S#44. **Rien n’est fusionné** : la fusion de main du site déploie la production et attend l’accord du propriétaire.
 
 Statuts : `IMPLEMENTED` = code, tests et doc dans une PR (reste la fusion et la vérification en production) ; `PARTIAL` = une partie livrée ; `BLOCKED` = dépend d’une autre tâche ; `NOT_DONE` = non fait. Tout ce qui reste est dans `TODO.md` sur la branche `to-do`.
 
@@ -17,7 +17,7 @@ Total : 140 tâches, dont 51 déjà livrées avant la phase 5 et inchangées («
 
 | Tâche | Registre | P | Titre | Statut | Preuve | Reste |
 |---|---|---|---|---|---|---|
-| X-P0-02 | — | P0 | Réparer la capture « redline-vue-fps » du workflow Game content et republier le contenu du site | PARTIAL | Project-S `fix/phase5-autotest-shots` : captures comptées depuis l’entrée en jeu, attente de l’écriture avant de quitter (`shots_from: in_game`) ; capture.py compatible ≤ alpha.10 | release client puis workflow Game content vert ; régénération du contenu en 0.6.1 |
+| X-P0-02 | — | P0 | Réparer la capture « redline-vue-fps » du workflow Game content et republier le contenu du site | PARTIAL | Project-S#44 : captures comptées depuis l’entrée en jeu, attente de l’écriture avant de quitter (`shots_from: in_game`) ; capture.py compatible ≤ alpha.10 | release client puis workflow Game content vert ; régénération du contenu en 0.6.1 |
 | X-P1-02 | — | P1 | Décider de l'indexation du site (SITE_INDEXABLE) | IMPLEMENTED | Project-s-website#20 : `php artisan site:indexing [--check]` rend tout le site avec l’indexation active et vérifie pages publiques, pages privées noindex, robots.txt ; SITE_INDEXABLE reste à false | décision du propriétaire (ne pas basculer sans elle) |
 | X-P1-04 | — | P2 | Supprimer la copie TypeScript de damage.rs (ballistics.ts) au profit du .wasm | IMPLEMENTED | Project-s-simulation `feat/phase5-damage-op` : `Op::Damage` dans ps-sim-wasm ; ballistics.ts supprimé côté site (3 divergences corrigées) | fusion ; .wasm du site reconstruit |
 | X-P1-08 | — | P2 | Profil « Utility Specialist » du hub et widget lineups | IMPLEMENTED | Project-s-website#20 : profil « utility » dans presets.json (17 profils, HubTest) et widget `utility_specialist` | — |

@@ -70,3 +70,5 @@ Branches : website `feat/phase5-portal`, simulation `feat/phase5-damage-op`, cli
   désormais les éléments fautifs. CI website#20 entièrement verte au commit 75d1b09 (php, frontend,
   rust, e2e).
 - PR brouillons ouvertes : Project-s-simulation#20, Project-s-server#20, Project-s-docs#14.
+- Client : en plus, la fin du run attend que les captures chronométrées soient prises (sinon un chargement
+  lent sautait la dernière). fmt, clippy, `cargo test -p ps-client` (82 OK). PR brouillon Project-S#44.
