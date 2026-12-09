@@ -64,3 +64,9 @@ Branches : website `feat/phase5-portal`, simulation `feat/phase5-damage-op`, cli
 - Client `fix/phase5-autotest-shots` : compile, clippy propre, formaté.
 - État tâche par tâche : `audit/PHASE5_STATUS.md` (126 IMPLEMENTED dont 51 existants inchangés, 5 PARTIAL,
   1 BLOCKED, 8 NOT_DONE). Rien n'est fusionné.
+- 1e3e75f : e2e. Playwright tourne en thème clair : le badge « disponible » de /download était à 4,4:1 →
+  couleurs du thème clair portées à 4,5:1 sur graphite-3. Le groupe « Play » du méga-menu portait le même
+  nom que le bouton du replay → l'e2e vise le bouton par son aria-label. L'e2e d'accessibilité nomme
+  désormais les éléments fautifs. CI website#20 entièrement verte au commit 75d1b09 (php, frontend,
+  rust, e2e).
+- PR brouillons ouvertes : Project-s-simulation#20, Project-s-server#20, Project-s-docs#14.
