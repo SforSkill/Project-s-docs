@@ -193,3 +193,36 @@ Chaque point indique ce qui le débloque. Les métriques sont déclarées `plann
 - [ ] **Validation communautaire** structurée (U-016), **exercices guidés** dans l’Académie (U-023), mesure automatique des erreurs de placement et de visée en jeu (U-026, U-027), envoi automatique des tentatives depuis le jeu (U-024).
 - [ ] **Course** dans le calculateur web (le moteur la calcule, l’interface propose immobile et sauté) et choix de la position dans une vue 3D du site (P-004).
 - [ ] **Schéma d’URL** `projet-s://` : à enregistrer par l’installeur ou le launcher (T-022, T-023).
+
+## Phase 5/5, site public, hub, équipes, esport, communauté, Game Intel, recherche, plateforme développeurs (état au 9 décembre 2026)
+
+État tâche par tâche : `audit/PHASE5_STATUS.md` ; journal : `docs/phase5/JOURNAL.md` (branche `docs/phase5-status` de Project-s-docs). Rien n’est fusionné.
+
+### À fusionner et à déployer (propriétaire)
+
+- [ ] Project-s-simulation `feat/phase5-damage-op` (`Op::Damage` dans ps-sim-wasm) en premier, puis reconstruire le .wasm du site.
+- [ ] Project-s-server `feat/phase5-heartbeat` (route `/heartbeat`), puis déploiement et `SITE_STATUS_SERVERS` sur le site.
+- [ ] Project-S `fix/phase5-autotest-shots` (captures depuis l’entrée en jeu), puis une release client et le workflow Game content (X-P0-02).
+- [ ] Project-s-website#20 (`feat/phase5-portal`) : la fusion de main déploie la production. Ensuite : migrations de la phase 5, planificateur (`challenges:refresh` horaire, purge des mesures d’audience), au moins un compte `is_admin` pour la modération.
+- [ ] Régénérer le Master Feature Registry (`audit/tools/registry_data.py`) **après** les fusions : il décrit `main`, pas les branches.
+
+### Décisions du propriétaire
+
+- [ ] **SITE_INDEXABLE** reste à false. Avant de l’activer : `php artisan site:indexing --check` sur la production.
+- [ ] **Intégrations communautaires** (C-029) : Discord ou forum, avec les comptes du propriétaire.
+
+### Bloqué
+
+- [ ] **Contenu 0.6.1** (C-030) : attend la release client qui contient le correctif des captures.
+
+### Non fait
+
+- [ ] **Onboarding** (C-016) : parcours d’accueil, FAQ, configuration recommandée.
+- [ ] **Launcher** (C-012) et **mises à jour automatiques** (C-013) : dépôt client ; le launcher enregistrera aussi le schéma `projet-s://`.
+- [ ] **Vidéos du vrai jeu** sur le site (C-004) : après X-P0-02.
+- [ ] **Drill-down** (N-032) : d’un widget du hub vers les matchs qui composent la valeur.
+- [ ] **SDK Rust** (X-009) : `tools/sdk/generate.mjs` produit TypeScript et Python seulement.
+- [ ] **Outils de création de contenu** (V-027).
+- [ ] **Tableau de bord des conversions** (C-028) : les événements sont comptés, `analytics:report` les liste ; pas encore de vue.
+- [ ] Partiels : analyse collective des replays à plusieurs (V-017), suivi coach dans le temps (V-018), classement esport global (V-023).
+- [ ] **Bibliothèque d’équipe** des lineups (U-002, phase 4) : le domaine équipes existe maintenant ; partager une collection de lineups avec une équipe.
