@@ -36,3 +36,31 @@ Branches : website `feat/phase5-portal`, simulation `feat/phase5-damage-op`, cli
   - MatchSync stocke `intel` (role, dna, dna_counts de l'analyse).
   - Pages : Teams/Index, Teams/Show, Teams/Playbook, App/Teams, Scouting/Index, Esport/Index, Esport/Show.
   - PHP WebAssembly refusé par le classifieur : tests PHP uniquement en CI.
+- Website 064bcae, 73edcff, 00e165c, 779f630 : UI du hub v2 (15 visualisations, conteneurs, checklist,
+  journal, dossiers, favoris), explorateur statistique (`/app/explorer`, privé), Game Intel (`/intel` :
+  statistiques, glossaire, mécaniques, callouts, équipements, versions), recherche globale (Ctrl+K, fautes,
+  synonymes, deux langues, actions rapides), thème clair/sombre, flux RSS des devlogs.
+- 0695137 : tests Intel/Search sur le registre de fixtures ; refus d'expressions comptés comme assertions.
+- 426aa4f : page d'état `/status` (+ `/status.json`) sur les heartbeats ; `players` = null si aucun serveur
+  ne répond (jamais de chiffre inventé). Méga-menu (`nav.ts`), menu mobile et pied de page groupés.
+- 1fd02f7 (X-P1-02) : `php artisan site:indexing [--check]`. Rend le site avec l'indexation active, en
+  interne, et vérifie pages publiques / privées / robots.txt, puis remet le drapeau. SITE_INDEXABLE reste
+  à false : décision du propriétaire. Noindex : équipes à petit échantillon, tournois brouillons ou privés.
+  Régression introduite ici dans `TournamentController::store` (argument en trop) : vue en CI, corrigée d01a9f4.
+- 311bce3 (C-027) : mesure d'audience sans cookie ni IP stockée, DNT/GPC respectés, robots ignorés,
+  agrégats journaliers purgés à 400 jours ; page `/privacy`.
+- ded9602 : API v1 (clés hachées montrées une fois, scopes, quota journalier, clés de test avec données
+  d'exemple marquées), OpenAPI 3.1 source de vérité (parité routes testée), SDK TypeScript et Python générés
+  (`tools/sdk/generate.mjs --check`). Pas de SDK Rust.
+- 93ae820, dcdfecd : galerie de modèles du hub (configuration seulement : ni journal, ni cases cochées, ni
+  date de départ d'objectif, ni métriques non utilisées), versions, favoris, une utilisation par compte,
+  masquage à 3 signalements, modération réservée aux admins (404 sinon) ; défis communautaires proposés →
+  modérés, mesurés sur matchs finis analysés, classement des profils publics seulement ; `challenges:refresh`
+  horaire ; bouton « Partager dans la galerie » dans les réglages de page du hub. `CommunityTest`.
+- dcdfecd : erreur fatale en CI : `V1Controller::team()` déclarée deux fois (action et aide privée) →
+  `teamRow()`/`tournamentRow()`. Le lint local ne voit que la syntaxe : ajouté un contrôle des noms de
+  méthodes en double.
+- CI website#20 au commit d01a9f4 : php (pint + PHPUnit) vert, frontend vert, rust vert.
+- Client `fix/phase5-autotest-shots` : compile, clippy propre, formaté.
+- État tâche par tâche : `audit/PHASE5_STATUS.md` (126 IMPLEMENTED dont 51 existants inchangés, 5 PARTIAL,
+  1 BLOCKED, 8 NOT_DONE). Rien n'est fusionné.
