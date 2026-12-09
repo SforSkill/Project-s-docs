@@ -22,3 +22,17 @@ Branches : website `feat/phase5-portal`, simulation `feat/phase5-damage-op`, cli
   qu'elles soient écrites avant de quitter et l'annonce (`shots_from: in_game`).
 - X-P1-04 : `ballistics.ts` supprimé ; `Op::Damage` ajouté à ps-sim-wasm (sim 1c288af). Trois divergences
   de la copie TS : pas de zone bras, multiplicateur torse forcé à 1, atténuation avant le mur.
+- Serveur (e83ee22, `feat/phase5-heartbeat`) : route publique `/heartbeat` (ServerHeartbeat du protocole :
+  joueurs humains, capacité, version de données, tick p99) pour la page d'état du site.
+- Website 683930b, PR website#20 (brouillon, ne pas fusionner) :
+  - Hub v2 : registre de widgets généré (`tools/hub/registry.py`), dossiers, favoris, requêtes enregistrées,
+    métriques personnelles (`App\Hub\Expression`, grammaire fermée), export CSV/JSON, `viz.tsx`.
+    **Reste** : l'UI du hub (Hub.tsx, WidgetView, Editor) n'utilise pas encore les nouveaux types.
+  - Équipes : `TeamRole` (matrice), `TeamAccess` (404 pour les équipes privées), `TeamStats`, `Compatibility`,
+    scrims, playbooks versionnés (`PlaybookSchema`) et Map Planner sur `MapPlan`, scouting/recrutement.
+  - Esport : `Bracket` (simple, double, toutes rondes ; byes), `Tournaments` (inscription, report/confirm,
+    litiges, vérification sur matchs analysés). Bug trouvé à la relecture : clés numériques converties en
+    entiers par PHP → comparaison stricte des liens cassée ; corrigé et couvert par `BracketTest`.
+  - MatchSync stocke `intel` (role, dna, dna_counts de l'analyse).
+  - Pages : Teams/Index, Teams/Show, Teams/Playbook, App/Teams, Scouting/Index, Esport/Index, Esport/Show.
+  - PHP WebAssembly refusé par le classifieur : tests PHP uniquement en CI.
